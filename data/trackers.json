@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-11-28 00:46 ET",
-  "last_ok": "2026-11-28 00:46 ET",
+  "as_of": "2026-11-30 18:57 ET",
+  "last_ok": "2026-11-30 18:57 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,26 @@
    }
   },
   "ok": true,
-  "as_of": "2026-11-28 00:46 ET",
-  "last_ok": "2026-11-28 00:46 ET",
+  "as_of": "2026-11-30 18:57 ET",
+  "last_ok": "2026-11-30 18:57 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110085503",
+     "date": "2026-11-30",
+     "type": "COMMENT",
+     "filers": [
+      "R. Neil Johnston MD"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085503/1"
+    },
     {
      "id": "26110084650",
      "date": "2026-11-16",
@@ -124,18 +136,6 @@
       "24-629"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110083691/1"
-    },
-    {
-     "id": "26110080153",
-     "date": "2026-10-09",
-     "type": "OTHER",
-     "filers": [
-      "Grain Management, LLC"
-     ],
-     "proceedings": [
-      "25-178"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110080153/1"
     }
    ],
    "seen_ids": [
@@ -146,36 +146,37 @@
     "26110084422",
     "26110084474",
     "26110084596",
-    "26110084650"
+    "26110084650",
+    "26110085503"
    ]
   },
   "ok": true,
-  "as_of": "2026-11-28 00:46 ET",
-  "last_ok": "2026-11-28 00:46 ET",
+  "as_of": "2026-11-30 18:57 ET",
+  "last_ok": "2026-11-30 18:57 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 400.0,
-    "prev_close": 380.14,
-    "as_of": "2026-11-27 13:00 ET"
+    "price": 413.73,
+    "prev_close": 400.0,
+    "as_of": "2026-11-30 16:00 ET"
    },
    "SPCX": {
-    "price": 133.59,
-    "prev_close": 127.44,
-    "as_of": "2026-11-27 13:00 ET"
+    "price": 137.92,
+    "prev_close": 133.59,
+    "as_of": "2026-11-30 16:00 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 400.0,
-      "time": "2026-11-27 13:00 ET"
+      "price": 413.73,
+      "time": "2026-11-30 16:00 ET"
      },
      "SPCX": {
-      "price": 133.59,
-      "time": "2026-11-27 13:00 ET"
+      "price": 137.92,
+      "time": "2026-11-30 16:00 ET"
      }
     },
     "closes": {
@@ -190,7 +191,8 @@
       "2026-11-23": 385.46,
       "2026-11-24": 384.68,
       "2026-11-25": 380.14,
-      "2026-11-27": 400.0
+      "2026-11-27": 400.0,
+      "2026-11-30": 413.73
      },
      "SPCX": {
       "2026-11-12": 139.94,
@@ -203,15 +205,16 @@
       "2026-11-23": 133.35,
       "2026-11-24": 125.81,
       "2026-11-25": 127.44,
-      "2026-11-27": 133.59
+      "2026-11-27": 133.59,
+      "2026-11-30": 137.92
      }
     },
     "pending": {}
    }
   },
   "ok": true,
-  "as_of": "2026-11-28 00:46 ET",
-  "last_ok": "2026-11-28 00:46 ET",
+  "as_of": "2026-11-30 18:57 ET",
+  "last_ok": "2026-11-30 18:57 ET",
   "error": null
  },
  "log": [
@@ -221,5 +224,5 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-11-27T14:50-05:00"
+ "prices_written": "2026-11-30T18:57-05:00"
 }
