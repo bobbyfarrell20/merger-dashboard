@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-11-30",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: +1.0 pts (filings/news +0.0, prediction markets +1.0, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "00:40",
@@ -55,7 +55,15 @@
      "auto": true,
      "watch": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": 0.96,
+     "time": -0.01,
+     "news": 0.0,
+     "markets": 0.97
+    }
+   }
   },
   {
    "date": "2026-11-29",
@@ -172,6 +180,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "20:58",
+     "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOX1MtTS1Ib3NOQkp2Y2xYLWotSTV4SmlJR0Q2UFpuSDFnUVdqSW1QZVZMRi1tWk5md1BYS2hhLTQxT3ZrNWh5VS1fTExfb3VpTWJjZEJNV1NTZ0lMWmtjU2VLT1RIUHByWkt0akpSZkdpUk5QLTcxOW5xSXA3MXl3VW9zU0E1VTVxN1VRYTE4M3ZUeVFITHh1UjFBaW5mREVIeGMxWExBSkZISTQzc21nSHlndFpnby1RZVpOQnpldlFQSmRPM0VfSXNqdkpwZl9ZWWtMeDRHWTdHcEZpeHdSeEp0LVJVamJRdENLd0ZtSmN1akZjVkdjQWNpQVZkeUFPZWtvaWhNUFpRWFhKVkRxeGdjUVdQWGF6Z2VmMExHT1J0Qkc1Tnc?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
