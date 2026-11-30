@@ -1,6 +1,6 @@
 {
  "morning_run": "2026-11-30",
- "generated": "2026-11-30 08:26 ET",
+ "generated": "2026-11-30 18:58 ET",
  "today": "2026-11-30",
  "window": {
   "start": "2026-10-14",
@@ -61,7 +61,7 @@
    "L": 0.0,
    "expiry": "2026-12-04",
    "expiry_listed": true,
-   "expiry_iv": 64.5
+   "expiry_iv": 50.2
   },
   {
    "monday": "2026-12-07",
@@ -117,7 +117,7 @@
    "L": 0.0,
    "expiry": "2026-12-11",
    "expiry_listed": true,
-   "expiry_iv": 59.0
+   "expiry_iv": 50.1
   },
   {
    "monday": "2026-12-14",
@@ -173,7 +173,7 @@
    "L": 0.0,
    "expiry": "2026-12-18",
    "expiry_listed": true,
-   "expiry_iv": 56.6
+   "expiry_iv": 49.4
   }
  ],
  "best_week": "2026-11-30",
@@ -247,36 +247,7 @@
   }
  },
  "drivers": [],
- "alerts": [
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-02 = 138.9 (+119% vs last good 63.5); kept last good 63.5"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-04 = 121.8 (+89% vs last good 64.5); kept last good 64.5"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-07 = 96.8 (+76% vs last good 55.0); kept last good 55.0"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-09 = 93.0 (+65% vs last good 56.2); kept last good 56.2"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-11 = 90.7 (+54% vs last good 59.0); kept last good 59.0"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-18 = 83.9 (+48% vs last good 56.6); kept last good 56.6"
-  },
-  {
-   "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-24 = 77.5 (+43% vs last good 54.2); kept last good 54.2"
-  }
- ],
+ "alerts": [],
  "prev_as_of": "2026-11-29 20:45 ET",
  "state": {
   "state": "meeting_only",
@@ -294,82 +265,82 @@
  },
  "deal_math": {
   "gap": {
-   "implied_ratio": 2.9942360955161313,
+   "implied_ratio": 2.9997824825986084,
    "parity_ratio": 3.4337598735928263,
-   "parity_price": 458.71598151326566,
-   "parity_premium": 0.14678995378316406,
-   "cap_gap": 232090062483.75,
-   "ratio_gap": 0.43952377807669496
+   "parity_price": 473.58416176592254,
+   "parity_premium": 0.14466961971798642,
+   "cap_gap": 236589013521.41968,
+   "ratio_gap": 0.43397739099421795
   },
-  "tsla_price": 400.0,
-  "spcx_price": 133.59,
+  "tsla_price": 413.73,
+  "spcx_price": 137.92,
   "tsla_shares": 3952757946,
   "spcx_shares": 13572821625,
-  "tsla_cap": 1581103178400.0,
-  "spcx_cap": 1813193240883.75,
+  "tsla_cap": 1635374544998.58,
+  "spcx_cap": 1871963558519.9998,
   "musk_votes_now": 0.8426779107419812,
   "cases": [
    {
     "label": "At market (0%)",
-    "ratio": 2.9942360955161313,
-    "tsla_price": 400.0,
+    "ratio": 2.9997824825986084,
+    "tsla_price": 413.73,
     "premium": 0.0,
-    "new_spcx_shares": 11835490518.751404,
-    "tesla_holders_pct": 0.46581175686878806,
-    "musk_votes_spacex_survives": 0.7373149844612324,
-    "musk_votes_tesla_survives": 0.3212829643083938,
+    "new_spcx_shares": 11857414044.363256,
+    "tesla_holders_pct": 0.4662722830621786,
+    "musk_votes_spacex_survives": 0.7371507536955224,
+    "musk_votes_tesla_survives": 0.3211585647955177,
     "passes_floor": false,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "20% premium",
-    "ratio": 3.5930833146193577,
-    "tsla_price": 480.0,
+    "ratio": 3.59973897911833,
+    "tsla_price": 496.476,
     "premium": 0.19999999999999996,
-    "new_spcx_shares": 14202588622.501684,
-    "tesla_holders_pct": 0.5113367722004813,
-    "musk_votes_spacex_survives": 0.7201219259013888,
-    "musk_votes_tesla_survives": 0.30898553190993233,
+    "new_spcx_shares": 14228896853.235907,
+    "tesla_holders_pct": 0.5117991848012831,
+    "musk_votes_spacex_survives": 0.7199367664430464,
+    "musk_votes_tesla_survives": 0.3088606228317668,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "30% premium",
-    "ratio": 3.892506924170971,
-    "tsla_price": 520.0,
+    "ratio": 3.899717227378191,
+    "tsla_price": 537.849,
     "premium": 0.30000000000000004,
-    "new_spcx_shares": 15386137674.376825,
-    "tesla_holders_pct": 0.5313083773251452,
-    "musk_votes_spacex_survives": 0.7119150798942024,
-    "musk_votes_tesla_survives": 0.30359070750141987,
+    "new_spcx_shares": 15414638257.672232,
+    "tesla_holders_pct": 0.5317691967514064,
+    "musk_votes_spacex_survives": 0.711720510977647,
+    "musk_votes_tesla_survives": 0.3034662287790943,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$450/TSLA",
-    "ratio": 3.368515607455648,
+    "ratio": 3.262761020881671,
     "tsla_price": 450.0,
-    "premium": 0.125,
-    "new_spcx_shares": 13314926833.59533,
-    "tesla_holders_pct": 0.4952042322955787,
-    "musk_votes_spacex_survives": 0.7264442392943069,
-    "musk_votes_tesla_survives": 0.3133433298689351,
+    "premium": 0.08766586904502938,
+    "new_spcx_shares": 12896904551.189096,
+    "tesla_holders_pct": 0.4872322616918696,
+    "musk_votes_spacex_survives": 0.7294728351497833,
+    "musk_votes_tesla_survives": 0.3154967562624763,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$500/TSLA",
-    "ratio": 3.742795119395164,
+    "ratio": 3.6252900232018566,
     "tsla_price": 500.0,
-    "premium": 0.25,
-    "new_spcx_shares": 14794363148.439253,
-    "tesla_holders_pct": 0.5215308909430978,
-    "musk_votes_spacex_survives": 0.7159872653287112,
-    "musk_votes_tesla_survives": 0.30623184835407113,
+    "premium": 0.20851763227225484,
+    "new_spcx_shares": 14329893945.765663,
+    "tesla_holders_pct": 0.5135662838773812,
+    "musk_votes_spacex_survives": 0.719227111808341,
+    "musk_votes_tesla_survives": 0.30838328567391254,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
@@ -377,8 +348,8 @@
    {
     "label": "1:1 market-cap parity (50/50)",
     "ratio": 3.4337598735928263,
-    "tsla_price": 458.71598151326566,
-    "premium": 0.14678995378316406,
+    "tsla_price": 473.58416176592254,
+    "premium": 0.14466961971798642,
     "new_spcx_shares": 13572821625.0,
     "tesla_holders_pct": 0.5,
     "musk_votes_spacex_survives": 0.724592282060252,
@@ -389,13 +360,13 @@
    },
    {
     "label": "Reverse: Tesla acquires SpaceX (at market)",
-    "ratio": 2.9942360955161313,
-    "tsla_price": 400.0,
+    "ratio": 2.9997824825986084,
+    "tsla_price": 413.73,
     "premium": 0.0,
-    "new_spcx_shares": 11835490518.751404,
-    "tesla_holders_pct": 0.46581175686878806,
-    "musk_votes_spacex_survives": 0.7373149844612324,
-    "musk_votes_tesla_survives": 0.3212829643083938,
+    "new_spcx_shares": 11857414044.363256,
+    "tesla_holders_pct": 0.4662722830621786,
+    "musk_votes_spacex_survives": 0.7371507536955224,
+    "musk_votes_tesla_survives": 0.3211585647955177,
     "passes_floor": false,
     "control_ok": false,
     "survivor": "Tesla",
@@ -408,11 +379,11 @@
    "Derived. 424B4 beneficial ownership: Musk holds 849,494,440 A + 5,569,053,075 B (84.4% of votes, counting about 350M option shares). Outstanding-basis votes are about 10 x 5.219B B + 0.849B A \u2248 53.04B of about 62.94B total, which is ~84.3% and matches the 424B4 figure.",
    "Schedule 13G/A filed Jun 16, 2026: 699,580,882 shares with voting rights. Excludes 423.7M award shares voted proportionally by proxy."
   ],
-  "parity_note": "1:1 market-cap parity works out to about $459 per TSLA at current prices (+15%), which clears the $450 floor.",
+  "parity_note": "1:1 market-cap parity works out to about $474 per TSLA at current prices (+14%), which clears the $450 floor.",
   "collar_note": "An all-stock deal at a fixed ratio leaves Tesla holders exposed if SPCX falls before the vote. To win an independent Tesla vote it likely needs downside protection (a collar or price floor). SpaceX holders would resist, because it shifts value to Tesla holders if SPCX drops. This is general M&A practice, not deal-specific.",
   "reverse_note": "Reverse case: Tesla acquires SpaceX. Tesla has one class of stock, so Musk's dual-class control would end. Shown for completeness; low probability.",
   "spcx_shares_src": "config (10-Q cover + Cursor shares)",
-  "prices_as_of": "last trade 2026-11-27 13:00 ET, fetched 2026-11-30 08:25 ET"
+  "prices_as_of": "last trade 2026-11-30 16:00 ET, fetched 2026-11-30 18:58 ET"
  },
  "blank_reasons": [
   {
@@ -436,7 +407,7 @@
    "label": "Merger process under way (committee or advisers working quietly)",
    "p": 0.1052768897687853,
    "src": null,
-   "note": "No committee, bank or law firm disclosed as of 2026-11-30 08:26 ET (EDGAR and news watcher).",
+   "note": "No committee, bank or law firm disclosed as of 2026-11-30 18:58 ET (EDGAR and news watcher).",
    "merger": true
   },
   {
@@ -444,7 +415,7 @@
    "label": "New comp/governance item being prepared",
    "p": 0.0696764241079891,
    "src": null,
-   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-11-30 08:26 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
+   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-11-30 18:58 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
    "merger": false
   },
   {
@@ -452,7 +423,7 @@
    "label": "Pairing with a product date (Roadster Oct 15, Optimus Gen 3)",
    "p": 0.0695297481791543,
    "src": null,
-   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-11-30 08:26 ET (news watcher).",
+   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-11-30 18:58 ET (news watcher).",
    "merger": false
   },
   {
@@ -475,7 +446,7 @@
  "leak_logodds": 0.0,
  "weeks_blank": 10,
  "fcc": {
-  "as_of": "2026-11-30 08:25 ET",
+  "as_of": "2026-11-30 18:58 ET",
   "filings": [],
   "note": "The SpaceX-Grain transfer applications were filed Oct 9 (ULS 0012212612 lead) and ask for expedited consent. On Nov 10, 2026 the FCC Wireless Bureau accepted them for filing in WT Docket 26-313 (Public Notice DA 26-1218): petitions/comments due Dec 1, oppositions Dec 8, so a grant is unlikely before mid-December. The earlier T-Mobile to Grain proceeding was WT 25-178. The FCC's informal goal is 180 days for transaction review (general practice)."
  },
@@ -492,12 +463,12 @@
   "On SpaceX's Oct 20 earnings call, Musk said the Tesla and SpaceX boards have each formed a special committee of independent directors to look at a merger. He called it a good idea but said no terms are agreed and there's no guarantee.",
   "Tesla's DEF 14A (Oct 19) still set a routine Dec 3 meeting with no merger item, so any deal goes the normal route: committee talks, fairness opinions, an S-4, then a separate announcement and a special meeting, most likely in 2027. Tesla needs 50% of all outstanding shares to approve.",
   "With committees confirmed and Bloomberg reporting (Nov 12) that talks are progressing, the rules model puts a merger letter or agreement by Jun 30, 2027 at 68%. That is a judgment call, not data.",
-  "Prediction markets price it at 89% on the liquidity-weighted Kalshi and Polymarket composite. Markets often move before the news hits the wire, so they get 51% of the weight, more when trading is heavy and less when it is thin. Dashboard number: 49% x 68.1% + 51% x 88.6% = 78.5%.",
+  "Prediction markets price it at 89% on the liquidity-weighted Kalshi and Polymarket composite. Markets often move before the news hits the wire, so they get 50% of the weight, more when trading is heavy and less when it is thin. Dashboard number: 50% x 68.1% + 50% x 89.1% = 78.6%.",
   "Catalysts to watch: Starship Flight 15 (NET Nov 20), the Nov 20 and Dec 18 monthly options expirations, the Dec 3 annual meeting Q&A, the Dec 8 SpaceX unlock, and any banker or law-firm hire by the committees. Unlock days and Starship launch days are less likely days for a deal letter."
  ],
  "kill": {
   "letter_by": "2027-06-30",
-  "p_letter": 0.7852096993889142,
+  "p_letter": 0.7859533279828508,
   "why": "If a routine meeting is set with no SpaceX language, the 2026-meeting merger path is closed. Letter odds by mid-2027 are modeled as 0.6 x the pre-kill merger share: a clean routine proxy is evidence against a live deal, but a 2027 special meeting is still possible. This is judgment, not data. For comparison, Polymarket's Jun 30, 2027 contract is shown in details.",
   "p_rules": 0.5637100779535781
  },
@@ -543,22 +514,17 @@
   "_why": "SpaceX agreed on Oct 8, 2026 to buy Grain's 800 MHz licenses, pending FCC consent. While it's pending, merger odds in the next 14 days get x0.9 (a soft reason to sequence the deal after approval). On approval, the following 5 days get x1.2. Each run checks ECFS (Grain/SpaceX filers, proceeding 25-178) and Google News for approval wording. Detection is heuristic, so confirm by hand."
  },
  "grain_check": {
-  "as_of": "2026-11-30 08:25 ET",
+  "as_of": "2026-11-30 18:58 ET",
   "approval_hits": [
    {
     "type": "news",
     "title": "FCC approves SpaceX\u2019s move on Grain\u2019s spectrum - Advanced Television",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXl6cjhDSFJ3OTVMaUNZLUJCeHdJVEFyZi0xaHVSRWNSZ3hBdlQ2bGJPU0otdllhekhrc1pZR25mTHZ0UE8wS194eHhmTFl6REVKd0FMRXpyeUwtcndfLVh2R0NoTWRtX1N0ZmJDYUl5b0JKMHBWcVJrRGc1MTZoQ181aTNBc0REX3JucEw5N0thMkptdUk0?oc=5"
-   },
-   {
-    "type": "news",
-    "title": "FCC accepts SpaceX's 800 MHz filing but has not approved the deal yet - Pasquale Pillitteri",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHVOMlAwdXllYXJRTE5CRkQ5TmR3RkJHb3ppYlFqeXNkX0pWVXZMYlFIU1hEZGRiSXE3d2pPTnBtVjZhTldUeDVfbjFxRDhZWWtJSDFoX3BkZmNtYzdudGpLc0k0UlNtc2tHMnlMeldaNU44Zi1ZdlJNOE4tRFVvS2tUcjhJblNYLUwwWlh4dS1TRklF?oc=5"
    }
   ]
  },
  "polymarket": {
-  "as_of": "2026-11-30 08:25 ET",
+  "as_of": "2026-11-30 18:58 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -580,46 +546,46 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.465,
+    "yes": 0.475,
     "closed": false,
-    "volume": 469032.3455149999,
-    "volume_24h": 7758.609689000001,
+    "volume": 484059.97053000005,
+    "volume_24h": 20187.207038,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.695,
+    "yes": 0.72,
     "closed": false,
-    "volume": 99592.921681,
-    "volume_24h": 1943.0222470000003,
+    "volume": 100728.1427,
+    "volume_24h": 2735.22649,
     "end": "2027-02-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-    "yes": 0.78,
+    "yes": 0.815,
     "closed": false,
-    "volume": 76490.36467899999,
-    "volume_24h": 1140.710283,
+    "volume": 77076.40233000001,
+    "volume_24h": 1145.337934,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.875,
+    "yes": 0.9,
     "closed": false,
-    "volume": 110670.046573,
-    "volume_24h": 2107.2466,
+    "volume": 110906.70546200001,
+    "volume_24h": 2287.493054,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.915,
+    "yes": 0.925,
     "closed": false,
-    "volume": 149012.29309,
-    "volume_24h": 526.6472729999999,
+    "volume": 149032.19309,
+    "volume_24h": 503.79,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -705,8 +671,8 @@
     "unlock_date": "2026-10-22"
    },
    "ok": true,
-   "as_of": "2026-11-28 00:46 ET",
-   "last_ok": "2026-11-28 00:46 ET",
+   "as_of": "2026-11-30 18:57 ET",
+   "last_ok": "2026-11-30 18:57 ET",
    "error": null
   },
   "starship": {
@@ -721,14 +687,26 @@
     }
    },
    "ok": true,
-   "as_of": "2026-11-28 00:46 ET",
-   "last_ok": "2026-11-28 00:46 ET",
+   "as_of": "2026-11-30 18:57 ET",
+   "last_ok": "2026-11-30 18:57 ET",
    "error": null
   },
   "grain": {
    "value": {
     "status": "pending",
     "filings": [
+     {
+      "id": "26110085503",
+      "date": "2026-11-30",
+      "type": "COMMENT",
+      "filers": [
+       "R. Neil Johnston MD"
+      ],
+      "proceedings": [
+       "26-313"
+      ],
+      "url": "https://www.fcc.gov/ecfs/document/26110085503/1"
+     },
      {
       "id": "26110084650",
       "date": "2026-11-16",
@@ -818,48 +796,36 @@
        "24-629"
       ],
       "url": "https://www.fcc.gov/ecfs/document/26110083691/1"
-     },
-     {
-      "id": "26110080153",
-      "date": "2026-10-09",
-      "type": "OTHER",
-      "filers": [
-       "Grain Management, LLC"
-      ],
-      "proceedings": [
-       "25-178"
-      ],
-      "url": "https://www.fcc.gov/ecfs/document/26110080153/1"
      }
     ]
    },
    "ok": true,
-   "as_of": "2026-11-28 00:46 ET",
-   "last_ok": "2026-11-28 00:46 ET",
+   "as_of": "2026-11-30 18:57 ET",
+   "last_ok": "2026-11-30 18:57 ET",
    "error": null
   },
   "prices": {
    "value": {
     "TSLA": {
-     "price": 400.0,
-     "prev_close": 380.14,
-     "as_of": "2026-11-27 13:00 ET"
+     "price": 413.73,
+     "prev_close": 400.0,
+     "as_of": "2026-11-30 16:00 ET"
     },
     "SPCX": {
-     "price": 133.59,
-     "prev_close": 127.44,
-     "as_of": "2026-11-27 13:00 ET"
+     "price": 137.92,
+     "prev_close": 133.59,
+     "as_of": "2026-11-30 16:00 ET"
     },
     "guard_warnings": [],
     "_guard": {
      "last_good": {
       "TSLA": {
-       "price": 400.0,
-       "time": "2026-11-27 13:00 ET"
+       "price": 413.73,
+       "time": "2026-11-30 16:00 ET"
       },
       "SPCX": {
-       "price": 133.59,
-       "time": "2026-11-27 13:00 ET"
+       "price": 137.92,
+       "time": "2026-11-30 16:00 ET"
       }
      },
      "closes": {
@@ -874,7 +840,8 @@
        "2026-11-23": 385.46,
        "2026-11-24": 384.68,
        "2026-11-25": 380.14,
-       "2026-11-27": 400.0
+       "2026-11-27": 400.0,
+       "2026-11-30": 413.73
       },
       "SPCX": {
        "2026-11-12": 139.94,
@@ -887,15 +854,16 @@
        "2026-11-23": 133.35,
        "2026-11-24": 125.81,
        "2026-11-25": 127.44,
-       "2026-11-27": 133.59
+       "2026-11-27": 133.59,
+       "2026-11-30": 137.92
       }
      },
      "pending": {}
     }
    },
    "ok": true,
-   "as_of": "2026-11-28 00:46 ET",
-   "last_ok": "2026-11-28 00:46 ET",
+   "as_of": "2026-11-30 18:57 ET",
+   "last_ok": "2026-11-30 18:57 ET",
    "error": null
   },
   "log": [
@@ -905,24 +873,24 @@
    "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
    "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
   ],
-  "prices_written": "2026-11-27T14:50-05:00"
+  "prices_written": "2026-11-30T18:57-05:00"
  },
  "pp": {
   "by": "2027-06-30",
-  "market_depth": 23800.150076,
+  "market_depth": 19861.929271,
   "data_issues": [],
   "model_version": "2026-11-15 calibration v2",
   "headline": {
-   "blend": 0.7852096993889142,
+   "blend": 0.7859533279828508,
    "rules": 0.6805210439399318,
-   "market": 0.8857929173693089,
+   "market": 0.8913856120257696,
    "nudge": 0.0,
-   "market_weight": 0.51,
+   "market_weight": 0.5,
    "near": {
     "by": "2026-12-31",
-    "blend": 0.31840144231953355,
+    "blend": 0.3127799901083307,
     "rules": 0.17361443365795692,
-    "market": 0.45751052907281303
+    "market": 0.4519455465587045
    }
   },
   "series": [
@@ -930,1279 +898,1279 @@
     "date": "2026-11-30",
     "rules": 0.002160727239053602,
     "market": 0.0,
-    "blend": 0.001058756347136265
+    "blend": 0.001080363619526801
    },
    {
     "date": "2026-12-01",
     "rules": 0.009664171721281317,
-    "market": 0.01475840416363913,
-    "blend": 0.012262230266883802
+    "market": 0.014578888598667886,
+    "blend": 0.012121530159974601
    },
    {
     "date": "2026-12-02",
     "rules": 0.017167616203509033,
-    "market": 0.02951680832727826,
-    "blend": 0.02346570418663134
+    "market": 0.029157777197335772,
+    "blend": 0.023162696700422404
    },
    {
     "date": "2026-12-03",
     "rules": 0.03217450516796446,
-    "market": 0.04427521249091739,
-    "blend": 0.03834586590267046
+    "market": 0.04373666579600366,
+    "blend": 0.037955585481984064
    },
    {
     "date": "2026-12-04",
     "rules": 0.039677949650192175,
-    "market": 0.05903361665455652,
-    "blend": 0.04954933982241799
+    "market": 0.058315554394671544,
+    "blend": 0.04899675202243186
    },
    {
     "date": "2026-12-05",
     "rules": 0.04230415521897188,
-    "market": 0.07379202081819565,
-    "blend": 0.058362966674575995
+    "market": 0.07289444299333943,
+    "blend": 0.05759929910615565
    },
    {
     "date": "2026-12-06",
     "rules": 0.044930360787751575,
-    "market": 0.08855042498183478,
-    "blend": 0.06717659352673401
+    "market": 0.08747333159200732,
+    "blend": 0.06620184618987945
    },
    {
     "date": "2026-12-07",
     "rules": 0.05243380526997929,
-    "market": 0.1033088291454739,
-    "blend": 0.07838006744648154
+    "market": 0.10205222019067521,
+    "blend": 0.07724301273032724
    },
    {
     "date": "2026-12-08",
     "rules": 0.055435183062870375,
-    "market": 0.11806723330911303,
-    "blend": 0.08737752868845414
+    "market": 0.11663110878934309,
+    "blend": 0.08603314592610672
    },
    {
     "date": "2026-12-09",
     "rules": 0.06293862754509809,
-    "market": 0.13282563747275217,
-    "blend": 0.09858100260820167
+    "market": 0.131209997388011,
+    "blend": 0.09707431246655454
    },
    {
     "date": "2026-12-10",
     "rules": 0.0704420720273258,
-    "market": 0.1475840416363913,
-    "blend": 0.1097844765279492
+    "market": 0.14578888598667886,
+    "blend": 0.10811547900700233
    },
    {
     "date": "2026-12-11",
     "rules": 0.07794551650955352,
-    "market": 0.16234244580003043,
-    "blend": 0.12098795044769675
+    "market": 0.16036777458534676,
+    "blend": 0.11915664554745015
    },
    {
     "date": "2026-12-12",
     "rules": 0.08057172207833321,
-    "market": 0.17710084996366957,
-    "blend": 0.12980157729985475
+    "market": 0.17494666318401464,
+    "blend": 0.1277591926311739
    },
    {
     "date": "2026-12-13",
     "rules": 0.08319792764711291,
-    "market": 0.1918592541273087,
-    "blend": 0.13861520415201278
+    "market": 0.18952555178268254,
+    "blend": 0.13636173971489773
    },
    {
     "date": "2026-12-14",
     "rules": 0.09070137212934062,
-    "market": 0.2066176582909478,
-    "blend": 0.14981867807176028
+    "market": 0.20410444038135042,
+    "blend": 0.14740290625534552
    },
    {
     "date": "2026-12-15",
     "rules": 0.09820481661156834,
-    "market": 0.22137606245458696,
-    "blend": 0.16102215199150782
+    "market": 0.21868332898001833,
+    "blend": 0.15844407279579334
    },
    {
     "date": "2026-12-16",
     "rules": 0.10570826109379605,
-    "market": 0.23613446661822607,
-    "blend": 0.17222562591125537
+    "market": 0.23326221757868618,
+    "blend": 0.1694852393362411
    },
    {
     "date": "2026-12-17",
     "rules": 0.11321170557602377,
-    "market": 0.2508928707818652,
-    "blend": 0.1834290998310029
+    "market": 0.24784110617735405,
+    "blend": 0.18052640587668892
    },
    {
     "date": "2026-12-18",
     "rules": 0.12071515005825148,
-    "market": 0.26565127494550433,
-    "blend": 0.19463257375075044
+    "market": 0.262419994776022,
+    "blend": 0.19156757241713673
    },
    {
     "date": "2026-12-19",
     "rules": 0.12334135562703118,
-    "market": 0.2804096791091435,
-    "blend": 0.20344620060290847
+    "market": 0.27699888337468986,
+    "blend": 0.20017011950086053
    },
    {
     "date": "2026-12-20",
     "rules": 0.12596756119581087,
-    "market": 0.2951680832727826,
-    "blend": 0.21225982745506644
+    "market": 0.2915777719733577,
+    "blend": 0.2087726665845843
    },
    {
     "date": "2026-12-21",
     "rules": 0.1334710056780386,
-    "market": 0.3099264874364217,
-    "blend": 0.22346330137481396
+    "market": 0.3061566605720256,
+    "blend": 0.2198138331250321
    },
    {
     "date": "2026-12-22",
     "rules": 0.14097445016026633,
-    "market": 0.32468489160006087,
-    "blend": 0.23466677529456154
+    "market": 0.3207355491706935,
+    "blend": 0.23085499966547993
    },
    {
     "date": "2026-12-23",
     "rules": 0.14847789464249406,
-    "market": 0.33944329576369997,
-    "blend": 0.24587024921430906
+    "market": 0.33531443776936143,
+    "blend": 0.24189616620592774
    },
    {
     "date": "2026-12-24",
     "rules": 0.15222961688360792,
-    "market": 0.35420169992733913,
-    "blend": 0.25523537923591083
+    "market": 0.3498933263680293,
+    "blend": 0.2510614716258186
    },
    {
     "date": "2026-12-25",
     "rules": 0.15598133912472179,
-    "market": 0.36896010409097824,
-    "blend": 0.26460050925751255
+    "market": 0.3644722149666972,
+    "blend": 0.2602267770457095
    },
    {
     "date": "2026-12-26",
     "rules": 0.15729444190911163,
-    "market": 0.3837185082546174,
-    "blend": 0.2727707157453196
+    "market": 0.3790511035653651,
+    "blend": 0.2681727727372384
    },
    {
     "date": "2026-12-27",
     "rules": 0.15860754469350147,
-    "market": 0.3984769124182565,
-    "blend": 0.28094092223312656
+    "market": 0.39362999216403294,
+    "blend": 0.2761187684287672
    },
    {
     "date": "2026-12-28",
     "rules": 0.16235926693461533,
-    "market": 0.4132353165818956,
-    "blend": 0.2903060522547283
+    "market": 0.40820888076270084,
+    "blend": 0.28528407384865806
    },
    {
     "date": "2026-12-29",
     "rules": 0.1661109891757292,
-    "market": 0.42799372074553477,
-    "blend": 0.29967118227633005
+    "market": 0.4227877693613687,
+    "blend": 0.29444937926854897
    },
    {
     "date": "2026-12-30",
     "rules": 0.16986271141684306,
-    "market": 0.4427521249091739,
-    "blend": 0.3090363122979318
+    "market": 0.43736665796003665,
+    "blend": 0.3036146846884399
    },
    {
     "date": "2026-12-31",
     "rules": 0.17361443365795692,
-    "market": 0.45751052907281303,
-    "blend": 0.31840144231953355
+    "market": 0.4519455465587045,
+    "blend": 0.3127799901083307
    },
    {
     "date": "2027-01-01",
     "rules": 0.17687578133440346,
-    "market": 0.465935908444216,
-    "blend": 0.32429644616040787
+    "market": 0.4532439136302295,
+    "blend": 0.31505984748231647
    },
    {
     "date": "2027-01-02",
     "rules": 0.17915872470791602,
-    "market": 0.474361287815619,
-    "blend": 0.32971203189284454
+    "market": 0.4545422807017544,
+    "blend": 0.3168505027048352
    },
    {
     "date": "2027-01-03",
     "rules": 0.1814416680814286,
-    "market": 0.48278666718702196,
-    "blend": 0.3351276176252812
+    "market": 0.4558406477732794,
+    "blend": 0.318641157927354
    },
    {
     "date": "2027-01-04",
     "rules": 0.18796436343432166,
-    "market": 0.49121204655842493,
-    "blend": 0.3426206818276143
+    "market": 0.45713901484480435,
+    "blend": 0.322551689139563
    },
    {
     "date": "2027-01-05",
     "rules": 0.19448705878721473,
-    "market": 0.49963742592982785,
-    "blend": 0.3501137460299474
+    "market": 0.4584373819163293,
+    "blend": 0.326462220351772
    },
    {
     "date": "2027-01-06",
     "rules": 0.2010097541401078,
-    "market": 0.5080628053012308,
-    "blend": 0.3576068102322805
+    "market": 0.45973574898785424,
+    "blend": 0.33037275156398105
    },
    {
     "date": "2027-01-07",
     "rules": 0.20753244949300087,
-    "market": 0.5164881846726338,
-    "blend": 0.36509987443461367
+    "market": 0.4610341160593792,
+    "blend": 0.33428328277619
    },
    {
     "date": "2027-01-08",
     "rules": 0.21405514484589394,
-    "market": 0.5249135640440368,
-    "blend": 0.3725929386369468
+    "market": 0.4623324831309042,
+    "blend": 0.3381938139883991
    },
    {
     "date": "2027-01-09",
     "rules": 0.2163380882194065,
-    "market": 0.5333389434154397,
-    "blend": 0.3780085243693835
+    "market": 0.46363085020242917,
+    "blend": 0.33998446921091785
    },
    {
     "date": "2027-01-10",
     "rules": 0.21862103159291907,
-    "market": 0.5417643227868427,
-    "blend": 0.3834241101018201
+    "market": 0.4649292172739541,
+    "blend": 0.3417751244334366
    },
    {
     "date": "2027-01-11",
     "rules": 0.22514372694581214,
-    "market": 0.5501897021582457,
-    "blend": 0.39091717430415324
+    "market": 0.46622758434547906,
+    "blend": 0.3456856556456456
    },
    {
     "date": "2027-01-12",
     "rules": 0.2316664222987052,
-    "market": 0.5586150815296487,
-    "blend": 0.3984102385064864
+    "market": 0.46752595141700404,
+    "blend": 0.34959618685785465
    },
    {
     "date": "2027-01-13",
     "rules": 0.23818911765159828,
-    "market": 0.5670404609010516,
-    "blend": 0.4059033027088195
+    "market": 0.468824318488529,
+    "blend": 0.3535067180700636
    },
    {
     "date": "2027-01-14",
     "rules": 0.24471181300449135,
-    "market": 0.5754658402724546,
-    "blend": 0.4133963669111526
+    "market": 0.47012268556005393,
+    "blend": 0.35741724928227264
    },
    {
     "date": "2027-01-15",
     "rules": 0.2512345083573844,
-    "market": 0.5838912196438576,
-    "blend": 0.42088943111348576
+    "market": 0.4714210526315789,
+    "blend": 0.36132778049448167
    },
    {
     "date": "2027-01-16",
     "rules": 0.253517451730897,
-    "market": 0.5923165990152606,
-    "blend": 0.4263050168459225
+    "market": 0.4877749944035419,
+    "blend": 0.37064622306721945
    },
    {
     "date": "2027-01-17",
     "rules": 0.2558003951044096,
-    "market": 0.6007419783866634,
-    "blend": 0.4317206025783591
+    "market": 0.5041289361755049,
+    "blend": 0.37996466563995723
    },
    {
     "date": "2027-01-18",
     "rules": 0.2623230904573027,
-    "market": 0.6091673577580665,
-    "blend": 0.43921366678069224
+    "market": 0.520482877947468,
+    "blend": 0.3914029842023853
    },
    {
     "date": "2027-01-19",
     "rules": 0.26884578581019575,
-    "market": 0.6175927371294694,
-    "blend": 0.44670673098302527
+    "market": 0.5368368197194309,
+    "blend": 0.40284130276481334
    },
    {
     "date": "2027-01-20",
     "rules": 0.2753684811630888,
-    "market": 0.6260181165008725,
-    "blend": 0.45419979518535847
+    "market": 0.5531907614913939,
+    "blend": 0.4142796213272414
    },
    {
     "date": "2027-01-21",
     "rules": 0.2818911765159819,
-    "market": 0.6344434958722753,
-    "blend": 0.46169285938769156
+    "market": 0.5695447032633569,
+    "blend": 0.42571793988966944
    },
    {
     "date": "2027-01-22",
     "rules": 0.28841387186887496,
-    "market": 0.6428688752436784,
-    "blend": 0.46918592359002476
+    "market": 0.5858986450353199,
+    "blend": 0.4371562584520974
    },
    {
     "date": "2027-01-23",
     "rules": 0.29069681524238755,
-    "market": 0.6512942546150813,
-    "blend": 0.47460150932246137
+    "market": 0.6022525868072829,
+    "blend": 0.4464747010248352
    },
    {
     "date": "2027-01-24",
     "rules": 0.29297975861590014,
-    "market": 0.6597196339864843,
-    "blend": 0.48001709505489804
+    "market": 0.6186065285792459,
+    "blend": 0.45579314359757306
    },
    {
     "date": "2027-01-25",
     "rules": 0.2995024539687932,
-    "market": 0.6681450133578872,
-    "blend": 0.4875101592572312
+    "market": 0.6349604703512088,
+    "blend": 0.467231462160001
    },
    {
     "date": "2027-01-26",
     "rules": 0.3060251493216863,
-    "market": 0.6765703927292902,
-    "blend": 0.49500322345956427
+    "market": 0.6513144121231719,
+    "blend": 0.47866978072242905
    },
    {
     "date": "2027-01-27",
     "rules": 0.31254784467457936,
-    "market": 0.6849957721006932,
-    "blend": 0.5024962876618975
+    "market": 0.6676683538951349,
+    "blend": 0.4901080992848571
    },
    {
     "date": "2027-01-28",
     "rules": 0.3190705400274724,
-    "market": 0.6934211514720962,
-    "blend": 0.5099893518642306
+    "market": 0.6840222956670978,
+    "blend": 0.5015464178472852
    },
    {
     "date": "2027-01-29",
     "rules": 0.3255932353803655,
-    "market": 0.7018465308434991,
-    "blend": 0.5174824160665636
+    "market": 0.7003762374390609,
+    "blend": 0.5129847364097132
    },
    {
     "date": "2027-01-30",
     "rules": 0.3278761787538781,
-    "market": 0.7102719102149021,
-    "blend": 0.5228980017990004
+    "market": 0.7167301792110238,
+    "blend": 0.5223031789824509
    },
    {
     "date": "2027-01-31",
     "rules": 0.3301591221273907,
-    "market": 0.7186972895863051,
-    "blend": 0.5283135875314371
+    "market": 0.7330841209829868,
+    "blend": 0.5316216215551888
    },
    {
     "date": "2027-02-01",
     "rules": 0.33473645219959636,
-    "market": 0.7211032055452543,
-    "blend": 0.5317834964058819
+    "market": 0.7358346639049907,
+    "blend": 0.5352855580522935
    },
    {
     "date": "2027-02-02",
     "rules": 0.33931378227180203,
-    "market": 0.7235091215042037,
-    "blend": 0.5352534052803268
+    "market": 0.7385852068269947,
+    "blend": 0.5389494945493983
    },
    {
     "date": "2027-02-03",
     "rules": 0.3438911123440077,
-    "market": 0.7259150374631529,
-    "blend": 0.5387233141547718
+    "market": 0.7413357497489986,
+    "blend": 0.5426134310465032
    },
    {
     "date": "2027-02-04",
     "rules": 0.3484684424162134,
-    "market": 0.7283209534221021,
-    "blend": 0.5421932230292166
+    "market": 0.7440862926710026,
+    "blend": 0.546277367543608
    },
    {
     "date": "2027-02-05",
     "rules": 0.35304577248841906,
-    "market": 0.7307268693810514,
-    "blend": 0.5456631319036616
+    "market": 0.7468368355930065,
+    "blend": 0.5499413040407128
    },
    {
     "date": "2027-02-06",
     "rules": 0.35464783801369104,
-    "market": 0.7331327853400007,
-    "blend": 0.547675161150109
+    "market": 0.7495873785150104,
+    "blend": 0.5521176082643507
    },
    {
     "date": "2027-02-07",
     "rules": 0.356249903538963,
-    "market": 0.7355387012989499,
-    "blend": 0.5496871903965563
+    "market": 0.7523379214370144,
+    "blend": 0.5542939124879886
    },
    {
     "date": "2027-02-08",
     "rules": 0.3608272336111687,
-    "market": 0.7379446172578992,
-    "blend": 0.5531570992710013
+    "market": 0.7550884643590183,
+    "blend": 0.5579578489850935
    },
    {
     "date": "2027-02-09",
     "rules": 0.3654045636833744,
-    "market": 0.7403505332168485,
-    "blend": 0.5566270081454462
+    "market": 0.7578390072810223,
+    "blend": 0.5616217854821983
    },
    {
     "date": "2027-02-10",
     "rules": 0.36998189375558005,
-    "market": 0.7427564491757978,
-    "blend": 0.5600969170198911
+    "market": 0.7605895502030262,
+    "blend": 0.5652857219793032
    },
    {
     "date": "2027-02-11",
     "rules": 0.3745592238277857,
-    "market": 0.745162365134747,
-    "blend": 0.563566825894336
+    "market": 0.7633400931250302,
+    "blend": 0.568949658476408
    },
    {
     "date": "2027-02-12",
     "rules": 0.3791365538999914,
-    "market": 0.7475682810936962,
-    "blend": 0.5670367347687808
+    "market": 0.7660906360470341,
+    "blend": 0.5726135949735127
    },
    {
     "date": "2027-02-13",
     "rules": 0.3807386194252634,
-    "market": 0.7499741970526456,
-    "blend": 0.5690487640152283
+    "market": 0.768841178969038,
+    "blend": 0.5747898991971507
    },
    {
     "date": "2027-02-14",
     "rules": 0.38234068495053536,
-    "market": 0.7523801130115948,
-    "blend": 0.5710607932616757
+    "market": 0.771591721891042,
+    "blend": 0.5769662034207886
    },
    {
     "date": "2027-02-15",
     "rules": 0.38691801502274104,
-    "market": 0.754786028970544,
-    "blend": 0.5745307021361206
+    "market": 0.7743422648130459,
+    "blend": 0.5806301399178935
    },
    {
     "date": "2027-02-16",
     "rules": 0.3914953450949467,
-    "market": 0.7571919449294934,
-    "blend": 0.5780006110105655
+    "market": 0.7770928077350499,
+    "blend": 0.5842940764149983
    },
    {
     "date": "2027-02-17",
     "rules": 0.3960726751671524,
-    "market": 0.7595978608884426,
-    "blend": 0.5814705198850104
+    "market": 0.7798433506570538,
+    "blend": 0.5879580129121031
    },
    {
     "date": "2027-02-18",
     "rules": 0.40065000523935806,
-    "market": 0.7620037768473918,
-    "blend": 0.5849404287594553
+    "market": 0.7825938935790577,
+    "blend": 0.5916219494092079
    },
    {
     "date": "2027-02-19",
     "rules": 0.40522733531156374,
-    "market": 0.7644096928063411,
-    "blend": 0.5884103376339002
+    "market": 0.7853444365010617,
+    "blend": 0.5952858859063127
    },
    {
     "date": "2027-02-20",
     "rules": 0.4068294008368357,
-    "market": 0.7668156087652904,
-    "blend": 0.5904223668803477
+    "market": 0.7880949794230656,
+    "blend": 0.5974621901299506
    },
    {
     "date": "2027-02-21",
     "rules": 0.4084314663621077,
-    "market": 0.7692215247242397,
-    "blend": 0.592434396126795
+    "market": 0.7908455223450696,
+    "blend": 0.5996384943535886
    },
    {
     "date": "2027-02-22",
     "rules": 0.4130087964343134,
-    "market": 0.7716274406831889,
-    "blend": 0.5959043050012398
+    "market": 0.7935960652670735,
+    "blend": 0.6033024308506935
    },
    {
     "date": "2027-02-23",
     "rules": 0.41758612650651905,
-    "market": 0.7740333566421382,
-    "blend": 0.5993742138756848
+    "market": 0.7963466081890774,
+    "blend": 0.6069663673477983
    },
    {
     "date": "2027-02-24",
     "rules": 0.4221634565787247,
-    "market": 0.7764392726010875,
-    "blend": 0.6028441227501298
+    "market": 0.7990971511110814,
+    "blend": 0.610630303844903
    },
    {
     "date": "2027-02-25",
     "rules": 0.4267407866509304,
-    "market": 0.7788451885600367,
-    "blend": 0.6063140316245746
+    "market": 0.8018476940330853,
+    "blend": 0.6142942403420079
    },
    {
     "date": "2027-02-26",
     "rules": 0.4313181167231361,
-    "market": 0.781251104518986,
-    "blend": 0.6097839404990195
+    "market": 0.8045982369550893,
+    "blend": 0.6179581768391127
    },
    {
     "date": "2027-02-27",
     "rules": 0.43292018224840806,
-    "market": 0.7836570204779353,
-    "blend": 0.6117959697454669
+    "market": 0.8073487798770932,
+    "blend": 0.6201344810627506
    },
    {
     "date": "2027-02-28",
     "rules": 0.43452224777368004,
-    "market": 0.7860629364368845,
-    "blend": 0.6138079989919143
+    "market": 0.8100993227990971,
+    "blend": 0.6223107852863886
    },
    {
     "date": "2027-03-01",
     "rules": 0.4374115923375308,
-    "market": 0.7885576804227915,
-    "blend": 0.6164960972610137
+    "market": 0.8121896672249327,
+    "blend": 0.6248006297812317
    },
    {
     "date": "2027-03-02",
     "rules": 0.44030093690138156,
-    "market": 0.7910524244086984,
-    "blend": 0.6191841955301132
+    "market": 0.8142800116507682,
+    "blend": 0.6272904742760749
    },
    {
     "date": "2027-03-03",
     "rules": 0.4431902814652323,
-    "market": 0.7935471683946054,
-    "blend": 0.6218722937992125
+    "market": 0.8163703560766039,
+    "blend": 0.6297803187709181
    },
    {
     "date": "2027-03-04",
     "rules": 0.4460796260290831,
-    "market": 0.7960419123805124,
-    "blend": 0.624560392068312
+    "market": 0.8184607005024395,
+    "blend": 0.6322701632657612
    },
    {
     "date": "2027-03-05",
     "rules": 0.44896897059293384,
-    "market": 0.7985366563664192,
-    "blend": 0.6272484903374114
+    "market": 0.820551044928275,
+    "blend": 0.6347600077606044
    },
    {
     "date": "2027-03-06",
     "rules": 0.44998024119028157,
-    "market": 0.8010314003523262,
-    "blend": 0.6290163323629243
+    "market": 0.8226413893541106,
+    "blend": 0.6363108152721961
    },
    {
     "date": "2027-03-07",
     "rules": 0.4509915117876293,
-    "market": 0.8035261443382332,
-    "blend": 0.6307841743884373
+    "market": 0.8247317337799461,
+    "blend": 0.6378616227837877
    },
    {
     "date": "2027-03-08",
     "rules": 0.45388085635148007,
-    "market": 0.8060208883241401,
-    "blend": 0.6334722726575367
+    "market": 0.8268220782057818,
+    "blend": 0.6403514672786309
    },
    {
     "date": "2027-03-09",
     "rules": 0.4567702009153308,
-    "market": 0.8085156323100471,
-    "blend": 0.6361603709266361
+    "market": 0.8289124226316174,
+    "blend": 0.6428413117734741
    },
    {
     "date": "2027-03-10",
     "rules": 0.4596595454791816,
-    "market": 0.8110103762959541,
-    "blend": 0.6388484691957356
+    "market": 0.8310027670574529,
+    "blend": 0.6453311562683173
    },
    {
     "date": "2027-03-11",
     "rules": 0.46254889004303235,
-    "market": 0.813505120281861,
-    "blend": 0.6415365674648349
+    "market": 0.8330931114832885,
+    "blend": 0.6478210007631604
    },
    {
     "date": "2027-03-12",
     "rules": 0.4654382346068831,
-    "market": 0.8159998642677679,
-    "blend": 0.6442246657339343
+    "market": 0.835183455909124,
+    "blend": 0.6503108452580035
    },
    {
     "date": "2027-03-13",
     "rules": 0.46644950520423084,
-    "market": 0.8184946082536749,
-    "blend": 0.6459925077594474
+    "market": 0.8372738003349597,
+    "blend": 0.6518616527695953
    },
    {
     "date": "2027-03-14",
     "rules": 0.4674607758015786,
-    "market": 0.8209893522395819,
-    "blend": 0.6477603497849602
+    "market": 0.8393641447607952,
+    "blend": 0.6534124602811869
    },
    {
     "date": "2027-03-15",
     "rules": 0.47035012036542934,
-    "market": 0.8234840962254888,
-    "blend": 0.6504484480540597
+    "market": 0.8414544891866308,
+    "blend": 0.6559023047760301
    },
    {
     "date": "2027-03-16",
     "rules": 0.4732394649292801,
-    "market": 0.8259788402113958,
-    "blend": 0.6531365463231591
+    "market": 0.8435448336124663,
+    "blend": 0.6583921492708732
    },
    {
     "date": "2027-03-17",
     "rules": 0.47612880949313086,
-    "market": 0.8284735841973028,
-    "blend": 0.6558246445922585
+    "market": 0.8456351780383019,
+    "blend": 0.6608819937657164
    },
    {
     "date": "2027-03-18",
     "rules": 0.4790181540569816,
-    "market": 0.8309683281832096,
-    "blend": 0.658512742861358
+    "market": 0.8477255224641376,
+    "blend": 0.6633718382605596
    },
    {
     "date": "2027-03-19",
     "rules": 0.4819074986208324,
-    "market": 0.8334630721691166,
-    "blend": 0.6612008411304573
+    "market": 0.8498158668899731,
+    "blend": 0.6658616827554027
    },
    {
     "date": "2027-03-20",
     "rules": 0.4829187692181801,
-    "market": 0.8359578161550236,
-    "blend": 0.6629686831559704
+    "market": 0.8519062113158087,
+    "blend": 0.6674124902669945
    },
    {
     "date": "2027-03-21",
     "rules": 0.48393003981552785,
-    "market": 0.8384525601409305,
-    "blend": 0.6647365251814832
+    "market": 0.8539965557416442,
+    "blend": 0.668963297778586
    },
    {
     "date": "2027-03-22",
     "rules": 0.4868193843793786,
-    "market": 0.8409473041268375,
-    "blend": 0.6674246234505826
+    "market": 0.8560869001674798,
+    "blend": 0.6714531422734292
    },
    {
     "date": "2027-03-23",
     "rules": 0.48970872894322937,
-    "market": 0.8434420481127445,
-    "blend": 0.6701127217196821
+    "market": 0.8581772445933153,
+    "blend": 0.6739429867682724
    },
    {
     "date": "2027-03-24",
     "rules": 0.4925980735070801,
-    "market": 0.8459367920986514,
-    "blend": 0.6728008199887814
+    "market": 0.860267589019151,
+    "blend": 0.6764328312631156
    },
    {
     "date": "2027-03-25",
     "rules": 0.4954874180709309,
-    "market": 0.8484315360845583,
-    "blend": 0.6754889182578809
+    "market": 0.8623579334449866,
+    "blend": 0.6789226757579587
    },
    {
     "date": "2027-03-26",
     "rules": 0.49837676263478164,
-    "market": 0.8509262800704653,
-    "blend": 0.6781770165269804
+    "market": 0.8644482778708221,
+    "blend": 0.6814125202528019
    },
    {
     "date": "2027-03-27",
     "rules": 0.4993880332321294,
-    "market": 0.8534210240563722,
-    "blend": 0.6799448585524932
+    "market": 0.8665386222966577,
+    "blend": 0.6829633277643935
    },
    {
     "date": "2027-03-28",
     "rules": 0.5003993038294772,
-    "market": 0.8559157680422792,
-    "blend": 0.6817127005780063
+    "market": 0.8686289667224932,
+    "blend": 0.6845141352759851
    },
    {
     "date": "2027-03-29",
     "rules": 0.5032886483933279,
-    "market": 0.8584105120281862,
-    "blend": 0.6844007988471056
+    "market": 0.8707193111483289,
+    "blend": 0.6870039797708284
    },
    {
     "date": "2027-03-30",
     "rules": 0.5061779929571786,
-    "market": 0.8609052560140931,
-    "blend": 0.687088897116205
+    "market": 0.8728096555741645,
+    "blend": 0.6894938242656715
    },
    {
     "date": "2027-03-31",
     "rules": 0.5090673375210293,
-    "market": 0.8634000000000001,
-    "blend": 0.6897769953853043
+    "market": 0.8749,
+    "blend": 0.6919836687605146
    },
    {
     "date": "2027-04-01",
     "rules": 0.5114720178354599,
-    "market": 0.864146430578977,
-    "blend": 0.6913359683346536
+    "market": 0.875449520400859,
+    "blend": 0.6934607691181595
    },
    {
     "date": "2027-04-02",
     "rules": 0.5138766981498906,
-    "market": 0.8648928611579539,
-    "blend": 0.6928949412840029
+    "market": 0.875999040801718,
+    "blend": 0.6949378694758043
    },
    {
     "date": "2027-04-03",
     "rules": 0.5147183362599412,
-    "market": 0.8656392917369309,
-    "blend": 0.6936880235532059
+    "market": 0.876548561202577,
+    "blend": 0.6956334487312591
    },
    {
     "date": "2027-04-04",
     "rules": 0.5155599743699919,
-    "market": 0.8663857223159078,
-    "blend": 0.694481105822409
+    "market": 0.8770980816034359,
+    "blend": 0.6963290279867139
    },
    {
     "date": "2027-04-05",
     "rules": 0.5179646546844225,
-    "market": 0.8671321528948848,
-    "blend": 0.6960400787717582
+    "market": 0.8776476020042949,
+    "blend": 0.6978061283443587
    },
    {
     "date": "2027-04-06",
     "rules": 0.5203693349988532,
-    "market": 0.8678785834738618,
-    "blend": 0.6975990517211076
+    "market": 0.8781971224051539,
+    "blend": 0.6992832287020035
    },
    {
     "date": "2027-04-07",
     "rules": 0.5227740153132838,
-    "market": 0.8686250140528388,
-    "blend": 0.6991580246704568
+    "market": 0.8787466428060129,
+    "blend": 0.7007603290596484
    },
    {
     "date": "2027-04-08",
     "rules": 0.5251786956277145,
-    "market": 0.8693714446318157,
-    "blend": 0.7007169976198061
+    "market": 0.8792961632068719,
+    "blend": 0.7022374294172932
    },
    {
     "date": "2027-04-09",
     "rules": 0.5275833759421451,
-    "market": 0.8701178752107926,
-    "blend": 0.7022759705691553
+    "market": 0.8798456836077309,
+    "blend": 0.703714529774938
    },
    {
     "date": "2027-04-10",
     "rules": 0.5284250140521958,
-    "market": 0.8708643057897696,
-    "blend": 0.7030690528383584
+    "market": 0.8803952040085898,
+    "blend": 0.7044101090303928
    },
    {
     "date": "2027-04-11",
     "rules": 0.5292666521622464,
-    "market": 0.8716107363687465,
-    "blend": 0.7038621351075616
+    "market": 0.8809447244094488,
+    "blend": 0.7051056882858476
    },
    {
     "date": "2027-04-12",
     "rules": 0.5316713324766771,
-    "market": 0.8723571669477235,
-    "blend": 0.7054211080569107
+    "market": 0.8814942448103078,
+    "blend": 0.7065827886434924
    },
    {
     "date": "2027-04-13",
     "rules": 0.5340760127911077,
-    "market": 0.8731035975267004,
-    "blend": 0.7069800810062601
+    "market": 0.8820437652111668,
+    "blend": 0.7080598890011373
    },
    {
     "date": "2027-04-14",
     "rules": 0.5364806931055384,
-    "market": 0.8738500281056774,
-    "blend": 0.7085390539556092
+    "market": 0.8825932856120258,
+    "blend": 0.7095369893587821
    },
    {
     "date": "2027-04-15",
     "rules": 0.538885373419969,
-    "market": 0.8745964586846544,
-    "blend": 0.7100980269049586
+    "market": 0.8831428060128848,
+    "blend": 0.7110140897164269
    },
    {
     "date": "2027-04-16",
     "rules": 0.5412900537343996,
-    "market": 0.8753428892636314,
-    "blend": 0.7116569998543079
+    "market": 0.8836923264137438,
+    "blend": 0.7124911900740718
    },
    {
     "date": "2027-04-17",
     "rules": 0.5421316918444503,
-    "market": 0.8760893198426083,
-    "blend": 0.7124500821235109
+    "market": 0.8842418468146028,
+    "blend": 0.7131867693295266
    },
    {
     "date": "2027-04-18",
     "rules": 0.542973329954501,
-    "market": 0.8768357504215852,
-    "blend": 0.713243164392714
+    "market": 0.8847913672154618,
+    "blend": 0.7138823485849815
    },
    {
     "date": "2027-04-19",
     "rules": 0.5453780102689316,
-    "market": 0.8775821810005622,
-    "blend": 0.7148021373420632
+    "market": 0.8853408876163208,
+    "blend": 0.7153594489426263
    },
    {
     "date": "2027-04-20",
     "rules": 0.5477826905833623,
-    "market": 0.8783286115795391,
-    "blend": 0.7163611102914125
+    "market": 0.8858904080171798,
+    "blend": 0.7168365493002711
    },
    {
     "date": "2027-04-21",
     "rules": 0.5501873708977929,
-    "market": 0.8790750421585161,
-    "blend": 0.7179200832407617
+    "market": 0.8864399284180388,
+    "blend": 0.7183136496579159
    },
    {
     "date": "2027-04-22",
     "rules": 0.5525920512122235,
-    "market": 0.879821472737493,
-    "blend": 0.719479056190111
+    "market": 0.8869894488188977,
+    "blend": 0.7197907500155607
    },
    {
     "date": "2027-04-23",
     "rules": 0.5549967315266542,
-    "market": 0.88056790331647,
-    "blend": 0.7210380291394602
+    "market": 0.8875389692197567,
+    "blend": 0.7212678503732055
    },
    {
     "date": "2027-04-24",
     "rules": 0.5558383696367049,
-    "market": 0.8813143338954469,
-    "blend": 0.7218311114086633
+    "market": 0.8880884896206157,
+    "blend": 0.7219634296286603
    },
    {
     "date": "2027-04-25",
     "rules": 0.5566800077467555,
-    "market": 0.8820607644744238,
-    "blend": 0.7226241936778663
+    "market": 0.8886380100214747,
+    "blend": 0.7226590088841152
    },
    {
     "date": "2027-04-26",
     "rules": 0.5590846880611862,
-    "market": 0.8828071950534009,
-    "blend": 0.7241831666272157
+    "market": 0.8891875304223337,
+    "blend": 0.72413610924176
    },
    {
     "date": "2027-04-27",
     "rules": 0.5614893683756168,
-    "market": 0.8835536256323778,
-    "blend": 0.7257421395765649
+    "market": 0.8897370508231927,
+    "blend": 0.7256132095994048
    },
    {
     "date": "2027-04-28",
     "rules": 0.5638940486900474,
-    "market": 0.8843000562113548,
-    "blend": 0.7273011125259141
+    "market": 0.8902865712240516,
+    "blend": 0.7270903099570496
    },
    {
     "date": "2027-04-29",
     "rules": 0.5662987290044781,
-    "market": 0.8850464867903317,
-    "blend": 0.7288600854752634
+    "market": 0.8908360916249106,
+    "blend": 0.7285674103146944
    },
    {
     "date": "2027-04-30",
     "rules": 0.5687034093189087,
-    "market": 0.8857929173693087,
-    "blend": 0.7304190584246126
+    "market": 0.8913856120257696,
+    "blend": 0.7300445106723392
    },
    {
     "date": "2027-05-01",
     "rules": 0.5695553532017356,
-    "market": 0.8857929173693087,
-    "blend": 0.7308365109271979
+    "market": 0.8913856120257696,
+    "blend": 0.7304704826137526
    },
    {
     "date": "2027-05-02",
     "rules": 0.5704072970845624,
-    "market": 0.8857929173693087,
-    "blend": 0.731253963429783
+    "market": 0.8913856120257696,
+    "blend": 0.7308964545551659
    },
    {
     "date": "2027-05-03",
     "rules": 0.5728414224640677,
-    "market": 0.8857929173693087,
-    "blend": 0.7324466848657406
+    "market": 0.8913856120257696,
+    "blend": 0.7321135172449187
    },
    {
     "date": "2027-05-04",
     "rules": 0.5752755478435729,
-    "market": 0.8857929173693087,
-    "blend": 0.7336394063016982
+    "market": 0.8913856120257696,
+    "blend": 0.7333305799346712
    },
    {
     "date": "2027-05-05",
     "rules": 0.5777096732230782,
-    "market": 0.8857929173693087,
-    "blend": 0.7348321277376557
+    "market": 0.8913856120257696,
+    "blend": 0.734547642624424
    },
    {
     "date": "2027-05-06",
     "rules": 0.5801437986025835,
-    "market": 0.8857929173693087,
-    "blend": 0.7360248491736133
+    "market": 0.8913856120257696,
+    "blend": 0.7357647053141765
    },
    {
     "date": "2027-05-07",
     "rules": 0.5825779239820887,
-    "market": 0.8857929173693087,
-    "blend": 0.7372175706095709
+    "market": 0.8913856120257696,
+    "blend": 0.7369817680039292
    },
    {
     "date": "2027-05-08",
     "rules": 0.5834298678649156,
-    "market": 0.8857929173693087,
-    "blend": 0.737635023112156
+    "market": 0.8913856120257696,
+    "blend": 0.7374077399453426
    },
    {
     "date": "2027-05-09",
     "rules": 0.5842818117477424,
-    "market": 0.8857929173693087,
-    "blend": 0.7380524756147412
+    "market": 0.8913856120257696,
+    "blend": 0.737833711886756
    },
    {
     "date": "2027-05-10",
     "rules": 0.5867159371272477,
-    "market": 0.8857929173693087,
-    "blend": 0.7392451970506988
+    "market": 0.8913856120257696,
+    "blend": 0.7390507745765087
    },
    {
     "date": "2027-05-11",
     "rules": 0.589150062506753,
-    "market": 0.8857929173693087,
-    "blend": 0.7404379184866563
+    "market": 0.8913856120257696,
+    "blend": 0.7402678372662612
    },
    {
     "date": "2027-05-12",
     "rules": 0.5915841878862582,
-    "market": 0.8857929173693087,
-    "blend": 0.741630639922614
+    "market": 0.8913856120257696,
+    "blend": 0.741484899956014
    },
    {
     "date": "2027-05-13",
     "rules": 0.5940183132657635,
-    "market": 0.8857929173693087,
-    "blend": 0.7428233613585715
+    "market": 0.8913856120257696,
+    "blend": 0.7427019626457665
    },
    {
     "date": "2027-05-14",
     "rules": 0.5964524386452688,
-    "market": 0.8857929173693087,
-    "blend": 0.7440160827945291
+    "market": 0.8913856120257696,
+    "blend": 0.7439190253355192
    },
    {
     "date": "2027-05-15",
     "rules": 0.5973043825280956,
-    "market": 0.8857929173693087,
-    "blend": 0.7444335352971143
+    "market": 0.8913856120257696,
+    "blend": 0.7443449972769326
    },
    {
     "date": "2027-05-16",
     "rules": 0.5981563264109224,
-    "market": 0.8857929173693088,
-    "blend": 0.7448509877996995
+    "market": 0.8913856120257696,
+    "blend": 0.744770969218346
    },
    {
     "date": "2027-05-17",
     "rules": 0.6005904517904277,
-    "market": 0.8857929173693088,
-    "blend": 0.7460437092356571
+    "market": 0.8913856120257696,
+    "blend": 0.7459880319080987
    },
    {
     "date": "2027-05-18",
     "rules": 0.603024577169933,
-    "market": 0.8857929173693088,
-    "blend": 0.7472364306716146
+    "market": 0.8913856120257696,
+    "blend": 0.7472050945978512
    },
    {
     "date": "2027-05-19",
     "rules": 0.6054587025494382,
-    "market": 0.8857929173693088,
-    "blend": 0.7484291521075722
+    "market": 0.8913856120257696,
+    "blend": 0.748422157287604
    },
    {
     "date": "2027-05-20",
     "rules": 0.6078928279289435,
-    "market": 0.8857929173693088,
-    "blend": 0.7496218735435298
+    "market": 0.8913856120257696,
+    "blend": 0.7496392199773565
    },
    {
     "date": "2027-05-21",
     "rules": 0.6103269533084488,
-    "market": 0.8857929173693088,
-    "blend": 0.7508145949794873
+    "market": 0.8913856120257696,
+    "blend": 0.7508562826671092
    },
    {
     "date": "2027-05-22",
     "rules": 0.6111788971912756,
-    "market": 0.8857929173693088,
-    "blend": 0.7512320474820725
+    "market": 0.8913856120257696,
+    "blend": 0.7512822546085226
    },
    {
     "date": "2027-05-23",
     "rules": 0.6120308410741024,
-    "market": 0.8857929173693088,
-    "blend": 0.7516494999846577
+    "market": 0.8913856120257696,
+    "blend": 0.751708226549936
    },
    {
     "date": "2027-05-24",
     "rules": 0.6144649664536077,
-    "market": 0.8857929173693088,
-    "blend": 0.7528422214206152
+    "market": 0.8913856120257696,
+    "blend": 0.7529252892396887
    },
    {
     "date": "2027-05-25",
     "rules": 0.616899091833113,
-    "market": 0.8857929173693088,
-    "blend": 0.7540349428565729
+    "market": 0.8913856120257696,
+    "blend": 0.7541423519294412
    },
    {
     "date": "2027-05-26",
     "rules": 0.6193332172126182,
-    "market": 0.8857929173693088,
-    "blend": 0.7552276642925304
+    "market": 0.8913856120257696,
+    "blend": 0.755359414619194
    },
    {
     "date": "2027-05-27",
     "rules": 0.6217673425921235,
-    "market": 0.8857929173693088,
-    "blend": 0.756420385728488
+    "market": 0.8913856120257696,
+    "blend": 0.7565764773089465
    },
    {
     "date": "2027-05-28",
     "rules": 0.6242014679716288,
-    "market": 0.8857929173693088,
-    "blend": 0.7576131071644456
+    "market": 0.8913856120257696,
+    "blend": 0.7577935399986993
    },
    {
     "date": "2027-05-29",
     "rules": 0.6250534118544556,
-    "market": 0.8857929173693088,
-    "blend": 0.7580305596670307
+    "market": 0.8913856120257696,
+    "blend": 0.7582195119401126
    },
    {
     "date": "2027-05-30",
     "rules": 0.6259053557372825,
-    "market": 0.8857929173693088,
-    "blend": 0.7584480121696159
+    "market": 0.8913856120257696,
+    "blend": 0.758645483881526
    },
    {
     "date": "2027-05-31",
     "rules": 0.6283394811167877,
-    "market": 0.8857929173693088,
-    "blend": 0.7596407336055735
+    "market": 0.8913856120257696,
+    "blend": 0.7598625465712787
    },
    {
     "date": "2027-06-01",
     "rules": 0.6304435763919145,
-    "market": 0.8857929173693088,
-    "blend": 0.7606717402903855
+    "market": 0.8913856120257696,
+    "blend": 0.760914594208842
    },
    {
     "date": "2027-06-02",
     "rules": 0.6325476716670413,
-    "market": 0.8857929173693088,
-    "blend": 0.7617027469751977
+    "market": 0.8913856120257696,
+    "blend": 0.7619666418464055
    },
    {
     "date": "2027-06-03",
     "rules": 0.6346517669421681,
-    "market": 0.8857929173693088,
-    "blend": 0.7627337536600098
+    "market": 0.8913856120257696,
+    "blend": 0.7630186894839688
    },
    {
     "date": "2027-06-04",
     "rules": 0.6367558622172949,
-    "market": 0.8857929173693088,
-    "blend": 0.7637647603448219
+    "market": 0.8913856120257696,
+    "blend": 0.7640707371215323
    },
    {
     "date": "2027-06-05",
     "rules": 0.6374922955635892,
-    "market": 0.8857929173693088,
-    "blend": 0.7641256126845062
+    "market": 0.8913856120257696,
+    "blend": 0.7644389537946794
    },
    {
     "date": "2027-06-06",
     "rules": 0.6382287289098836,
-    "market": 0.8857929173693088,
-    "blend": 0.7644864650241905
+    "market": 0.8913856120257696,
+    "blend": 0.7648071704678265
    },
    {
     "date": "2027-06-07",
     "rules": 0.6403328241850104,
-    "market": 0.8857929173693088,
-    "blend": 0.7655174717090025
+    "market": 0.8913856120257696,
+    "blend": 0.76585921810539
    },
    {
     "date": "2027-06-08",
     "rules": 0.6424369194601371,
-    "market": 0.8857929173693088,
-    "blend": 0.7665484783938147
+    "market": 0.8913856120257696,
+    "blend": 0.7669112657429533
    },
    {
     "date": "2027-06-09",
     "rules": 0.6445410147352639,
-    "market": 0.8857929173693088,
-    "blend": 0.7675794850786268
+    "market": 0.8913856120257696,
+    "blend": 0.7679633133805168
    },
    {
     "date": "2027-06-10",
     "rules": 0.6466451100103907,
-    "market": 0.8857929173693088,
-    "blend": 0.7686104917634389
+    "market": 0.8913856120257696,
+    "blend": 0.7690153610180801
    },
    {
     "date": "2027-06-11",
     "rules": 0.6487492052855175,
-    "market": 0.8857929173693088,
-    "blend": 0.769641498448251
+    "market": 0.8913856120257696,
+    "blend": 0.7700674086556436
    },
    {
     "date": "2027-06-12",
     "rules": 0.6494856386318119,
-    "market": 0.8857929173693088,
-    "blend": 0.7700023507879352
+    "market": 0.8913856120257696,
+    "blend": 0.7704356253287907
    },
    {
     "date": "2027-06-13",
     "rules": 0.6502220719781062,
-    "market": 0.8857929173693088,
-    "blend": 0.7703632031276195
+    "market": 0.8913856120257696,
+    "blend": 0.7708038420019379
    },
    {
     "date": "2027-06-14",
     "rules": 0.652326167253233,
-    "market": 0.8857929173693088,
-    "blend": 0.7713942098124317
+    "market": 0.8913856120257696,
+    "blend": 0.7718558896395014
    },
    {
     "date": "2027-06-15",
     "rules": 0.6544302625283598,
-    "market": 0.8857929173693089,
-    "blend": 0.7724252164972438
+    "market": 0.8913856120257696,
+    "blend": 0.7729079372770646
    },
    {
     "date": "2027-06-16",
     "rules": 0.6565343578034866,
-    "market": 0.8857929173693089,
-    "blend": 0.7734562231820559
+    "market": 0.8913856120257696,
+    "blend": 0.7739599849146281
    },
    {
     "date": "2027-06-17",
     "rules": 0.6586384530786134,
-    "market": 0.8857929173693089,
-    "blend": 0.7744872298668681
+    "market": 0.8913856120257696,
+    "blend": 0.7750120325521914
    },
    {
     "date": "2027-06-18",
     "rules": 0.6607425483537401,
-    "market": 0.8857929173693089,
-    "blend": 0.7755182365516802
+    "market": 0.8913856120257696,
+    "blend": 0.7760640801897549
    },
    {
     "date": "2027-06-19",
     "rules": 0.6614789817000345,
-    "market": 0.8857929173693089,
-    "blend": 0.7758790888913645
+    "market": 0.8913856120257696,
+    "blend": 0.776432296862902
    },
    {
     "date": "2027-06-20",
     "rules": 0.6622154150463289,
-    "market": 0.8857929173693089,
-    "blend": 0.7762399412310487
+    "market": 0.8913856120257696,
+    "blend": 0.7768005135360492
    },
    {
     "date": "2027-06-21",
     "rules": 0.6643195103214556,
-    "market": 0.8857929173693089,
-    "blend": 0.7772709479158608
+    "market": 0.8913856120257696,
+    "blend": 0.7778525611736127
    },
    {
     "date": "2027-06-22",
     "rules": 0.6664236055965824,
-    "market": 0.8857929173693089,
-    "blend": 0.7783019546006729
+    "market": 0.8913856120257696,
+    "blend": 0.778904608811176
    },
    {
     "date": "2027-06-23",
     "rules": 0.6685277008717092,
-    "market": 0.8857929173693089,
-    "blend": 0.7793329612854851
+    "market": 0.8913856120257696,
+    "blend": 0.7799566564487395
    },
    {
     "date": "2027-06-24",
     "rules": 0.670631796146836,
-    "market": 0.8857929173693089,
-    "blend": 0.7803639679702972
+    "market": 0.8913856120257696,
+    "blend": 0.7810087040863027
    },
    {
     "date": "2027-06-25",
     "rules": 0.6727358914219628,
-    "market": 0.8857929173693089,
-    "blend": 0.7813949746551092
+    "market": 0.8913856120257696,
+    "blend": 0.7820607517238662
    },
    {
     "date": "2027-06-26",
     "rules": 0.6734723247682571,
-    "market": 0.8857929173693089,
-    "blend": 0.7817558269947935
+    "market": 0.8913856120257696,
+    "blend": 0.7824289683970134
    },
    {
     "date": "2027-06-27",
     "rules": 0.6742087581145515,
-    "market": 0.8857929173693089,
-    "blend": 0.7821166793344778
+    "market": 0.8913856120257696,
+    "blend": 0.7827971850701605
    },
    {
     "date": "2027-06-28",
     "rules": 0.6763128533896783,
-    "market": 0.8857929173693089,
-    "blend": 0.7831476860192899
+    "market": 0.8913856120257696,
+    "blend": 0.783849232707724
    },
    {
     "date": "2027-06-29",
     "rules": 0.6784169486648051,
-    "market": 0.8857929173693089,
-    "blend": 0.784178692704102
+    "market": 0.8913856120257696,
+    "blend": 0.7849012803452873
    },
    {
     "date": "2027-06-30",
     "rules": 0.6805210439399318,
-    "market": 0.8857929173693089,
-    "blend": 0.7852096993889142
+    "market": 0.8913856120257696,
+    "blend": 0.7859533279828508
    }
   ],
   "months": [
@@ -2211,114 +2179,114 @@
     "label": "Nov 2026",
     "rules": 0.002160727239053602,
     "market": 0.0,
-    "blend": 0.001058756347136265
+    "blend": 0.001080363619526801
    },
    {
     "date": "2026-12-31",
     "label": "Dec 2026",
     "rules": 0.17361443365795692,
-    "market": 0.45751052907281303,
-    "blend": 0.31840144231953355
+    "market": 0.4519455465587045,
+    "blend": 0.3127799901083307
    },
    {
     "date": "2027-01-31",
     "label": "Jan 2027",
     "rules": 0.3301591221273907,
-    "market": 0.7186972895863051,
-    "blend": 0.5283135875314371
+    "market": 0.7330841209829868,
+    "blend": 0.5316216215551888
    },
    {
     "date": "2027-02-28",
     "label": "Feb 2027",
     "rules": 0.43452224777368004,
-    "market": 0.7860629364368845,
-    "blend": 0.6138079989919143
+    "market": 0.8100993227990971,
+    "blend": 0.6223107852863886
    },
    {
     "date": "2027-03-31",
     "label": "Mar 2027",
     "rules": 0.5090673375210293,
-    "market": 0.8634000000000001,
-    "blend": 0.6897769953853043
+    "market": 0.8749,
+    "blend": 0.6919836687605146
    },
    {
     "date": "2027-04-30",
     "label": "Apr 2027",
     "rules": 0.5687034093189087,
-    "market": 0.8857929173693087,
-    "blend": 0.7304190584246126
+    "market": 0.8913856120257696,
+    "blend": 0.7300445106723392
    },
    {
     "date": "2027-05-31",
     "label": "May 2027",
     "rules": 0.6283394811167877,
-    "market": 0.8857929173693088,
-    "blend": 0.7596407336055735
+    "market": 0.8913856120257696,
+    "blend": 0.7598625465712787
    },
    {
     "date": "2027-06-30",
     "label": "Jun 2027",
     "rules": 0.6805210439399318,
-    "market": 0.8857929173693089,
-    "blend": 0.7852096993889142
+    "market": 0.8913856120257696,
+    "blend": 0.7859533279828508
    }
   ],
   "opex": [
    {
     "date": "2026-12-18",
     "listed": true,
-    "iv": 56.6,
+    "iv": 49.4,
     "rules": 0.12071515005825148,
-    "market": 0.26565127494550433,
-    "blend": 0.19463257375075044
+    "market": 0.262419994776022,
+    "blend": 0.19156757241713673
    },
    {
     "date": "2027-01-15",
     "listed": true,
-    "iv": 67.4,
+    "iv": 46.8,
     "rules": 0.2512345083573844,
-    "market": 0.5838912196438576,
-    "blend": 0.42088943111348576
+    "market": 0.4714210526315789,
+    "blend": 0.36132778049448167
    },
    {
     "date": "2027-02-19",
     "listed": true,
-    "iv": 66.3,
+    "iv": 49.8,
     "rules": 0.40522733531156374,
-    "market": 0.7644096928063411,
-    "blend": 0.5884103376339002
+    "market": 0.7853444365010617,
+    "blend": 0.5952858859063127
    },
    {
     "date": "2027-03-19",
     "listed": true,
-    "iv": 63.4,
+    "iv": 49.8,
     "rules": 0.4819074986208324,
-    "market": 0.8334630721691166,
-    "blend": 0.6612008411304573
+    "market": 0.8498158668899731,
+    "blend": 0.6658616827554027
    },
    {
     "date": "2027-04-16",
     "listed": true,
-    "iv": 62.7,
+    "iv": 49.8,
     "rules": 0.5412900537343996,
-    "market": 0.8753428892636314,
-    "blend": 0.7116569998543079
+    "market": 0.8836923264137438,
+    "blend": 0.7124911900740718
    },
    {
     "date": "2027-05-21",
     "listed": true,
-    "iv": 62.7,
+    "iv": 50.4,
     "rules": 0.6103269533084488,
-    "market": 0.8857929173693088,
-    "blend": 0.7508145949794873
+    "market": 0.8913856120257696,
+    "blend": 0.7508562826671092
    },
    {
     "date": "2027-06-17",
     "listed": true,
-    "iv": 62.0,
+    "iv": 50.6,
     "rules": 0.6586384530786134,
-    "market": 0.8857929173693089,
-    "blend": 0.7744872298668681
+    "market": 0.8913856120257696,
+    "blend": 0.7750120325521914
    }
   ],
   "catalysts": [
@@ -2363,7 +2331,7 @@
     "confirmed": true,
     "mult": 2.0,
     "mult_before_nov15": 4.0,
-    "p": 0.017315489179175143
+    "p": 0.017331887719439807
    },
    {
     "date": "2026-12-08",
@@ -2371,7 +2339,7 @@
     "label": "SpaceX Day-180 unlock (remainder)",
     "confirmed": true,
     "mult": 0.4,
-    "p": 0.003463097835835028
+    "p": 0.003466377543887961
    },
    {
     "date": "2026-12-24",
@@ -2380,7 +2348,7 @@
     "confirmed": true,
     "mult": 0.5,
     "note": "Deal announcements are rare over the holidays; this shifts December odds toward Dec 7\u201323 and January odds past New Year's Day. Monthly totals are unchanged.",
-    "p": 0.03276650482920676
+    "p": 0.03279753617017635
    },
    {
     "date": null,
@@ -2435,13 +2403,12 @@
     "bid": 0.0,
     "ask": 0.01,
     "last": 0.01,
-    "vol24": 9635.06,
+    "vol24": 19154.22,
     "ch24": 0.0,
-    "ch7": -2.5,
+    "ch7": -2.0,
     "ch72": -2.0,
-    "as_of": "2026-11-30T05:52-05:00",
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.025,
      0.025,
      0.035,
      0.04,
@@ -2458,6 +2425,7 @@
      0.005,
      0.005,
      0.015,
+     0.005,
      0.005
     ],
     "flag": false,
@@ -2468,11 +2436,11 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.951,
-    "ref": 0.005,
-    "k": 1.0,
-    "conf": null,
-    "p_used": 0.005,
+    "q": 0.975,
+    "ref": 0.01,
+    "k": 0.607,
+    "conf": 0.214,
+    "p_used": 0.0066,
     "in_fit": false,
     "w_fit": 0.0
    },
@@ -2482,18 +2450,17 @@
     "name": "Kalshi: definitive agreement Before Jan 1, 2027",
     "short": "definitive agreement Before Jan 1, 2027",
     "date": "2026-12-31",
-    "p": 0.525,
+    "p": 0.37,
     "how": "mid",
-    "bid": 0.52,
-    "ask": 0.53,
-    "last": 0.52,
-    "vol24": 18761.21,
-    "ch24": 21.000000000000004,
-    "ch7": 30.000000000000004,
-    "ch72": 20.5,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.36,
+    "ask": 0.38,
+    "last": 0.38,
+    "vol24": 38887.44,
+    "ch24": 4.499999999999998,
+    "ch7": 13.5,
+    "ch72": 1.5000000000000013,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.235,
      0.215,
      0.465,
      0.415,
@@ -2510,7 +2477,8 @@
      0.315,
      0.325,
      0.57,
-     0.525
+     0.525,
+     0.37
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2520,14 +2488,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.974,
-    "ref": 0.325,
-    "k": 0.746,
-    "conf": 0.493,
-    "p_used": 0.4724,
+    "q": 0.987,
+    "ref": 0.5475,
+    "k": 0.603,
+    "conf": 0.205,
+    "p_used": 0.4391,
     "in_fit": true,
-    "w_fit": 0.974,
-    "w_share": 0.141
+    "w_fit": 0.987,
+    "w_share": 0.14
    },
    {
     "id": "polymarket:2252540",
@@ -2535,18 +2503,17 @@
     "name": "Polymarket: announced by December 31, 2026",
     "short": "announced by December 31, 2026",
     "date": "2026-12-31",
-    "p": 0.45,
+    "p": 0.475,
     "how": "mid",
-    "bid": 0.44,
-    "ask": 0.46,
-    "last": 0.45,
-    "vol24": 7197.194123000002,
-    "ch24": 10.500000000000004,
-    "ch7": 24.500000000000004,
-    "ch72": 13.0,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.46,
+    "ask": 0.49,
+    "last": 0.48,
+    "vol24": 20187.207038,
+    "ch24": 11.5,
+    "ch7": 27.499999999999996,
+    "ch72": 14.999999999999996,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.2,
      0.245,
      0.39,
      0.375,
@@ -2563,7 +2530,8 @@
      0.345,
      0.36,
      0.49,
-     0.45
+     0.45,
+     0.475
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2573,14 +2541,50 @@
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
     "stale": null,
-    "q": 0.935,
-    "ref": 0.36,
-    "k": 0.913,
-    "conf": 0.827,
-    "p_used": 0.442,
+    "q": 0.651,
+    "ref": 0.47,
+    "k": 1.0,
+    "conf": null,
+    "p_used": 0.475,
     "in_fit": true,
-    "w_fit": 0.935,
-    "w_share": 0.135
+    "w_fit": 0.651,
+    "w_share": 0.092
+   },
+   {
+    "id": "kalshi:KXCOMPANYACTIONMERGER-27-27JAN16",
+    "venue": "Kalshi",
+    "name": "Kalshi: definitive agreement Before Jan 16, 2027",
+    "short": "definitive agreement Before Jan 16, 2027",
+    "date": "2027-01-15",
+    "p": 0.46,
+    "how": "last",
+    "bid": 0.46,
+    "ask": 0.6,
+    "last": 0.46,
+    "vol24": 2217.35,
+    "ch24": null,
+    "ch7": 0.0,
+    "ch72": 0.0,
+    "as_of": "2026-11-30T18:57-05:00",
+    "spark": [
+     0.46
+    ],
+    "flag": false,
+    "nudge_ok": false,
+    "explained_by": [
+     "Tesla Shareholders May Need 20% Premium In SpaceX Merger: Report - Tesla (NASDAQ:TSLA)"
+    ],
+    "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+    "expired": false,
+    "stale": null,
+    "q": 0.204,
+    "ref": 0.46,
+    "k": 1.0,
+    "conf": null,
+    "p_used": 0.46,
+    "in_fit": true,
+    "w_fit": 0.204,
+    "w_share": 0.029
    },
    {
     "id": "kalshi:KXCOMPANYACTIONMERGER-27-27FEB01",
@@ -2588,18 +2592,17 @@
     "name": "Kalshi: definitive agreement Before Feb 1, 2027",
     "short": "definitive agreement Before Feb 1, 2027",
     "date": "2027-01-31",
-    "p": 0.795,
+    "p": 0.715,
     "how": "mid",
-    "bid": 0.78,
-    "ask": 0.81,
-    "last": 0.78,
-    "vol24": 6206.64,
-    "ch24": 19.000000000000007,
-    "ch7": 34.0,
-    "ch72": 20.000000000000007,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.7,
+    "ask": 0.73,
+    "last": 0.71,
+    "vol24": 9896.53,
+    "ch24": 10.499999999999998,
+    "ch7": 23.0,
+    "ch72": 14.500000000000002,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.485,
      0.525,
      0.635,
      0.635,
@@ -2616,7 +2619,8 @@
      0.605,
      0.61,
      0.78,
-     0.795
+     0.795,
+     0.715
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2626,14 +2630,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.617,
-    "ref": 0.61,
-    "k": 0.737,
-    "conf": 0.474,
-    "p_used": 0.7533,
+    "q": 0.635,
+    "ref": 0.7875,
+    "k": 0.653,
+    "conf": 0.306,
+    "p_used": 0.7418,
     "in_fit": true,
-    "w_fit": 0.617,
-    "w_share": 0.089
+    "w_fit": 0.635,
+    "w_share": 0.09
    },
    {
     "id": "polymarket:3585429",
@@ -2641,18 +2645,17 @@
     "name": "Polymarket: announced by January 31, 2027",
     "short": "announced by January 31, 2027",
     "date": "2027-01-31",
-    "p": 0.705,
+    "p": 0.72,
     "how": "mid",
     "bid": 0.7,
-    "ask": 0.71,
-    "last": 0.71,
-    "vol24": 1826.0822470000003,
-    "ch24": 10.999999999999998,
-    "ch7": 22.499999999999996,
-    "ch72": 15.999999999999993,
-    "as_of": "2026-11-30T05:52-05:00",
+    "ask": 0.74,
+    "last": 0.73,
+    "vol24": 2735.22649,
+    "ch24": 14.500000000000002,
+    "ch7": 24.5,
+    "ch72": 14.500000000000002,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.475,
      0.525,
      0.565,
      0.595,
@@ -2669,7 +2672,8 @@
      0.595,
      0.575,
      0.7,
-     0.705
+     0.705,
+     0.72
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2679,14 +2683,14 @@
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
     "stale": null,
-    "q": 0.785,
-    "ref": 0.595,
-    "k": 0.869,
-    "conf": 0.737,
-    "p_used": 0.6915,
+    "q": 0.423,
+    "ref": 0.7025,
+    "k": 1.0,
+    "conf": null,
+    "p_used": 0.72,
     "in_fit": true,
-    "w_fit": 0.785,
-    "w_share": 0.114
+    "w_fit": 0.423,
+    "w_share": 0.06
    },
    {
     "id": "kalshi:KXCOMPANYACTIONMERGER-27-27MAR01",
@@ -2694,18 +2698,17 @@
     "name": "Kalshi: definitive agreement Before Mar 1, 2027",
     "short": "definitive agreement Before Mar 1, 2027",
     "date": "2027-02-28",
-    "p": 0.84,
+    "p": 0.83,
     "how": "mid",
-    "bid": 0.82,
-    "ask": 0.86,
-    "last": 0.83,
-    "vol24": 2867.18,
-    "ch24": 11.5,
-    "ch7": 27.500000000000004,
-    "ch72": 13.5,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.81,
+    "ask": 0.85,
+    "last": 0.81,
+    "vol24": 2697.39,
+    "ch24": 13.0,
+    "ch7": 24.5,
+    "ch72": 15.499999999999991,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.585,
      0.595,
      0.66,
      0.715,
@@ -2722,7 +2725,8 @@
      0.725,
      0.7,
      0.785,
-     0.84
+     0.84,
+     0.83
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2732,14 +2736,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.426,
-    "ref": 0.725,
-    "k": 0.747,
-    "conf": 0.607,
-    "p_used": 0.8152,
+    "q": 0.422,
+    "ref": 0.8125,
+    "k": 1.0,
+    "conf": null,
+    "p_used": 0.83,
     "in_fit": true,
-    "w_fit": 0.426,
-    "w_share": 0.062
+    "w_fit": 0.422,
+    "w_share": 0.06
    },
    {
     "id": "polymarket:3585431",
@@ -2747,18 +2751,17 @@
     "name": "Polymarket: announced by February 28, 2027",
     "short": "announced by February 28, 2027",
     "date": "2027-02-28",
-    "p": 0.775,
+    "p": 0.815,
     "how": "mid",
-    "bid": 0.77,
-    "ask": 0.78,
-    "last": 0.78,
-    "vol24": 1115.573509,
-    "ch24": 8.000000000000007,
-    "ch7": 18.500000000000007,
-    "ch72": 7.500000000000007,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.8,
+    "ask": 0.83,
+    "last": 0.8,
+    "vol24": 1145.337934,
+    "ch24": 12.0,
+    "ch7": 20.999999999999996,
+    "ch72": 11.5,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.605,
      0.62,
      0.655,
      0.67,
@@ -2775,7 +2778,8 @@
      0.695,
      0.695,
      0.74,
-     0.775
+     0.775,
+     0.815
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2785,14 +2789,14 @@
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
     "stale": null,
-    "q": 0.691,
-    "ref": 0.695,
-    "k": 0.905,
-    "conf": 0.81,
-    "p_used": 0.7681,
+    "q": 0.464,
+    "ref": 0.7575,
+    "k": 0.576,
+    "conf": 0.309,
+    "p_used": 0.792,
     "in_fit": true,
-    "w_fit": 0.691,
-    "w_share": 0.1
+    "w_fit": 0.464,
+    "w_share": 0.066
    },
    {
     "id": "kalshi:KXCOMPANYACTIONMERGER-27-27APR01",
@@ -2800,18 +2804,17 @@
     "name": "Kalshi: definitive agreement Before Apr 1, 2027",
     "short": "definitive agreement Before Apr 1, 2027",
     "date": "2027-03-31",
-    "p": 0.87,
+    "p": 0.89,
     "how": "mid",
-    "bid": 0.85,
-    "ask": 0.89,
-    "last": 0.87,
-    "vol24": 812.44,
-    "ch24": 5.500000000000005,
-    "ch7": 25.0,
-    "ch72": 7.9999999999999964,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.88,
+    "ask": 0.9,
+    "last": 0.89,
+    "vol24": 1541.48,
+    "ch24": 9.499999999999996,
+    "ch7": 28.000000000000004,
+    "ch72": 9.999999999999998,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.61,
      0.625,
      0.73,
      0.765,
@@ -2828,7 +2831,8 @@
      0.815,
      0.795,
      0.82,
-     0.87
+     0.87,
+     0.89
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2838,14 +2842,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.31,
-    "ref": 0.815,
-    "k": 0.863,
-    "conf": 0.815,
-    "p_used": 0.8634,
+    "q": 0.755,
+    "ref": 0.845,
+    "k": 0.63,
+    "conf": 0.26,
+    "p_used": 0.8749,
     "in_fit": true,
-    "w_fit": 0.31,
-    "w_share": 0.045
+    "w_fit": 0.755,
+    "w_share": 0.107
    },
    {
     "id": "kalshi:KXCOMPANYACTIONMERGER-27-27MAY01",
@@ -2853,18 +2857,17 @@
     "name": "Kalshi: definitive agreement Before May 1, 2027",
     "short": "definitive agreement Before May 1, 2027",
     "date": "2027-04-30",
-    "p": 0.93,
+    "p": 0.895,
     "how": "mid",
-    "bid": 0.91,
-    "ask": 0.95,
-    "last": 0.91,
-    "vol24": 1548.75,
-    "ch24": 6.000000000000005,
-    "ch7": 27.500000000000004,
-    "ch72": 8.000000000000007,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.88,
+    "ask": 0.91,
+    "last": 0.88,
+    "vol24": 3184.51,
+    "ch24": 2.500000000000002,
+    "ch7": 24.0,
+    "ch72": 5.500000000000005,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.655,
      0.65,
      0.85,
      0.87,
@@ -2881,7 +2884,8 @@
      0.87,
      0.87,
      0.895,
-     0.93
+     0.93,
+     0.895
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2891,14 +2895,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.378,
-    "ref": 0.87,
-    "k": 0.734,
-    "conf": 0.612,
-    "p_used": 0.9172,
+    "q": 0.576,
+    "ref": 0.9125,
+    "k": 0.661,
+    "conf": 0.348,
+    "p_used": 0.9012,
     "in_fit": true,
-    "w_fit": 0.378,
-    "w_share": 0.055
+    "w_fit": 0.576,
+    "w_share": 0.082
    },
    {
     "id": "polymarket:3585432",
@@ -2906,18 +2910,17 @@
     "name": "Polymarket: announced by June 30, 2027",
     "short": "announced by June 30, 2027",
     "date": "2027-06-30",
-    "p": 0.875,
+    "p": 0.9,
     "how": "mid",
-    "bid": 0.87,
-    "ask": 0.88,
-    "last": 0.89,
-    "vol24": 2107.2466,
-    "ch24": 5.000000000000004,
-    "ch7": 14.500000000000002,
-    "ch72": 6.999999999999995,
-    "as_of": "2026-11-30T05:52-05:00",
+    "bid": 0.89,
+    "ask": 0.91,
+    "last": 0.91,
+    "vol24": 2287.493054,
+    "ch24": 7.500000000000007,
+    "ch7": 17.000000000000004,
+    "ch72": 9.499999999999996,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.73,
      0.725,
      0.79,
      0.81,
@@ -2934,7 +2937,8 @@
      0.825,
      0.825,
      0.835,
-     0.875
+     0.875,
+     0.9
     ],
     "flag": false,
     "nudge_ok": false,
@@ -2944,14 +2948,14 @@
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
     "stale": null,
-    "q": 0.808,
-    "ref": 0.825,
-    "k": 0.91,
-    "conf": 0.821,
-    "p_used": 0.8711,
+    "q": 0.821,
+    "ref": 0.855,
+    "k": 0.618,
+    "conf": 0.236,
+    "p_used": 0.8845,
     "in_fit": true,
-    "w_fit": 0.808,
-    "w_share": 0.117
+    "w_fit": 0.821,
+    "w_share": 0.116
    },
    {
     "id": "kalshi:KXCOMPANYACTIONMERGER-27-28JAN01",
@@ -2961,16 +2965,15 @@
     "date": "2027-12-31",
     "p": 0.945,
     "how": "mid",
-    "bid": 0.93,
-    "ask": 0.96,
-    "last": 0.96,
-    "vol24": 1262.9,
-    "ch24": 3.499999999999992,
+    "bid": 0.94,
+    "ask": 0.95,
+    "last": 0.94,
+    "vol24": 1767.82,
+    "ch24": 2.499999999999991,
     "ch7": 7.9999999999999964,
     "ch72": 5.499999999999994,
-    "as_of": "2026-11-30T05:52-05:00",
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.865,
      0.865,
      0.915,
      0.925,
@@ -2987,6 +2990,7 @@
      0.91,
      0.92,
      0.93,
+     0.945,
      0.945
     ],
     "flag": false,
@@ -2997,14 +3001,14 @@
     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
     "expired": false,
     "stale": null,
-    "q": 0.478,
-    "ref": 0.92,
-    "k": 0.895,
-    "conf": 0.825,
-    "p_used": 0.9428,
+    "q": 0.78,
+    "ref": 0.9375,
+    "k": 1.0,
+    "conf": null,
+    "p_used": 0.945,
     "in_fit": true,
-    "w_fit": 0.478,
-    "w_share": 0.069
+    "w_fit": 0.78,
+    "w_share": 0.111
    },
    {
     "id": "polymarket:3585430",
@@ -3012,18 +3016,17 @@
     "name": "Polymarket: announced by December 31, 2027",
     "short": "announced by December 31, 2027",
     "date": "2027-12-31",
-    "p": 0.92,
+    "p": 0.925,
     "how": "mid",
     "bid": 0.91,
-    "ask": 0.93,
-    "last": 0.91,
-    "vol24": 501.647273,
-    "ch24": 1.5000000000000013,
-    "ch7": 6.500000000000005,
-    "ch72": 2.500000000000002,
-    "as_of": "2026-11-30T05:52-05:00",
+    "ask": 0.94,
+    "last": 0.93,
+    "vol24": 503.79,
+    "ch24": 3.0000000000000027,
+    "ch7": 7.000000000000006,
+    "ch72": 3.0000000000000027,
+    "as_of": "2026-11-30T18:57-05:00",
     "spark": [
-     0.855,
      0.855,
      0.88,
      0.87,
@@ -3040,7 +3043,8 @@
      0.905,
      0.895,
      0.905,
-     0.92
+     0.92,
+     0.925
     ],
     "flag": false,
     "nudge_ok": false,
@@ -3050,44 +3054,48 @@
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
     "stale": null,
-    "q": 0.501,
-    "ref": 0.905,
-    "k": 0.925,
-    "conf": 0.871,
-    "p_used": 0.9189,
+    "q": 0.335,
+    "ref": 0.9125,
+    "k": 0.585,
+    "conf": 0.424,
+    "p_used": 0.92,
     "in_fit": true,
-    "w_fit": 0.501,
-    "w_share": 0.073
+    "w_fit": 0.335,
+    "w_share": 0.047
    }
   ],
   "composite": [
    [
     "2026-12-31",
-    0.45751052907281303
+    0.4519455465587045
+   ],
+   [
+    "2027-01-15",
+    0.4714210526315789
    ],
    [
     "2027-01-31",
-    0.7186972895863051
+    0.7330841209829868
    ],
    [
     "2027-02-28",
-    0.7860629364368845
+    0.8100993227990971
    ],
    [
     "2027-03-31",
-    0.8634000000000001
+    0.8749
    ],
    [
     "2027-04-30",
-    0.8857929173693087
+    0.8913856120257696
    ],
    [
     "2027-06-30",
-    0.8857929173693089
+    0.8913856120257696
    ],
    [
     "2027-12-31",
-    0.9305692543411644
+    0.9374887892376683
    ]
   ],
   "flags": [],
@@ -4758,10 +4766,6 @@
        0.05
       ],
       [
-       "2026-11-16T15:51",
-       0.05
-      ],
-      [
        "2026-11-16T18:00",
        0.05
       ],
@@ -5147,6 +5151,10 @@
       ],
       [
        "2026-11-30T08:00",
+       0.005
+      ],
+      [
+       "2026-11-30T18:57",
        0.005
       ]
      ]
@@ -7298,10 +7306,6 @@
        0.71
       ],
       [
-       "2026-11-16T15:51",
-       0.715
-      ],
-      [
        "2026-11-16T18:00",
        0.715
       ],
@@ -7720,6 +7724,10 @@
       [
        "2026-11-30T08:00",
        0.885
+      ],
+      [
+       "2026-11-30T18:57",
+       0.89
       ]
      ]
     },
@@ -9346,10 +9354,6 @@
        0.505
       ],
       [
-       "2026-11-16T15:51",
-       0.505
-      ],
-      [
        "2026-11-16T18:00",
        0.51
       ],
@@ -9780,6 +9784,10 @@
       [
        "2026-11-30T08:00",
        0.795
+      ],
+      [
+       "2026-11-30T18:57",
+       0.715
       ]
      ]
     },
@@ -11614,10 +11622,6 @@
        0.26
       ],
       [
-       "2026-11-16T15:51",
-       0.255
-      ],
-      [
        "2026-11-16T18:00",
        0.255
       ],
@@ -12060,6 +12064,22 @@
       [
        "2026-11-30T08:00",
        0.52
+      ],
+      [
+       "2026-11-30T18:57",
+       0.37
+      ]
+     ]
+    },
+    "kalshi:KXCOMPANYACTIONMERGER-27-27JAN16": {
+     "name": "Kalshi: definitive agreement Before Jan 16, 2027",
+     "venue": "Kalshi",
+     "date": "2027-01-15",
+     "group": "JF27",
+     "points": [
+      [
+       "2026-11-30T18:57",
+       0.46
       ]
      ]
     },
@@ -13694,10 +13714,6 @@
        0.63
       ],
       [
-       "2026-11-16T15:51",
-       0.625
-      ],
-      [
        "2026-11-16T18:00",
        0.625
       ],
@@ -14128,6 +14144,10 @@
       [
        "2026-11-30T08:00",
        0.84
+      ],
+      [
+       "2026-11-30T18:57",
+       0.83
       ]
      ]
     },
@@ -16070,10 +16090,6 @@
        0.725
       ],
       [
-       "2026-11-16T15:51",
-       0.725
-      ],
-      [
        "2026-11-16T18:00",
        0.695
       ],
@@ -16516,6 +16532,10 @@
       [
        "2026-11-30T08:00",
        0.93
+      ],
+      [
+       "2026-11-30T18:57",
+       0.895
       ]
      ]
     },
@@ -18462,10 +18482,6 @@
        0.855
       ],
       [
-       "2026-11-16T15:51",
-       0.855
-      ],
-      [
        "2026-11-16T18:00",
        0.855
       ],
@@ -18867,6 +18883,10 @@
       ],
       [
        "2026-11-30T07:00",
+       0.945
+      ],
+      [
+       "2026-11-30T18:57",
        0.945
       ]
      ]
@@ -20238,10 +20258,6 @@
        0.275
       ],
       [
-       "2026-11-16T15:51",
-       0.275
-      ],
-      [
        "2026-11-16T19:00",
        0.275
       ],
@@ -20592,6 +20608,10 @@
       [
        "2026-11-30T08:25",
        0.465
+      ],
+      [
+       "2026-11-30T18:57",
+       0.475
       ]
      ]
     },
@@ -21926,10 +21946,6 @@
        0.445
       ],
       [
-       "2026-11-16T15:51",
-       0.445
-      ],
-      [
        "2026-11-16T19:00",
        0.475
       ],
@@ -22280,6 +22296,10 @@
       [
        "2026-11-30T08:25",
        0.695
+      ],
+      [
+       "2026-11-30T18:57",
+       0.72
       ]
      ]
     },
@@ -23650,10 +23670,6 @@
        0.875
       ],
       [
-       "2026-11-16T15:51",
-       0.86
-      ],
-      [
        "2026-11-16T19:00",
        0.87
       ],
@@ -24004,6 +24020,10 @@
       [
        "2026-11-30T08:25",
        0.915
+      ],
+      [
+       "2026-11-30T18:57",
+       0.925
       ]
      ]
     },
@@ -25354,10 +25374,6 @@
        0.57
       ],
       [
-       "2026-11-16T15:51",
-       0.58
-      ],
-      [
        "2026-11-16T19:00",
        0.59
       ],
@@ -25708,6 +25724,10 @@
       [
        "2026-11-30T08:25",
        0.78
+      ],
+      [
+       "2026-11-30T18:57",
+       0.815
       ]
      ]
     },
@@ -27074,10 +27094,6 @@
        0.77
       ],
       [
-       "2026-11-16T15:51",
-       0.77
-      ],
-      [
        "2026-11-16T19:00",
        0.76
       ],
@@ -27428,6 +27444,10 @@
       [
        "2026-11-30T08:25",
        0.875
+      ],
+      [
+       "2026-11-30T18:57",
+       0.9
       ]
      ]
     }
@@ -27476,63 +27496,13 @@
   }
  },
  "pp_split": {
-  "total": 0.96,
+  "total": 1.04,
   "time": -0.01,
   "news": 0.0,
-  "markets": 0.97
+  "markets": 1.05
  },
  "data_guard": {
-  "warnings": [
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-02",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-02 = 138.9 (+119% vs last good 63.5); kept last good 63.5"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-04",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-04 = 121.8 (+89% vs last good 64.5); kept last good 64.5"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-07",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-07 = 96.8 (+76% vs last good 55.0); kept last good 55.0"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-09",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-09 = 93.0 (+65% vs last good 56.2); kept last good 56.2"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-11",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-11 = 90.7 (+54% vs last good 59.0); kept last good 59.0"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-18",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-18 = 83.9 (+48% vs last good 56.6); kept last good 56.6"
-   },
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-24",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-24 = 77.5 (+43% vs last good 54.2); kept last good 54.2"
-   }
-  ],
+  "warnings": [],
   "recent": [
    {
     "at": "2026-11-29 20:45 ET",
