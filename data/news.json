@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-11-29",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: +4.9 pts (filings/news +3.0, prediction markets +1.9, time -0.1). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "07:15",
@@ -11,9 +11,8 @@
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeG53N2N3THZCeXlJUEJuRGY5NHVRR2FURnJmRnhJQVRBNjVSLTJ5MDluaUZjdnZ1R3h1MFd4V245R2k4MDdzLUo1UE1wbWFTVGJ1NDVlaWxibE9ySXU0ZUVON0JmM1I2WWRsdjBVU0RDOGxTSE10WVBNWDlNYTVvT0VhbDh4S3JIUEJUQld6M2l6dXJKYmhqeThzNHRTOUc2NzdhTHhUdE1mdEhYUXVBaEdmNW9HX3k2T3lqZVM5bWZzY3R3QUpUWW44UmlNclV4VHJidkRUMXBORHlxQXVNSzJRZHZNcEQ2VTZB?oc=5",
      "source": "Benzinga",
      "factor": "news",
-     "effect": "intraday watcher hit; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Weekly recap; no new facts, no change",
+     "auto": true
     },
     {
      "time_et": "14:15",
@@ -21,9 +20,8 @@
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFNnRTliTlctSi15ZExkUDlLREtJbGhvSVhXZTFXM2kzVUxvWURjZEx5eDNWRmhoNWZIOHFDRkMzUEVITTExUHZ1dm9MM3pNOU1QZjFzY0hoOWhNZ3NWWE5uR1VQbExjYmwzQm94RS13WC0zYVBFSFFDTDJ5d1VjdE1ObFFUVHda?oc=5",
      "source": "Barron's",
      "factor": "sec",
-     "effect": "intraday watcher hit; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Dec 3 meeting preview; no merger vote on agenda, no change",
+     "auto": true
     },
     {
      "time_et": "16:38",
@@ -31,9 +29,8 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
      "source": "WSJ",
      "factor": "news",
-     "effect": "intraday watcher hit; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Credible leak (WSJ, people familiar): deal close, agreement possible by year-end or soon after. Rules total 0.64->0.70, weight shifted into Dec/Jan",
+     "auto": true
     },
     {
      "time_et": "20:39",
@@ -41,9 +38,8 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHFFb2NxaFFqZ2J2WkJ3ZGluNV9zOExzbW4tTHJrbENEVUNMX1dCUi1kQjJuNjJMLXl4TldFUFpyVUVJOGVZdGk0S0VON1NaZFBNSG9MN3dLYzd3a010WElZMXVrUEw2amxUV1FkMkNSM2FmYWhLUDhKVWszT2piWFFmdnlNMjZHazJjeUtnaHhXY2NScEU5YmwxeVp0Z3JaeGliR3BqcFh4d2lLNHFXQlB6ei14TDJrUE81S3J3?oc=5",
      "source": "WSJ",
      "factor": "news",
-     "effect": "intraday watcher hit; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Follow-up headline on the same WSJ report; counted once",
+     "auto": true
     },
     {
      "time_et": "20:44",
@@ -51,9 +47,8 @@
      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
      "source": "Polymarket",
      "factor": "markets",
-     "effect": "prediction-market move; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Market reaction to the WSJ report; flows in through the market composite",
+     "auto": true
     },
     {
      "time_et": "20:44",
@@ -61,9 +56,8 @@
      "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
      "source": "Kalshi",
      "factor": "markets",
-     "effect": "prediction-market move; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Market reaction to the WSJ report; flows in through the market composite",
+     "auto": true
     },
     {
      "time_et": "20:44",
@@ -71,11 +65,27 @@
      "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
      "source": "Kalshi",
      "factor": "markets",
-     "effect": "prediction-market move; odds not yet re-assessed",
-     "auto": true,
-     "watch": true
+     "effect": "Market reaction to the WSJ report; flows in through the market composite",
+     "auto": true
+    },
+    {
+     "time_et": "07:33",
+     "title": "Mexico Challenges SpaceX, Cybertruck Production Faces an End and More: This Week in Mobility - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQ3pUdDJlNlJLVlgzMXpsZU9qZnRDdFNVcmJXQnlDVlFuWVJvZDM1d3hZbS1CdHpCTUlpLXRtOEwtT3Y0S1pkTlJoWkktVThJYnlWOE1JNWVzQ1hoRFJPQUg3eExVYXVPU3UyZ251bVJLN21ia0xOS3o1MFQyMl9idEFwaExvVHpGeVZtLTJGbmNJSXNjcGFfQXczaEpFbjQyb1FRT0NZNXJjSDYtQjl0MTVEYmRDNDlEWERZdUsxb2VXS1F1OFk0bzlTakh0UzNfWVRkR2lKaHZkODdkeTQw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": 4.91,
+     "time": -0.05,
+     "news": 3.03,
+     "markets": 1.93
+    }
+   }
   },
   {
    "date": "2026-11-28",
@@ -100,6 +110,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "22:33",
+     "title": "SpaceX Stock Falls Nearly 37% From Highs Post-Listing: Can SPCX Return to $200 in 2027? - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOUNvYk5DUEg3Y0NydlN0akxwT0lZV2owLVBBbG85aXpxVzdyQ1lxV3QyTUlLdU9VSHFDSjhZUUp5WUxaTFhjYkQtSG9YQUwzOTI2NHVFNVBHSDZ2bkYtU3VvemFDUUJodjlyT0FVVHV4TUVHTTFhS2xrdDhHcTJGRnU2X0JsWDhWNE1ySDhJMDNWWXllYjVSaGM3RjJ1eUlfUUJRbklSQ3hBT2p0SnBaWHROTy04VWJNSU5CcEJyRW1pRmIwLWxpNzBvaUo0d1I3aE5tV2pVTmxBWUEw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ]
   },
