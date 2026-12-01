@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-01",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: +1.2 pts (filings/news +0.0, prediction markets +1.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "03:00",
@@ -64,8 +64,25 @@
      "effect": "prediction-market move; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "05:32",
+     "title": "Here\u2019s how much Elon Musk might pay Elon Musk for Tesla - Finbold",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWJJenVYMVloWE1BZW1INFp2M0xPYnJVQlNoSW1sSG05cXJZNC1vdl9KLXQ2ZVNvbm4zLWFxckVhZUt4WmtvSng2OVFsUTR6amp1YmpVaUlYVGhVTlZweGhXUGRtcEpnUTc2YzJ6MllhN3pEcDRha1d2VVgzdW1YSQ?oc=5",
+     "source": "Finbold",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": 1.18,
+     "time": -0.03,
+     "news": 0.0,
+     "markets": 1.22
+    }
+   }
   },
   {
    "date": "2026-11-30",
@@ -460,6 +477,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "12:00",
+     "title": "\"The largest corporate tie-up of all time\": what we actually know about the SpaceX-Tesla merger - Tesla Mag",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6UWtveFkxRlNyR1RtX2hNX1lxRmw4UVAtOFpiNjMyaDYxSFc2TjNRWWNDbUN4RUU4cndXLVRpUXIxSVdCUjc0MVZIQXlDOXNwUW53ZmxCZHNnWG1JY0xXb3BBV0RkeHV0REwwSEtuYw?oc=5",
+     "source": "Tesla Mag",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
@@ -605,6 +631,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "11:44",
+     "title": "Tesla-SpaceX Merger Could Reportedly Cost $320B More \u2014 Starcloud CEO Warns Against Rushing The Deal - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMmdNOW9LLW9FV3p2bGNNSEVsVi14VkY0TkJxN1JyRGpxbW1jT20xd2YtdGx6QXVpS25tZklJbk5Iczdqdi1yV0E5U0U0WkNjbFNjWi1VeGlwZzhOTlcxMnpkQlBweVlNTW1EQlFuZkVNUFF4TVc5U29iTjJVaUVXZWYzOHBqWTg5ZzZwcmVLb3NHNFdJRHJBV2NmbVQzSUlxa1A0Y0hvcDF6cWJhT3pKdjFwWFhIMWtXcEtla0thM3RQdFhvN0tTMnVTZmxjODFieU0wZ3dwLW0tRVFa?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
