@@ -2,6 +2,72 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-01",
+   "odds_note": "",
+   "items": [
+    {
+     "time_et": "03:00",
+     "title": "A $4 trillion SpaceX-Tesla merger looms\u2014with choreography to sidestep Elon Musk\u2019s influence",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LTzQtU2NMUkEydUg3cWh0SjRKV1otTnRFdzE4Zld4bXROV2hUdmo3aUtZVWtvb1drNl9yYTlCVElucWdvQW9Kem5EQ1RtZHNDM1dWc0lDQVZoQkV6VXhDUlJEUjFDNF9ZTU12M2w4eXZxbm51RDFXcQ?oc=5",
+     "source": "Fortune",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "04:37",
+     "title": "Ross Gerber Sees No Windfall From Tesla-SpaceX Merger, Expects SPCX Shares to Decline: \u2018Tesla 420 Is Coming\u2019",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWG1NdV81ZnRFOXFUU2hHeGl5LXh1b2FqeW12azBVZWd4d3JRTldSNDhMdUxsd09BbklBLXZXVzFGb0tjV2RwbFlyZHFvaWlzR29MUnYwVHgyV2RQRm1VNnkyTGhGTnk5RVVyZ1VhQ182RThwby1Qd3RJY3ROX1lQQkNNTVkydnlVZEpHYkVyS1ZZRm5zaGlaTEVqckhUUzgxVlhjQ3BGdVZTVVRMSUJvQVVzcjdqWVJHUWhfTDFmM2tJNk05aWp1eVRSOTZhY3cxbG93YlB6b21oUkVHV0dPVGFMeGEtRWRUMWZR?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "05:50",
+     "title": "Tesla-SpaceX merger: What happens to shareholders' stock and voting power when Musk's companies unite",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcnlZcU9TRFZmSVhfX295TG5qdnR6bXJqZFZUcVFyTzNLQURST1lmOFVoM2cwczBoWThUZ0VIYUpWTFE0bW0zZzFNYXlFb3ktbTZLXzZYV2hYemxNZmtta0JYYkxFd2VHUlhXei1yWU9uUTVMZjZsV19tbENVbEZlbW1kQzlhUHJpWWJHVktCeTQwSFF5N1lUNnRsbm9aYVlzNUh3djRCN0ZFSmlNSU5TUw?oc=5",
+     "source": "Business Insider",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "07:51",
+     "title": "Tesla Deserves No SpaceX Takeover Premium, Expert Says - Tesla (NASDAQ:TSLA)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0VyMGN3T29sRWtwMUcxQ09BSGJ4NDY2c3hFYmpEcnR1OUNNZnNHRWZJMmxZUHNEU0F1UU5NSnNjM3BjOGVBeDhwbmFhbEpIYjNrbDZMU1RfMWZUczJmLVdIUWh5ckFjck5KN0x1M3BwNmwwNm1tYS1TcGY0M0RtZVZvNnpUb1RJQ3h5aFF2Q1Jhd1BmdXp2bEZXWTloeXE4aWdYOFBB?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "08:06",
+     "title": "Kalshi: definitive agreement Before Jan 16, 2027: 46.0% -> 73.0% (+27.0 pts in 13.2h)",
+     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+     "source": "Kalshi",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "08:06",
+     "title": "Kalshi: definitive agreement Before Jan 1, 2027: 52.5% -> 40.5% (-12.0 pts in 26.2h)",
+     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+     "source": "Kalshi",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "odds_note": "Merger letter by Jun 30, 2027: +1.0 pts (filings/news +0.0, prediction markets +1.1, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -342,6 +408,56 @@
      "source": "Polymarket",
      "factor": "markets",
      "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "23:38",
+     "title": "Tesla Investors May Not Get the SpaceX Merger Windfall They Expect, Warns Gary Black: \u2018Massive Dilution\u2019",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYVpja1MtZmdlWFpUWFo3Z2NPVHZtbzhFMHczQjZrUnYyTVROWDdYYVlJbV9OWW1JMjJhcmllOHlrRnZYZ1pCZmRvZE9SbWgyNmlVZHpNMVc0UjVBUmZlRjhubTA0VDJFVWtpalNJV0J4SkU5TkJIQW5Gb3VOcjhGMHBQQTJ1ajdOZmdrRlRMTGVzUkNRYktOLU10ckNHTmdaeWhNRmF3TVpaMEZIQUswRUdJWHIwZ1RYNm5iRDFkeFV2WEdRMmVfaVVoVUlPVkpqcjhOQ0JXUFBxVUtIQ2t5Rlp4Yk5QelVi?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "10:57",
+     "title": "Tesla, SpaceX Merger Talks; Novartis Down on Skin Treatment Results | Stock Movers",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaC1hRThKaWNPTU5hbF9tQURxMlZtOTFRbjl1STdWQV9xS1VPYi1TSzV6NmpjYllkdThzNGlKLUtxRDZqd3MtcmhxZG13cmlZOVc3cUpqZWRVWThldTh6ZThackpTVWtrZ01CT2xjd3lQVFdLMVpsR190bi1YV3B1NDlaeVFTNGJS?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "22:30",
+     "title": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTdrdVV6WnFiTXA3dlJxX3RCY3RLcDNMelJLUWtxVW1mV0hCNlJ6ZS1BYVJPMnlOdjNKRW1QZFNYSHRVTk1ndHlhbE1rZ2lVaHc2Z2JtcUJTMUJwdWlkVDUxMEZVT0Q0eng3aVd1MzMwWFRob2FNY0FTZ2tQTEdCUUlXN0Q3dUxXREQ2ZlZ3?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "18:29",
+     "title": "Wall Street Split: Ives Calls Potential TSLA-SPCX Merger Positive For Both Names; Gerber Says It Will Be A Wash",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWnQwSDB5ZU53cXE5cFhXMl83WmdySlJUSUcwdE45QzVrT0dwVkJNZ1FWNTNYQUdKR1lpcnA0VW0xYmZrV1RWR0lrS1Z3Rm11WlBYaG4xV3hId1paZzdSYWJqSEV4cmNDVWdMQnNyUEVKTGd1Ym5nZFZGTmNGS1hkUGt2MHAweksxb2N6MVVpeUhWR2VQOVYxdA?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "08:27",
+     "title": "CLSA Upgrades Tesla to Outperform, Estimates Elon Musk Could Receive Up to $152 Billion from SpaceX Merger",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFJXcG1SakV4ZE5JcFpHMlVVdU1fVEVRQVNkX08taFV0OGZSODU4NlEwU1RKRDJXM2l6T2JMcTY4NjMyV3FURVJXdlJYSnl0WkhTZm5mMHpmT1RpY3JrQmhUeFV3VW56NGtEajFYd1pETWVlckZvRTE3TEdUdXduVzVnM1k2bk9VeE5ncFpqOVpBVUUycFRDWEJjZHUtQ052eVNzWDYxOFk?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
     }
