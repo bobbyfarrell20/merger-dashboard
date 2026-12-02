@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-02 08:31 ET",
-  "last_ok": "2026-12-02 08:31 ET",
+  "as_of": "2026-12-02 14:13 ET",
+  "last_ok": "2026-12-02 14:13 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,62 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-02 08:31 ET",
-  "last_ok": "2026-12-02 08:31 ET",
+  "as_of": "2026-12-02 14:13 ET",
+  "last_ok": "2026-12-02 14:13 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110085698",
+     "date": "2026-12-02",
+     "type": "COMMENT",
+     "filers": [
+      "AT&T"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
+    },
+    {
+     "id": "26110085733",
+     "date": "2026-12-02",
+     "type": "OPPOSITION",
+     "filers": [
+      "William G Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
+    },
+    {
+     "id": "26110085715",
+     "date": "2026-12-02",
+     "type": "PETITION",
+     "filers": [
+      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
+    },
+    {
+     "id": "26110085730",
+     "date": "2026-12-02",
+     "type": "COMMENT",
+     "filers": [
+      "Kimberly D. Bailey, M.MSc."
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
+    },
     {
      "id": "26110085623",
      "date": "2026-12-01",
@@ -60,6 +108,18 @@
      "url": "https://www.fcc.gov/ecfs/document/26110085503/1"
     },
     {
+     "id": "26110085441",
+     "date": "2026-11-27",
+     "type": "COMMENT",
+     "filers": [
+      "Space Exploration Holdings, LLC"
+     ],
+     "proceedings": [
+      "25-306"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085441/1"
+    },
+    {
      "id": "26110084650",
      "date": "2026-11-16",
      "type": "COMMENT",
@@ -70,66 +130,6 @@
       "26-313"
      ],
      "url": null
-    },
-    {
-     "id": "26110084596",
-     "date": "2026-11-13",
-     "type": "COMMENT",
-     "filers": [
-      "Matthew LeFluer"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": null
-    },
-    {
-     "id": "26110084422",
-     "date": "2026-11-12",
-     "type": "COMMENT",
-     "filers": [
-      "Steven R Bliven"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": null
-    },
-    {
-     "id": "26110084474",
-     "date": "2026-11-12",
-     "type": "COMMENT",
-     "filers": [
-      "Scott Ragsdill"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": null
-    },
-    {
-     "id": "26110084395",
-     "date": "2026-11-12",
-     "type": "COMMENT",
-     "filers": [
-      "Barklee Sanders"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110084395/1"
-    },
-    {
-     "id": "111077615292",
-     "date": "2026-11-10",
-     "type": "PUBLIC NOTICE",
-     "filers": [
-      "Wireless Telecommunications Bureau"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://docs.fcc.gov/public/attachments/DA-26-1218A1.pdf"
     }
    ],
    "seen_ids": [
@@ -141,37 +141,42 @@
     "26110084474",
     "26110084596",
     "26110084650",
+    "26110085441",
     "26110085503",
-    "26110085623"
+    "26110085623",
+    "26110085698",
+    "26110085715",
+    "26110085730",
+    "26110085733"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-02 08:31 ET",
-  "last_ok": "2026-12-02 08:31 ET",
+  "as_of": "2026-12-02 14:13 ET",
+  "last_ok": "2026-12-02 14:13 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 424.46,
-    "prev_close": 413.73,
-    "as_of": "2026-12-01 16:00 ET"
+    "price": 426.465,
+    "prev_close": 424.46,
+    "as_of": "2026-12-02 14:13 ET"
    },
    "SPCX": {
-    "price": 137.5,
-    "prev_close": 137.92,
-    "as_of": "2026-12-01 16:00 ET"
+    "price": 139.805,
+    "prev_close": 137.5,
+    "as_of": "2026-12-02 14:13 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 424.46,
-      "time": "2026-12-01 16:00 ET"
+      "price": 426.465,
+      "time": "2026-12-02 14:13 ET"
      },
      "SPCX": {
-      "price": 137.5,
-      "time": "2026-12-01 16:00 ET"
+      "price": 139.805,
+      "time": "2026-12-02 14:13 ET"
      }
     },
     "closes": {
@@ -208,8 +213,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-02 08:31 ET",
-  "last_ok": "2026-12-02 08:31 ET",
+  "as_of": "2026-12-02 14:13 ET",
+  "last_ok": "2026-12-02 14:13 ET",
   "error": null
  },
  "log": [
@@ -219,5 +224,5 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-02T08:31-05:00"
+ "prices_written": "2026-12-02T14:13-05:00"
 }
