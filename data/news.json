@@ -2,6 +2,69 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-02",
+   "odds_note": "Merger letter by Jun 30, 2027: +0.6 pts (filings/news +0.0, prediction markets +0.8, time -0.1). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "07:15",
+     "title": "Musk Says Joining Tesla and SpaceX Is \"A Good Idea\"\u2014The Hidden Clue Is What Comes First - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUC1WN001NXU5Y193T2pBTFVFM29wbVUzQjR4bU5Hb3RNNExNNms4ZS1jcEpuV2hXLWM1dVEzM2FSdDlQUG9zdmN5XzRkQkpwbmtoN2N5aEQ5WkVZc3ZPREloTVdJVU1RTHNPNHhQLW9fTTBCSGZJX0RWNlhfTnRfOXVKNG5iQmk2SFVKNThyRDRMXzY3Q1NYX2lTLXlNOXVzWkt5bmpmRGJyRlhoM053dERRZ2pwUzYwMlNHd19SZWpHWjRXRzBDbg?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "02:07",
+     "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXUwNGUwblg0Qzg5MnFPSzJlVFJYcnk3TkVTakJQUmZVc3ZvZkRNb1NpUlY1amwxT2ktaVdTTGI1a2RNVGpDM0VqMFVzM0JtZktlaUVHamZNMFRaZ2V4VlctLUQ3SnAzemcwT2dOU2JxSjdvU2hodUVEaTlRT3VUT01KMEkyc25tSENDSWF5Uy1VWFFnLW5CbF9hd0pyUVMyZmVn?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "07:08",
+     "title": "Musk\u2019s SpaceX-Tesla Merger Fails the Acid Test",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUDc0X0ZuV2hmUXRVNDdzcWkyYlJPTTRadHprNV8xaktscVkxWHVBemR3R2NRVWdlUHZISzZhZmFndHRmaDhYOTlaUHF2QkZIbVYyQWxJd3h2RnZTUF9ZdlBOcy13YkdUR011SzhuV0IyUl93MGpaWkJ2ekJ6ZWhSbFFWX28xdlAtek5HUlB5WnBxS0M2Ums5emFoQUE1TXZzU3c?oc=5",
+     "source": "Bloomberg.com",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "05:05",
+     "title": "Kimbal Musk says there will be 'few winners' in AI. He thinks a Tesla-SpaceX merger could help.",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1Z1eHNsYXJ5eDVObTFvWnFkNXhRYng5N282QlIzZDdtQmJTWjZ3R09SbEJKUWJ4dFVaUjJQYTZlQlFCY1ZtdHZGOFBncHRBZXhzYmxodWJMNFZoQy1MMDVoNjhhRWJkczJ1VW1wOWhoTG9pZXNaaUxQcUFyUzZKTVNNeWxCZjZLT2V2RA?oc=5",
+     "source": "Business Insider",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "08:31",
+     "title": "FCC ECFS new filing 2026-12-01: COMMENT by SignalLink Protocol LLC (26-313)",
+     "url": null,
+     "source": "tracker",
+     "factor": "grain",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": 0.64,
+     "time": -0.11,
+     "news": 0.0,
+     "markets": 0.76
+    }
+   }
+  },
+  {
    "date": "2026-12-01",
    "odds_note": "Merger letter by Jun 30, 2027: +1.2 pts (filings/news +0.0, prediction markets +1.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -73,6 +136,85 @@
      "factor": "news",
      "effect": "auto-tagged; review",
      "auto": true
+    },
+    {
+     "time_et": "06:00",
+     "title": "Elon Musk moves closer to consolidating his AI business empire - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ2o5am85M1NmR2g2czBGSjUtdzE0T0kydC1HODlSTU9UZE1RTFhDV0Q1RlY3NmxUSW1aNk1vUEMzWDMxQVlaOVFSX0Z2azFQRlJad2pOVWxOdU5GQ3ZsZ09RWXRxZFZkOXFqTDFJTjVyYmJyYVc3MFAtaTg4bEhDOVJFeUFHN1hidGw1cmtXc2thdGE1TVZkbzBrc01iWHlJLVNJZU4tNVRKSFhnTExrZl85dklUaWluQzZ4bE81WQ?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "17:15",
+     "title": "TSLA filed DEFA14A",
+     "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm",
+     "source": "SEC EDGAR",
+     "factor": "sec",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "23:26",
+     "title": "Tesla SpaceX Merger: Gary Black Says There\u2019s Only One Deal That Makes Mathematical Sense",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVo0YU9uSjctVndPMS1SNTlhZ0hwUHVtdUpQT3pYb29rRHBaemVuQ3d4WTNGX3FzSndPb2ZIVGxUM2VyRjZsRGVDajFFYUJRVks2blV2NExpVnRmc1BnaFM2Y3oyZWJDNFZrWjdVVGh5eTM2d3RzWVp0QXNsUTRhdmFvMHhZV2RyRnRKS1ktbWtBSkFIbkRfZkJGWFo1WmNoRHdVX0pvaDVGYkxscXVzYjN4SndOR2prbnRROWhJWFJETll6Z1E?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "16:10",
+     "title": "Tesla stock closes at a 5-month high, fueled by SpaceX merger talk",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS25RVFdiQU00aTJKZ0V3azdKc05wWmZZZW5odnJTaHZIcm9TR2lWdmQzaVhpS1hIa3lzcjA3SERweXplMmNPSzlPaDJZUHdYaTJpdnpsQ1BzOVYzbUpvN2lVS2d0YWkxM3FRM0JYYmdzV2Y5XzQxeHppb3NtdFlvMWRpNjByOTNEbzRIeFFjSUc2azZtcWlEZ0s0WHBVbFBZalBmNzBOQkUyS2JXcjZuTFNzemQyMU5yVXJYcEpMdzd3SXdrMHdLRg?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "14:05",
+     "title": "Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM09JNUNDWUpWalQtNU1TZFZvNEMyLXVDZ1VUcWdac2NxUDVkMDlzeXVLUWpIMDlvYjlLdGV5UUN6TTU5TFQzcHBSZ2dRcXVnUDNXSFNLTkl3XzA1UHVoNHhpVU5LSUEwdG5RX1BZME9DTU5ScG1YUUtCM3VudnNTQ0ZHT2hIdlNu?oc=5",
+     "source": "Investor's Business Daily",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "12:59",
+     "title": "SpaceX-Tesla Merger Rumors Heat Up Ahead Of A Key December Shareholder Meeting",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVnBPMGk2SXBBd3Jyd0o1aV9ib2hheXhuWmFQVjBwWjVmY2puOXhKSmlNazFENktOZnRMYTJZVUxRcFJQNGhUX0kxVWVyekNtTzRiblJtcTdGWXc5d1cycU5qMk43RU9kRWNHUzhrdmhnWmZFQ0xkY25ZcThPSi1CMUJTZ3MwcEFjRkxTU1EwRHRBaW5qeFA5NXk1bDk5cjJWempEMG4zUFk4N1lxUTZYaDFERlE?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "16:44",
+     "title": "Tesla Shareholders Vote Dec. 3 While Special Committees at Both Tesla and SpaceX Weigh a Merger",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeEpfSU93SkVHLVAtd3RVZU8zVWQ3OTVNRHBrekJVcy1zZWZ0VlR1dlFHaVNmMDRxZW5tQTRxb0ctbkpzYXF6QmtWVkRPNV9yUXFJTzhJbjVKZm5zenY2emlGU19FNmp3YzZWcUFmYWNyS2lla19JRUx5S1NZV3lUZ1BjdXRuOVI0WWRSNVlxdmZhQVFheUR3REln?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "12:47",
+     "title": "Tesla And SpaceX Merger: Makes Perfect Sense (NASDAQ:TSLA)",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZjIxenVCRjZoOVRDM3owUzZZTkR2M3NndkFpZ3JhbWMwMWhfY2xKRFdJMTVPamhZcUJrU19rNTNWYXpPeGd1dERDV2k0ei0zWWcyY3VSRkhobHVlczVicnN4a3NrOGNLNno4LUdwbTg0M3VwcmFnRGRodTlQOFVYUWVTcmJhU2llUFZ1Ng?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
     }
    ],
    "split": {
