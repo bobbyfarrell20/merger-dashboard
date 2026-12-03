@@ -645,6 +645,10 @@
   "_why": "Sentiment gauge only, not a base rate. These contracts ask whether a merger is 'officially announced', which is a different event from a meeting date, and they trade thinly."
  },
  "tracking_start": "2026-10-13",
+ "chart_window": {
+  "months": 2,
+  "_why": "Odds-history and prediction-market charts, and their date-range sliders, show only the last two months. Full history stays in the data files. Callouts older than the window are hidden."
+ },
  "blank_clock_source": "Clock starts Mon Sept 21, 2026: the first Monday after the Sept 17 anniversary of last year's DEF 14A passed with no 2026 meeting date (Tesla's normal proxy timing). Sept 29 was considered and rejected.",
  "path_separation": {
   "on": true,
@@ -738,7 +742,7 @@
   "market": {
    "min_vol_weight": 250,
    "use_last_if_thin": true,
-   "_why": "Composite: every live Kalshi (definitive agreement before X) and Polymarket (announced by X) contract counts as the same event. Since Nov 15, 2026: (1) each contract's weight is its liquidity quality: 24h volume (saturating, half at $500) x spread tightness (full at 2c or less; a last-trade quote counts 25%); (2) a move one contract makes on its own is damped instead of dropped: compared with the median of its own quotes over the past 24h, it keeps the share of the move other contracts confirm, plus up to half the rest (less when the book is thin), so a lone spike counts partly and a market-wide move counts nearly in full; (3) expired contracts and quotes more than 12h old (or 3h behind the other contracts) are left out; (4) a liquidity-weighted monotone fit is drawn through the rest. Polymarket 'announced' can include a non-binding letter while Kalshi needs a definitive agreement, so Kalshi should trade at or below Polymarket for the same date; in practice it trades at or above, so no venue adjustment is applied.",
+   "_why": "Composite: every live Kalshi (definitive agreement before X) and Polymarket (announced by X) contract counts as the same event. Since Nov 15, 2026: (1) each contract's weight is its liquidity quality: 24h volume (saturating, half at $500) x spread tightness (full at 2c or less; a last-trade quote counts 25%); (2) a move one contract makes on its own is damped instead of dropped: compared with the median of its own quotes over the past 24h, it keeps the share of the move other contracts confirm, plus up to half the rest (less when the book is thin), so a lone spike counts partly and a market-wide move counts nearly in full; (3) expired contracts and quotes more than 12h old (or 3h behind the other contracts) are left out; (4) a liquidity-weighted monotone fit is drawn through the rest. Polymarket 'announced' can include a non-binding letter while Kalshi needs a definitive agreement, so Kalshi should trade at or below Polymarket for the same date; in practice it trades at or above, so no venue adjustment is applied. Shorter December contracts (Kalshi before Dec 18 and before Dec 25) count in that monotone fit, so they can lift or bind the Dec 31 reading, but the headline stays the fitted odds by Dec 31, not the shorter-contract prices themselves.",
    "method": "liquidity_v2",
    "vol_half": 500,
    "spread_full": 0.02,

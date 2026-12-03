@@ -233,7 +233,7 @@ def chart_series(mh):
         g = next(k for k, lim, _ in GROUPS if (d or "9999") <= lim)
         out[cid] = {"name": name, "venue": cid.split(":")[0].capitalize(), "date": d, "group": g, "points": sorted(pts.values())}
     return {"groups": [{"id": k, "label": l} for k, _, l in GROUPS], "series": out,
-            "backfill_src": "Polymarket CLOB prices-history (6h) and Kalshi candlesticks (hourly, sampled 4h), from Aug 20; watcher log every 15 min from Oct 13"}
+            "backfill_src": "Polymarket CLOB prices-history (6h) and Kalshi candlesticks (hourly, sampled 4h), from Aug 20 (chart shows last two months); watcher log every 15 min from Oct 13"}
 
 def run(cfg, today, live, prev_hist=None):
     pp = cfg["post_proxy"]; sm = pp["smart_money"]; now = dt.datetime.now(ET)

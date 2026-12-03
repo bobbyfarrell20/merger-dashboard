@@ -95,6 +95,11 @@ def model_tests():
     check(all(b[1] >= a[1] - 1e-12 for a, b in zip(r["composite"], r["composite"][1:])), "market composite monotone")
     check(not any(m.get("in_fit") for m in r["markets"] if m.get("expired")), "expired contracts excluded from the fit")
     check(abs(sum(cfg["post_proxy"]["month_weights"].values()) - 1) < 1e-9, "rules month weights sum to 1")
+    check(P.contract_date("Kalshi: definitive agreement Before Dec 18, 2026") == "2026-12-17", "Kalshi before Dec 18 maps to Dec 17")
+    check(P.contract_date("Kalshi: definitive agreement Before Dec 25, 2026") == "2026-12-24", "Kalshi before Dec 25 maps to Dec 24")
+    check(next(k for k, lim, _ in P.GROUPS if "2026-12-17" <= lim) == "2026", "Dec 18 contract lands in the default Dec 2026 group")
+    check(next(k for k, lim, _ in P.GROUPS if "2026-12-24" <= lim) == "2026", "Dec 25 contract lands in the default Dec 2026 group")
+    check(cfg.get("chart_window", {}).get("months") == 2, "chart window is last two months")
     if "--quick" in sys.argv: return
     print("== Thin-book damping replays (watcher history in git)")
     import backtest
