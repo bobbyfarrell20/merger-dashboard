@@ -612,6 +612,62 @@
   "src2": "https://tape.panke.app/unlocks.md",
   "near_mult": 0.5,
   "day_mult": 0.2,
+  "timeline_ex_elon": {
+   "_doc": "Public unlock calendar excluding Elon Musk's shares (he is giving them to the Trump Accounts). Share counts are maxima (shares that may be sold), from the 424B4 and the lockup tracker. Outstanding is the company-reported Q3 2026 10-Q cover as of Oct 15, 2026 (filed Oct 22).",
+   "spcx_outstanding": 13581063709,
+   "spcx_outstanding_as_of": "2026-10-15",
+   "spcx_outstanding_src": "SpaceX Q3 2026 10-Q cover (filed Oct 22, 2026): 8,246,541,218 Class A + 5,334,522,491 Class B as of Oct 15, 2026.",
+   "musk_outstanding": 6068547515,
+   "musk_locked_incl_options": 6418547515,
+   "cursor_shares": 391041680,
+   "rows": [
+    {
+     "date": "2026-12-08",
+     "shares": 797600000,
+     "label": "Day 180 remainder",
+     "verified": true
+    },
+    {
+     "date": "2027-02-26",
+     "shares": 351900000,
+     "label": "After Q4 results",
+     "date_label": "~Feb/Mar '27",
+     "verified": false
+    },
+    {
+     "date": "2027-03-18",
+     "shares": 176000000,
+     "label": "Day 280",
+     "verified": true
+    },
+    {
+     "date": "2027-05-07",
+     "shares": 351900000,
+     "label": "After Q1 results",
+     "date_label": "~May '27",
+     "verified": false
+    },
+    {
+     "date": "2027-05-17",
+     "shares": 176000000,
+     "label": "Day 340",
+     "verified": true
+    },
+    {
+     "date": "2027-06-14",
+     "shares": 351900000,
+     "label": "Day 366, extended group",
+     "verified": true
+    },
+    {
+     "date": "2027-08-06",
+     "shares": 351900000,
+     "label": "After Q2 results, remainder",
+     "date_label": "~Aug '27",
+     "verified": false
+    }
+   ]
+  },
   "tranches": [
    {
     "date": "2026-10-26",
@@ -630,7 +686,7 @@
    {
     "date": "2026-12-08",
     "label": "Day 180: 180-day group remainder",
-    "shares": 784000000,
+    "shares": 797600000,
     "verified": true
    },
    {
@@ -25961,10 +26017,10 @@
    "why": [
     "Tue x2.6",
     "urgency x0.8",
-    "merger-only x0.18 (SPCX unlock 784M; Grain spectrum deal pending FCC)"
+    "merger-only x0.18 (SPCX unlock 797.6M; Grain spectrum deal pending FCC)"
    ],
    "events": [
-    "SPCX unlock 784M",
+    "SPCX unlock 797.6M",
     "Grain spectrum deal pending FCC"
    ]
   },

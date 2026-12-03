@@ -46,6 +46,11 @@ jobs:
         env:
           TZ: America/New_York
         run: python selfcheck.py --quick
+      - name: Log and score daily odds
+        if: steps.gate.outputs.go == 'true'
+        env:
+          TZ: America/New_York
+        run: python3 scorecard.py log && python3 scorecard.py score
       - name: Commit data changes
         if: steps.gate.outputs.go == 'true'
         run: |

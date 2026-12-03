@@ -38,6 +38,7 @@ Between Oct 14 and Dec 14, 2026, does Tesla announce its 2026 annual meeting (an
 
 ## Files
 - `update.py`: refreshes prices, the options expiry list and ATM IV, EDGAR, and the Google News feed, then recomputes `model.json`.
+- `scorecard.py`: `python3 scorecard.py log` writes today's (ET) Dec 31 and Jun 30 odds — rules, markets, and blended — to `data/scorecard.json` (re-running the same day overwrites that day; it also backfills past morning readings from git). `python3 scorecard.py score` records Brier scores once a deadline resolves. The weekday morning Action runs both after the model refresh.
 - `judgment.json`: the plain-language "why".
 - `news.json`: the daily feed.
 - Prediction markets are not on the page. `watch.py` still tracks them for market-move alerts.

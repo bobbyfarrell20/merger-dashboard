@@ -1,0 +1,539 @@
+{
+ "_doc": "Daily morning odds of a merger letter by Dec 31, 2026 and by Jun 30, 2027, from the rules model, the markets composite, and the blended headline. score writes Brier scores once a deadline resolves (after the date, or earlier if a merger letter/agreement is announced). A manual resolved.outcome of true or false overrides auto-detection.",
+ "resolved": {
+  "2026-12-31": {
+   "outcome": null,
+   "as_of": null,
+   "source": null
+  },
+  "2027-06-30": {
+   "outcome": null,
+   "as_of": null,
+   "source": null
+  }
+ },
+ "scores": {
+  "2026-12-31": {
+   "outcome": null,
+   "brier": null
+  },
+  "2027-06-30": {
+   "outcome": null,
+   "brier": null
+  }
+ },
+ "entries": [
+  {
+   "date": "2026-10-21",
+   "as_of": "2026-10-21 08:30 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.168347,
+    "markets": 0.188978,
+    "blend": 0.176599
+   },
+   "jun30": {
+    "rules": 0.560316,
+    "markets": 0.608634,
+    "blend": 0.579643
+   },
+   "source": "git ff32093 Morning review 2026-10-21"
+  },
+  {
+   "date": "2026-10-22",
+   "as_of": "2026-10-22 08:33 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.107935,
+    "markets": 0.155543,
+    "blend": 0.126978
+   },
+   "jun30": {
+    "rules": 0.561337,
+    "markets": 0.56,
+    "blend": 0.560802
+   },
+   "source": "git b421ada Morning review 2026-10-22"
+  },
+  {
+   "date": "2026-10-23",
+   "as_of": "2026-10-23 08:31 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.107106,
+    "markets": 0.187115,
+    "blend": 0.139109
+   },
+   "jun30": {
+    "rules": 0.560929,
+    "markets": 0.561266,
+    "blend": 0.561064
+   },
+   "source": "git 6d297ca Morning review 2026-10-23"
+  },
+  {
+   "date": "2026-10-26",
+   "as_of": "2026-10-26 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.105928,
+    "markets": 0.139067,
+    "blend": 0.119184
+   },
+   "jun30": {
+    "rules": 0.56035,
+    "markets": 0.570802,
+    "blend": 0.564531
+   },
+   "source": "git b7e6ce3 Morning review 2026-10-26"
+  },
+  {
+   "date": "2026-10-27",
+   "as_of": "2026-10-27 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.105651,
+    "markets": 0.150287,
+    "blend": 0.123505
+   },
+   "jun30": {
+    "rules": 0.560214,
+    "markets": 0.537067,
+    "blend": 0.550955
+   },
+   "source": "git 167ae87 Morning review 2026-10-27"
+  },
+  {
+   "date": "2026-10-28",
+   "as_of": "2026-10-28 08:27 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.104957,
+    "markets": 0.146085,
+    "blend": 0.121408
+   },
+   "jun30": {
+    "rules": 0.559873,
+    "markets": 0.573663,
+    "blend": 0.565389
+   },
+   "source": "git ed79e24 Morning review 2026-10-28"
+  },
+  {
+   "date": "2026-10-29",
+   "as_of": "2026-10-29 08:25 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.104261,
+    "markets": 0.19,
+    "blend": 0.138557
+   },
+   "jun30": {
+    "rules": 0.559531,
+    "markets": 0.57067,
+    "blend": 0.563986
+   },
+   "source": "git 9d41e7f Morning review 2026-10-29"
+  },
+  {
+   "date": "2026-10-30",
+   "as_of": "2026-10-30 08:26 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.103565,
+    "markets": 0.198318,
+    "blend": 0.141466
+   },
+   "jun30": {
+    "rules": 0.559188,
+    "markets": 0.525742,
+    "blend": 0.54581
+   },
+   "source": "git d8ddf45 Morning review 2026-10-30"
+  },
+  {
+   "date": "2026-11-02",
+   "as_of": "2026-11-02 08:28 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.1021,
+    "markets": 0.186585,
+    "blend": 0.135894
+   },
+   "jun30": {
+    "rules": 0.558468,
+    "markets": 0.559168,
+    "blend": 0.558748
+   },
+   "source": "git 0794700 Morning review 2026-11-02"
+  },
+  {
+   "date": "2026-11-03",
+   "as_of": "2026-11-03 08:30 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.100602,
+    "markets": 0.103774,
+    "blend": 0.101871
+   },
+   "jun30": {
+    "rules": 0.557731,
+    "markets": 0.56,
+    "blend": 0.558639
+   },
+   "source": "git 396f677 Morning review 2026-11-03"
+  },
+  {
+   "date": "2026-11-04",
+   "as_of": "2026-11-04 08:28 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.09905,
+    "markets": 0.103431,
+    "blend": 0.100802
+   },
+   "jun30": {
+    "rules": 0.556968,
+    "markets": 0.577172,
+    "blend": 0.56505
+   },
+   "source": "git f7f5b67 Morning review 2026-11-04"
+  },
+  {
+   "date": "2026-11-05",
+   "as_of": "2026-11-05 08:31 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.097521,
+    "markets": 0.107293,
+    "blend": 0.10143
+   },
+   "jun30": {
+    "rules": 0.556216,
+    "markets": 0.558566,
+    "blend": 0.557156
+   },
+   "source": "git ab92f3d Morning review 2026-11-05"
+  },
+  {
+   "date": "2026-11-06",
+   "as_of": "2026-11-06 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.095987,
+    "markets": 0.099491,
+    "blend": 0.097388
+   },
+   "jun30": {
+    "rules": 0.555462,
+    "markets": 0.554701,
+    "blend": 0.555157
+   },
+   "source": "git 7b7e5b5 Morning review 2026-11-06"
+  },
+  {
+   "date": "2026-11-09",
+   "as_of": "2026-11-09 08:28 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.093367,
+    "markets": 0.089335,
+    "blend": 0.091754
+   },
+   "jun30": {
+    "rules": 0.554174,
+    "markets": 0.555,
+    "blend": 0.554504
+   },
+   "source": "git 8914876 Morning review 2026-11-09"
+  },
+  {
+   "date": "2026-11-10",
+   "as_of": "2026-11-10 08:23 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.091819,
+    "markets": 0.11,
+    "blend": 0.099091
+   },
+   "jun30": {
+    "rules": 0.553412,
+    "markets": 0.586975,
+    "blend": 0.566837
+   },
+   "source": "git e8ebbb7 Morning review 2026-11-10"
+  },
+  {
+   "date": "2026-11-11",
+   "as_of": "2026-11-11 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.090265,
+    "markets": 0.104489,
+    "blend": 0.095954
+   },
+   "jun30": {
+    "rules": 0.552648,
+    "markets": 0.579386,
+    "blend": 0.563343
+   },
+   "source": "git fe27398 Morning review 2026-11-11"
+  },
+  {
+   "date": "2026-11-12",
+   "as_of": "2026-11-12 08:28 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.088706,
+    "markets": 0.101138,
+    "blend": 0.093679
+   },
+   "jun30": {
+    "rules": 0.551882,
+    "markets": 0.589229,
+    "blend": 0.56682
+   },
+   "source": "git 4160810 Morning review 2026-11-12"
+  },
+  {
+   "date": "2026-11-13",
+   "as_of": "2026-11-13 08:23 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.130033,
+    "markets": 0.329002,
+    "blend": 0.209621
+   },
+   "jun30": {
+    "rules": 0.587694,
+    "markets": 0.722746,
+    "blend": 0.641714
+   },
+   "source": "git d2e95ac Morning review 2026-11-13"
+  },
+  {
+   "date": "2026-11-16",
+   "as_of": "2026-11-16 08:29 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.136526,
+    "markets": 0.269846,
+    "blend": 0.203186
+   },
+   "jun30": {
+    "rules": 0.627099,
+    "markets": 0.757581,
+    "blend": 0.69234
+   },
+   "source": "git 380dfe3 Morning review 2026-11-16"
+  },
+  {
+   "date": "2026-11-17",
+   "as_of": "2026-11-17 08:23 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.134864,
+    "markets": 0.273108,
+    "blend": 0.202604
+   },
+   "jun30": {
+    "rules": 0.626381,
+    "markets": 0.745,
+    "blend": 0.684504
+   },
+   "source": "git 4aa5a3f Morning review 2026-11-17"
+  },
+  {
+   "date": "2026-11-18",
+   "as_of": "2026-11-18 08:27 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.133195,
+    "markets": 0.254925,
+    "blend": 0.191625
+   },
+   "jun30": {
+    "rules": 0.62566,
+    "markets": 0.734322,
+    "blend": 0.677818
+   },
+   "source": "git d2fbeb7 Morning review 2026-11-18"
+  },
+  {
+   "date": "2026-11-19",
+   "as_of": "2026-11-19 08:24 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.13152,
+    "markets": 0.238275,
+    "blend": 0.182763
+   },
+   "jun30": {
+    "rules": 0.624937,
+    "markets": 0.715,
+    "blend": 0.668167
+   },
+   "source": "git 1d3d079 Morning review 2026-11-19"
+  },
+  {
+   "date": "2026-11-20",
+   "as_of": "2026-11-20 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.129838,
+    "markets": 0.169428,
+    "blend": 0.148841
+   },
+   "jun30": {
+    "rules": 0.62421,
+    "markets": 0.725,
+    "blend": 0.672589
+   },
+   "source": "git 1895e10 Morning review 2026-11-20"
+  },
+  {
+   "date": "2026-11-23",
+   "as_of": "2026-11-23 08:24 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.126964,
+    "markets": 0.215128,
+    "blend": 0.164874
+   },
+   "jun30": {
+    "rules": 0.622969,
+    "markets": 0.73,
+    "blend": 0.668992
+   },
+   "source": "git 91ad3c3 Morning review 2026-11-23"
+  },
+  {
+   "date": "2026-11-24",
+   "as_of": "2026-11-24 08:25 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.125265,
+    "markets": 0.223166,
+    "blend": 0.167362
+   },
+   "jun30": {
+    "rules": 0.622235,
+    "markets": 0.725,
+    "blend": 0.666424
+   },
+   "source": "git ff8b298 Morning review 2026-11-24"
+  },
+  {
+   "date": "2026-11-25",
+   "as_of": "2026-11-25 08:27 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.123559,
+    "markets": 0.343949,
+    "blend": 0.229346
+   },
+   "jun30": {
+    "rules": 0.621498,
+    "markets": 0.847809,
+    "blend": 0.730127
+   },
+   "source": "git 7136141 Morning review 2026-11-25"
+  },
+  {
+   "date": "2026-11-26",
+   "as_of": "2026-11-26 08:25 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.121846,
+    "markets": 0.311355,
+    "blend": 0.224181
+   },
+   "jun30": {
+    "rules": 0.620759,
+    "markets": 0.819418,
+    "blend": 0.728035
+   },
+   "source": "git 8bff60c Morning review 2026-11-26"
+  },
+  {
+   "date": "2026-11-27",
+   "as_of": "2026-11-27 08:28 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.120126,
+    "markets": 0.311269,
+    "blend": 0.223343
+   },
+   "jun30": {
+    "rules": 0.620016,
+    "markets": 0.818153,
+    "blend": 0.72701
+   },
+   "source": "git 0998cf6 Morning review 2026-11-27"
+  },
+  {
+   "date": "2026-11-30",
+   "as_of": "2026-11-30 08:26 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.173614,
+    "markets": 0.457511,
+    "blend": 0.318401
+   },
+   "jun30": {
+    "rules": 0.680521,
+    "markets": 0.885793,
+    "blend": 0.78521
+   },
+   "source": "git 2f5d41a Morning review 2026-11-30"
+  },
+  {
+   "date": "2026-12-01",
+   "as_of": "2026-12-01 08:32 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.171825,
+    "markets": 0.425172,
+    "blend": 0.308632
+   },
+   "jun30": {
+    "rules": 0.679829,
+    "markets": 0.898281,
+    "blend": 0.797793
+   },
+   "source": "git dbc45d5 Morning review 2026-12-01"
+  },
+  {
+   "date": "2026-12-02",
+   "as_of": "2026-12-02 08:31 ET",
+   "backfilled": true,
+   "dec31": {
+    "rules": 0.16555,
+    "markets": 0.413212,
+    "blend": 0.299287
+   },
+   "jun30": {
+    "rules": 0.677403,
+    "markets": 0.912288,
+    "blend": 0.804241
+   },
+   "source": "git 50b5948 Morning review 2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "as_of": "2026-12-03 08:11 ET",
+   "backfilled": false,
+   "dec31": {
+    "rules": 0.15918,
+    "markets": 0.516011,
+    "blend": 0.362574
+   },
+   "jun30": {
+    "rules": 0.674941,
+    "markets": 0.900149,
+    "blend": 0.80331
+   },
+   "source": "data/model.json"
+  }
+ ]
+}
