@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-03",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.3 pts (filings/news +0.0, prediction markets -0.2, time -0.1). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "07:43",
@@ -54,8 +54,25 @@
      "effect": "prediction-market move; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "03:57",
+     "title": "Ahead of Tesla's shareholder meeting: a \"warm-up\" for a Director election and the \"main event\" of a trillion-dollar merger - \u5bcc\u9014\u725b\u725b",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFNReUhaQjdYeE5MTzBFdjBsWHRVdEZ1OWcyR2ZzX3pxaVM2MHJuQ3lOMzljak8wbFBTcGlhbld5Q2FWajBFQ2MxQmJoa1VFclluSHd5OGljZnpJSndPaldjUElwdW9KMnJ4V1J1UjZRdFM2LWZ6dV9YaWhWVUlOZ1ZJT19BaldqTUcwc1ZVMXgzV1dfSFFQNQ?oc=5",
+     "source": "\u5bcc\u9014\u725b\u725b",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": -0.28,
+     "time": -0.11,
+     "news": 0.0,
+     "markets": -0.17
+    }
+   }
   },
   {
    "date": "2026-12-02",
