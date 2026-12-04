@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-04",
-   "odds_note": "Merger letter by Jun 30, 2027: +0.2 pts (filings/news +0.0, prediction markets +0.5, time -0.3). No new filing or news, so only the markets and time moved it.",
+   "odds_note": "Merger letter by Jun 30, 2027: +0.8 pts (filings/news +0.0, prediction markets +1.1, time -0.3). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "06:0x",
@@ -139,14 +139,23 @@
      "effect": "prediction-market move; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "13:02",
+     "title": "Bernstein's Douglas Harned Says SpaceX Could Double to $268. Today the Stock Is Down 5%, Back Below Its $135 IPO Price - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcWs2ZXlTTksyZlkzYzBRNHFsMGxHZGZsREFFUUt3a2c4Z2tDaEpiSVAtSV9qS1UzZXlhQkpBRV9rdGFyaWRTX0ZfQWpEeVN5S2lfaWE1ejl4V0c3czlhbmkyajNnYXR4ZlNwUUNGdFVKcXE2cUtBejFNMElZYW83NWdBMENXQ0hRY0tuYnN3a2hjQmNHZEhRUlZvVkxOVkRXTFUtMXpxbXFINko4OEtLMnBNQWhEcnBLdGFGbHlINWY2U09YalFMQllBOElwYktILUQ0djFhTGUwQmI0Q1dKLUVYTmdiWWF1a1BHag?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
     "pp": {
-     "total": 0.23,
+     "total": 0.81,
      "time": -0.31,
      "news": 0.0,
-     "markets": 0.54
+     "markets": 1.13
     }
    }
   },
@@ -585,6 +594,15 @@
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXhvbVZVbTU0MXlmWWlFaFhQSkZzWjcwWjdUQV8yX3RIbW1WSDd2d2lOeU01a0JGOExwQmd0eWt2NVJHU3hhaVZqSTJ0cTRtR2JuNHcwQk15VVM5anViazgySWk0SUk2Rk9tcWJteG5TRUNPbm1zR1VkOXRNVTN4WnlYLVVxRFhvMG9TY3d2Qmc4MkdLLTE3QUl1SENfZVZDM2o4WERB?oc=5",
      "source": "Yahoo Finance",
      "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "21:03",
+     "title": "SpaceX\u2019s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks \u2014 But RKLB, FLY And ASTS Leave It In The Dust - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbGdUNEpyX2taZGFqdU1Hd1lwU0luQ3ZvSzlJcXBzSUtvckc0TDZzLVF0a3pyN2xEOVAzZFRkQzloQWQzdTE1LXByNWdhSUJWU0hIdlJWTVpoa3VEWDg3bVZqdVhtcXRaVFFnNXVBaDF0YTd2Sk8zTmMyTFhFakxrRXJxQXVIX2FLVkMtMDlZdEJwUDQ2cVVqQWdsTldLTnRnUzdCc3RXSFRONFVzVE5pbmkyd1VTbTk2SlI5ZkVLd3VLOWdRaThZTy1lRVBPUEgzdFF5ZWFtYkI3ekJVUjJvRDhqaw?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
      "effect": "auto-tagged; review",
      "auto": true
     }
