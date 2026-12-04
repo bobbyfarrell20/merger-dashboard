@@ -522,7 +522,7 @@
   {
    "date": "2026-12-03",
    "as_of": "2026-12-03 10:00 ET",
-   "backfilled": false,
+   "backfilled": true,
    "dec31": {
     "rules": 0.15918,
     "markets": 0.516011,
@@ -532,6 +532,22 @@
     "rules": 0.674941,
     "markets": 0.900149,
     "blend": 0.801057
+   },
+   "source": "git 91c4706 Data update 2026-12-03 10"
+  },
+  {
+   "date": "2026-12-04",
+   "as_of": "2026-12-04 08:25 ET",
+   "backfilled": false,
+   "dec31": {
+    "rules": 0.24426,
+    "markets": 0.61583,
+    "blend": 0.459771
+   },
+   "jun30": {
+    "rules": 0.718007,
+    "markets": 0.932485,
+    "blend": 0.842404
    },
    "source": "data/model.json"
   }
