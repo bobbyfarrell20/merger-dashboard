@@ -2,6 +2,32 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-04",
+   "odds_note": "",
+   "items": [
+    {
+     "time_et": "02:59",
+     "title": "Tesla shareholders could demand a 20% premium as SpaceX merger talks advance, report says",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWJ2SVlub3VwUHhkMVlqTXQ3Q0lqWlk0ZFBxRnpFeEpGNDVlLTdQdk5xMjNLeE5pb3M0WjJhUmZzdng5bnFrZUFaVmt3R0NDLWNNQ3VlTk1RWlVYZmJjUWZvaUhXckR4QjJaTW5UcFZPTktCcnJQbTd1VnJlQkVjN1BFM1pMRVF5VVVHb1RHTXJsdFI2bENXUi1uSDRoMXY4?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "03:49",
+     "title": "Kalshi: definitive agreement Before Dec 25, 2026: 68.0% -> 44.0% (-24.0 pts in 14.4h)",
+     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+     "source": "Kalshi",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "odds_note": "Merger letter by Jun 30, 2027: +3.4 pts (filings/news +2.2, prediction markets +1.3, time -0.1). Why: calendar/config changed: lockups.",
    "items": [
@@ -308,6 +334,66 @@
      "source": "Kalshi",
      "factor": "markets",
      "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "17:52",
+     "title": "At Tesla Shareholder Meeting, No SpaceX Merger Deal Reached",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM0t5eW1iczNlbWk2ZEZ4ZlhhdFVMeHdDMTNYaEFYNEJnVXBZSkNZQ2phVkdxc1hQTlhEdTd1M2ppejJiSjdobnVzUHNkRUtZSUcxYTFmUDlfVkhOSzNPN1FZQ0VIa2d0ZVd5QU5DbE5RY0htM3ZsOF9hMUE3b2tnaVdEbG4zbTRMOXdjUUNDUUItcWYxaWd6dA?oc=5",
+     "source": "The Information",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "17:58",
+     "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXAydUJ4bzRnclJsSVpmQ2RiV0NXaUhnSndRZG9STngzQ1FvRXhCQ3NIeVExV0loYnZrWHJrS3AtcHBaSnN3UnpGdDhMSjZBRVlJOWpjSE1Qam9GU212Z1FFOTgyQjVYdzVqcENMaTBKQXRGNTVob0FyVVJrSDg4aHd5cDlaZVc4SFF3THZpbmFJcUFEQjZZajVpUGFDM0wxYXhjYTVrTTlvT2d4cXBBSllUMnMwcjJYU3RKM1hwanh2UQ?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "23:18",
+     "title": "SpaceX Investors Could Lose Big in Elon Musk\u2019s Tesla Merger, Warns Analyst: \u2018They Have No Say\u2019",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWtNX3llZ3hjUk45dGtVWmZNU3piRmFNRzl1dWUtcExpTjhFdG9fd1FpR3VudUZLLXJlSHNLbURtYkM2U1g1SUhkRmJkeHNCaV94NWxKUUx5SGp3dHRlcVI5VzVCdGxyMHFSQjVycXl3VGc5T0dCak5VcVpMUHVkbEhZeTRBUEQyODVfQWszWHc2SHNDOHBfcTZaYldMVWxBYVVwNkhNa1pySF85X2tpc3lDeWY2YVE5VkItT2VNZUItcEtBOTZYUzg2dE4?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "17:04",
+     "title": "TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2JUMXhuVE5kOURMUEstRHNOZzJCSkk5alFaUlloZ3hENTNKUGdxWl9PV19hMGFVdGxyUnMydWRqbmdWd2gyY0NOZ2xTRmZXNTJUckNPYWFKSGp1WXY3cDNaeDZ0SmJsTThwdVZpcnEwU2VPWERNdjY1SEtyRVQ3SWdPSGFKaHFIZ3FNZzhYdGJocndo?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "20:53",
+     "title": "Elon Musk Eyes 95% Of Tesla Revenue From Optimus And Cybercab \u2014 But A SpaceX Merger Could Cost Investors, Analyst Warns",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSHVDTEd5cTNBOVFnUktxYk9SNEN3cFlmOGQ0ZURsajdGTVFJM3dYSVQ3anA3UjhJLVpXM2RLbzQ1VGJCU3FENmRwUlo4QXlMVWFWR2NSbFBaWjZzV1JrSjJoMjdEbUZxMUdlMmtzY2pQSWJ3bTg4NUJ0cmhDYUpUREtYX05LSWFhY0dWS3E3ak0tUQ?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "14:25",
+     "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDE5VXVDd3M4TjRTT2F5SUVuY1lqZkJYelkzU0hzdmFQZFBaV3ZaNHFWb0lhV3V1a2ItTHAxOHhrc0ZWUDJpY2dNbE9rbUwzZHNiNnlLUHl2UkRrQ0ZWVjRwQ0pIdzRVd1NkR04zZGZqVjc2Wkdpc2RaUmhHZWJQYVFxWHd5X0ZaUjU5RnVB?oc=5",
+     "source": "Yahoo Finance Singapore",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
     }
