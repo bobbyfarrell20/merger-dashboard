@@ -2,6 +2,32 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-05",
+   "odds_note": "",
+   "items": [
+    {
+     "time_et": "03:40",
+     "title": "Polymarket: announced by December 31, 2026: 58.5% -> 40.0% (-18.5 pts in 33.8h)",
+     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
+     "source": "Polymarket",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "03:40",
+     "title": "Kalshi: definitive agreement Before Jan 1, 2027: 63.0% -> 44.5% (-18.5 pts in 33.8h)",
+     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+     "source": "Kalshi",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "odds_note": "Merger letter by Jun 30, 2027: +0.8 pts (filings/news +0.0, prediction markets +1.1, time -0.3). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -148,6 +174,76 @@
      "factor": "prices",
      "effect": "auto-tagged; review",
      "auto": true
+    },
+    {
+     "time_et": "16:13",
+     "title": "SPCX filed 8-K (items 2.03)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+     "source": "SEC EDGAR",
+     "factor": "sec",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "16:19",
+     "title": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0Q5ZDBQck1pTFVXVWd3WWU0bE1wVDRKUDRXSkxnQjZXekpYbVJNeXhDcGhJZFM2ZlhTa2hLMlNZTE5PYXVqakhpRUs5TFRYQ2pvZVg2bm9laG9NbnJZM0hreUVkeXBIT0ZsWXFScVh3YlB5d0hhVHF5dFotblA3M1lvb2pTUGJnNHd1d0VsRG1lbjhJVkktMGNjSQ?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "15:00",
+     "title": "Elon Musk's Tesla-SpaceX Merger Could Dilute SpaceX Shareholders by Up to 50%, Says Paul Kedrosky",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXZNc29vXzVBcGN4VUE0T190WjNCV0dpQmZwQjZYX2ZNNUEzcDZ4UmxtTzJhNTBVN25JZHkzaTg1SEFrSXN3SGhFbkRmQm5XUWlUOWNmN1EyaV82UHFDQ1lXMEw4ODNvWjEwNjVKM2JSX1JzcUJjbk1BQWx0cjNldzdzekhHMkh6ci01QUlkWWUwVEUzd1BWdDZPNEJSdHhkX01xTUZPRQ?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "16:08",
+     "title": "Is There Really a 95% Chance Tesla and SpaceX Merge to Create a $3.4 Trillion AI Giant?",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmIzbnRYSGdvNlBZTDNrUWlPeVZjdDlwSzU0ZjBHZHN6WGpGMlJyeDNtQmpJZV9pWlB2YVJlMFF6UncwTXU3ZUpFQ3U3OUJoOFhVNThxTklnTTN3dUJXUjZyQVFwcl85cmxsZ05mZTloN0k3RGhpcU42YWNSeGVyUkpnYnFkNmdEWTBDM25rXzRtM1hyWHZ5MDRR?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "07:34",
+     "title": "ARK Invest's Tasha Keeney sees strong case for a Tesla and SpaceX merger",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmhYNE9yclJXaWdpY3VtTGZWaUdRUkVsOGZQXy0zNXpOcXRldklCd1FBMUZpMDYzWE5QQzJoUk9HYTVGYWdCYUpYNXlZeFVmY3FwdnNKdUxSQTJJSENYQV9RMmgxeXhNc0ZfZldtdHZ0MEltX0FTZ09SNnFNdWJVYm9FQnRPTEw5clVfQVJ1U3pPeURLelQ2VDBUek40bVRNdW5wWnZPSktKcTEtdDhSWFF6ajM?oc=5",
+     "source": "CNBC",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "16:40",
+     "title": "Elon Musk Loses $45.5 Billion on Friday: SpaceX, Tesla Stocks Fall on Lack of News on Possible Merger",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmd2ME9BY1hLaElWek8yRjdSU0pTMWRqRnJ2RzFBWlhZcW1hRFdHbkRaT3ZOaElSeW03N2Y4eU1UTTBVV0tTU2owWWdSY2tTQjZLUEYzSEFCX2lsQXFfa3hxeWw1QzRwTEZxX3hraHB5em15T2llY0UyV25SSE5zcVZOZ3FMR0hxa1ZCVndscnJuRmpwdHBQamlsNnBRTkUxRlVxTEVoZE9NbkxBOEc5YVBMX0JxT2ltczBEbmFfRjItd1NtaFUxMktabmN5am5tMlFoYU5fOA?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "06:44",
+     "title": "Tesla Shareholders Re-Elect Three Directors and Approve Executive Compensation at Annual Meeting",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWxpVTlPSzhIeE50X05NVDlnU1pianBYUjZtamhMUmg0WU12RGpPRGFhbExpVTNJb19qOGF3Rm1ialJtQWRiQ0t3LUFwdGtrY1FvQ1RhSDcxYjR2dlZvWFJNWnAwSGFwZW5fMWN2SzhveWF2Z1VNVFBZTFBFN293d0E1LWdETVB0WXZkcDNub0JmaFRfcFdoTkdFamFoTUNpOHdOSG9kRWQ?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "sec",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
     }
    ],
    "split": {
