@@ -1,14 +1,14 @@
 {
- "state": "meeting_only",
+ "state": "letter",
  "since": "2026-10-13",
- "changed": "2026-10-19",
+ "changed": "2026-12-07",
  "evidence": {
   "co": "TSLA",
-  "form": "DEF 14A",
-  "date": "2026-10-19",
-  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
-  "to": "meeting_only",
-  "evidence": "2026 Annual Meeting of Shareholders will be held on December 3, 2026 (Class I directors, say-on-pay, PwC ratification; no merger item)"
+  "form": "8-K",
+  "date": "2026-12-07",
+  "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+  "to": "letter",
+  "evidence": "special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX"
  },
  "_doc": "pre = no meeting date and no letter; meeting_only = meeting date set with no merger language (2026 regular-meeting merger path closed); letter = merger letter/agreement/committee disclosed (switch to close timing)."
 }

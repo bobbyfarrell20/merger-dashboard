@@ -2,6 +2,79 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-07",
+   "odds_note": "By Dec 14: with merger +1.0 pts (time +1.0, news +0.0); routine -97.5 (time -97.5, news +0.0); nothing +96.5. No new information, so this is just time passing.",
+   "items": [
+    {
+     "time_et": "07:09",
+     "title": "SpaceX and Tesla terminate merger talks; TSLA -8.3%, SpaceX +3% premarket",
+     "url": "https://x.com/CNBC/status/2129911229359575494",
+     "source": "CNBC",
+     "factor": "prices",
+     "effect": "Market prices in the deal ending"
+    },
+    {
+     "time_et": "07:08",
+     "title": "Tesla is ending talks to merge with SpaceX; unable to agree on terms including valuation",
+     "url": "https://x.com/business/status/2129910828828598324",
+     "source": "Bloomberg",
+     "factor": "news",
+     "effect": "Confirms termination"
+    },
+    {
+     "time_et": "07:01",
+     "title": "Tesla and SpaceX have called off their planned merger",
+     "url": "https://x.com/WSJ/status/2129909118823489802",
+     "source": "WSJ",
+     "factor": "news",
+     "effect": "Confirms termination"
+    },
+    {
+     "time_et": "06:48",
+     "title": "Tesla and SpaceX terminate merger talks; Tesla special committee dissolved (SEC filing, via Walter Bloomberg)",
+     "url": "https://x.com/DeItaone/status/2129905818229203274",
+     "source": "X / Tesla 8-K",
+     "factor": "sec",
+     "effect": "Deal off: committees could not agree on terms incl. valuation; odds should fall sharply"
+    },
+    {
+     "time_et": "07:17",
+     "title": "Tesla and SpaceX end merger talks after failing to agree on valuation - MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVkNGWER0bVJSVXlDc3Z1V01UV01HQkZFM1B2TTJ5ZHRnOGl6UlZuNVdlaTVsRnQyTUllaGRnbmhXc2p0eW1CTnpkT3dtc08wWXVYdUs2OWdVMlpYUExuSDlUUUQ5WDhWckEzTHdtOU1aTE5EcERvRDN5Zm9RUVNnd3A0R1hTVkxScmZZMWJqY1d3cTJG?oc=5",
+     "source": "MLQ.ai",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "08:01",
+     "title": "Tesla and SpaceX end merger talks after failing to reach agreement - Drive Tesla Canada",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wQnJOYkFPM1V5dmxTQUk2VTZFMFUxdEs4Y2Y2TFdTa3ctVlVFa0FVcWlVTWg2Zm1aX0VnVzNvOTBZQ0RBT216c3pUUERUckE4N0xFQmVBeWthSFU3T2tCUXNfQnlVdVJTWXlnd2pzVF9mN3c?oc=5",
+     "source": "Drive Tesla Canada",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "end_A": {
+     "total": 0.99,
+     "time": 0.99,
+     "news": 0.0
+    },
+    "end_B": {
+     "total": -97.48,
+     "time": -97.48,
+     "news": 0.0
+    },
+    "end_none": {
+     "total": 96.49,
+     "time": 96.49,
+     "news": 0.0
+    }
+   }
+  },
+  {
    "date": "2026-12-06",
    "odds_note": "",
    "items": [
@@ -70,6 +143,24 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "08:31",
+     "title": "TSLA Stock Rebounds Premarket After Q2 Rout \u2014 Cathie Wood Bought The Dip, Retail Influencer Sees SpaceX Merger Reveal In 3 Weeks - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmdySk5UT2ZvbDBKZ3VkcldESmc2alUyMkJNVzlJVHRyeHFTUmZDODh5WUNobFlFZTUyOGlhOTNvem1KVndJbHYwcjRHTmNXYXBBR1dRZ3R6Uk1ZeFZ3enFVRXRSbGJSNGVHLU1tUkREc043ZEhVNnhFZVJsZ2lTb1h0d1JreVdLZXVzT2hNeE1XQk4zNHhMWTBnUkVqYW1uOGY0azFzdjBkX2txVWxoWVlmdC1tTTlyLV80?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "09:46",
+     "title": "SPCX Stock Makes Musk A Trillionaire Again: Sequoia's Maguire Says Investors Are Just 'Starting To Understand SpaceX' - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVUpUdWZKcGhiZmtuNlAzUkxmMHFmZVFEVm9lN0pYa1dpcVdFd21ZRDhOdUZNdGtKMm9WWjRxVl9oem9CbTlraVl0ZVNKUDNnaHlscERMQlVoeHhHSGpobFM2ZDlqbjgyU010d2QwQzVSbmthRWljcGFkYWFhRnZhcE5vYW81ZnFYby1POGkyLWhSQ1dLb29tQW9qSnlkM3BFbGtJLUhqT25Bd21vTm9Rek1KLVJuSXMzNHNGcmFMbms5bjQ4Yk5wSXRzWnJzTmdUY1diSzI5bVBreW85bUV4MW1R?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
