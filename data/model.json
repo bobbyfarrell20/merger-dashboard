@@ -1,6 +1,6 @@
 {
  "morning_run": "2026-12-03",
- "generated": "2026-12-08 08:23 ET",
+ "generated": "2026-12-08 17:16 ET",
  "today": "2026-12-08",
  "window": {
   "start": "2026-10-14",
@@ -61,7 +61,7 @@
    "L": 0.0091843237909922,
    "expiry": "2026-12-11",
    "expiry_listed": true,
-   "expiry_iv": 50.5
+   "expiry_iv": 54.2
   },
   {
    "monday": "2026-12-14",
@@ -117,7 +117,7 @@
    "L": 0.008638026726385008,
    "expiry": "2026-12-18",
    "expiry_listed": true,
-   "expiry_iv": 50.1
+   "expiry_iv": 54.0
   }
  ],
  "best_week": "2026-12-07",
@@ -189,27 +189,27 @@
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-16 = 214.6 (+303% vs last good 53.2); kept last good 53.2"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
+   "text": "REVIEW NEEDED: data guard: IV 2027-02-19 52.4 confirmed on 3 runs in a row (+66% vs last good 31.6); accepted"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
+   "text": "REVIEW NEEDED: data guard: IV 2027-03-19 52.1 confirmed on 3 runs in a row (+59% vs last good 32.7); accepted"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
+   "text": "REVIEW NEEDED: data guard: IV 2027-04-16 52.0 confirmed on 3 runs in a row (+50% vs last good 34.7); accepted"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-05-21 = 51.9 (+41% vs last good 36.7); kept last good 36.7"
+   "text": "REVIEW NEEDED: data guard: IV 2027-05-21 52.8 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
+   "text": "REVIEW NEEDED: data guard: IV 2027-06-17 52.7 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
   }
  ],
  "prev_as_of": "2026-12-07 19:23 ET",
@@ -229,82 +229,82 @@
  },
  "deal_math": {
   "gap": {
-   "implied_ratio": 2.8714508580343217,
+   "implied_ratio": 2.6990822972172883,
    "parity_ratio": 3.4337598735928263,
-   "parity_price": 440.20801579460027,
-   "parity_premium": 0.19582749047756232,
-   "cap_gap": 284946477243.47974,
-   "ratio_gap": 0.5623090155585047
+   "parity_price": 463.9696341198627,
+   "parity_premium": 0.272195322511277,
+   "cap_gap": 392388835063.80005,
+   "ratio_gap": 0.734677576375538
   },
-  "tsla_price": 368.12,
-  "spcx_price": 128.2,
+  "tsla_price": 364.7,
+  "spcx_price": 135.12,
   "tsla_shares": 3952757946,
   "spcx_shares": 13572821625,
-  "tsla_cap": 1455089255081.52,
-  "spcx_cap": 1740035732324.9998,
+  "tsla_cap": 1441570822906.2,
+  "spcx_cap": 1833959657970.0,
   "musk_votes_now": 0.8426779107419812,
   "cases": [
    {
     "label": "At market (0%)",
-    "ratio": 2.8714508580343217,
-    "tsla_price": 368.12,
+    "ratio": 2.6990822972172883,
+    "tsla_price": 364.7,
     "premium": 0.0,
-    "new_spcx_shares": 11350150195.643682,
-    "tesla_holders_pct": 0.4554091814300556,
-    "musk_votes_spacex_survives": 0.740975529514154,
-    "musk_votes_tesla_survives": 0.3240929571726609,
+    "new_spcx_shares": 10668818997.23357,
+    "tesla_holders_pct": 0.4401030096720644,
+    "musk_votes_spacex_survives": 0.7461957263110062,
+    "musk_votes_tesla_survives": 0.3282275326604829,
     "passes_floor": false,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "20% premium",
-    "ratio": 3.445741029641186,
-    "tsla_price": 441.74399999999997,
+    "ratio": 3.238898756660746,
+    "tsla_price": 437.64,
     "premium": 0.19999999999999996,
-    "new_spcx_shares": 13620180234.772419,
-    "tesla_holders_pct": 0.5008707867196244,
-    "musk_votes_spacex_survives": 0.7242535530921149,
-    "musk_votes_tesla_survives": 0.3118126533946014,
+    "new_spcx_shares": 12802582796.680285,
+    "tesla_holders_pct": 0.4853985399426409,
+    "musk_votes_spacex_survives": 0.7301608241201726,
+    "musk_votes_tesla_survives": 0.3159920898518102,
     "passes_floor": false,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "30% premium",
-    "ratio": 3.7328861154446185,
-    "tsla_price": 478.55600000000004,
-    "premium": 0.30000000000000004,
-    "new_spcx_shares": 14755195254.336788,
-    "tesla_holders_pct": 0.5208693329005893,
-    "musk_votes_spacex_survives": 0.71625898054012,
-    "musk_votes_tesla_survives": 0.30641055154057484,
+    "ratio": 3.508806986382475,
+    "tsla_price": 474.11000000000007,
+    "premium": 0.30000000000000027,
+    "new_spcx_shares": 13869464696.403643,
+    "tesla_holders_pct": 0.5054048534427737,
+    "musk_votes_spacex_survives": 0.7224774501613472,
+    "musk_votes_tesla_survives": 0.3105878898528036,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$450/TSLA",
-    "ratio": 3.510140405616225,
+    "ratio": 3.330373001776199,
     "tsla_price": 450.0,
-    "premium": 0.222427469303488,
-    "new_spcx_shares": 13874735379.875196,
-    "tesla_holders_pct": 0.5054998292711729,
-    "musk_votes_spacex_survives": 0.722440022016003,
-    "musk_votes_tesla_survives": 0.3105622345329599,
+    "premium": 0.23389086920756785,
+    "new_spcx_shares": 13164158345.914743,
+    "tesla_holders_pct": 0.4923577143056207,
+    "musk_votes_spacex_survives": 0.7275327299996627,
+    "musk_votes_tesla_survives": 0.3141122447676445,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$500/TSLA",
-    "ratio": 3.90015600624025,
+    "ratio": 3.700414446417999,
     "tsla_price": 500.0,
-    "premium": 0.3582527436705423,
-    "new_spcx_shares": 15416372644.305775,
-    "tesla_holders_pct": 0.5317972104050122,
-    "musk_votes_spacex_survives": 0.711708675166595,
-    "musk_votes_tesla_survives": 0.30345866159852464,
+    "premium": 0.3709898546750754,
+    "new_spcx_shares": 14626842606.571936,
+    "tesla_holders_pct": 0.5186885377945718,
+    "musk_votes_spacex_survives": 0.7171513104844058,
+    "musk_votes_tesla_survives": 0.30699963822612014,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
@@ -312,25 +312,25 @@
    {
     "label": "1:1 market-cap parity (50/50)",
     "ratio": 3.4337598735928263,
-    "tsla_price": 440.20801579460027,
-    "premium": 0.19582749047756232,
+    "tsla_price": 463.9696341198627,
+    "premium": 0.272195322511277,
     "new_spcx_shares": 13572821625.0,
     "tesla_holders_pct": 0.5,
     "musk_votes_spacex_survives": 0.724592282060252,
     "musk_votes_tesla_survives": 0.3120478744206689,
-    "passes_floor": false,
+    "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "Reverse: Tesla acquires SpaceX (at market)",
-    "ratio": 2.8714508580343217,
-    "tsla_price": 368.12,
+    "ratio": 2.6990822972172883,
+    "tsla_price": 364.7,
     "premium": 0.0,
-    "new_spcx_shares": 11350150195.643682,
-    "tesla_holders_pct": 0.4554091814300556,
-    "musk_votes_spacex_survives": 0.740975529514154,
-    "musk_votes_tesla_survives": 0.3240929571726609,
+    "new_spcx_shares": 10668818997.23357,
+    "tesla_holders_pct": 0.4401030096720644,
+    "musk_votes_spacex_survives": 0.7461957263110062,
+    "musk_votes_tesla_survives": 0.3282275326604829,
     "passes_floor": false,
     "control_ok": false,
     "survivor": "Tesla",
@@ -343,11 +343,11 @@
    "Derived. 424B4 beneficial ownership: Musk holds 849,494,440 A + 5,569,053,075 B (84.4% of votes, counting about 350M option shares). Outstanding-basis votes are about 10 x 5.219B B + 0.849B A \u2248 53.04B of about 62.94B total, which is ~84.3% and matches the 424B4 figure.",
    "Schedule 13G/A filed Jun 16, 2026: 699,580,882 shares with voting rights. Excludes 423.7M award shares voted proportionally by proxy."
   ],
-  "parity_note": "1:1 market-cap parity works out to about $440 per TSLA at current prices (+20%), which clears the $450 floor.",
+  "parity_note": "1:1 market-cap parity works out to about $464 per TSLA at current prices (+27%), which clears the $450 floor.",
   "collar_note": "An all-stock deal at a fixed ratio leaves Tesla holders exposed if SPCX falls before the vote. To win an independent Tesla vote it likely needs downside protection (a collar or price floor). SpaceX holders would resist, because it shifts value to Tesla holders if SPCX drops. This is general M&A practice, not deal-specific.",
   "reverse_note": "Reverse case: Tesla acquires SpaceX. Tesla has one class of stock, so Musk's dual-class control would end. Shown for completeness; low probability.",
   "spcx_shares_src": "config (10-Q cover + Cursor shares)",
-  "prices_as_of": "last trade 2026-12-07 16:00 ET, fetched 2026-12-08 08:23 ET"
+  "prices_as_of": "last trade 2026-12-08 16:00 ET, fetched 2026-12-08 17:16 ET"
  },
  "blank_reasons": [
   {
@@ -371,7 +371,7 @@
    "label": "Merger process under way (committee or advisers working quietly)",
    "p": 0.0945595420317512,
    "src": null,
-   "note": "No committee, bank or law firm disclosed as of 2026-12-08 08:23 ET (EDGAR and news watcher).",
+   "note": "No committee, bank or law firm disclosed as of 2026-12-08 17:16 ET (EDGAR and news watcher).",
    "merger": true
   },
   {
@@ -379,7 +379,7 @@
    "label": "New comp/governance item being prepared",
    "p": 0.06953695333569819,
    "src": null,
-   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-08 08:23 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
+   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-08 17:16 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
    "merger": false
   },
   {
@@ -387,7 +387,7 @@
    "label": "Pairing with a product date (Roadster Oct 15, Optimus Gen 3)",
    "p": 0.06592104245661501,
    "src": null,
-   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-08 08:23 ET (news watcher).",
+   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-08 17:16 ET (news watcher).",
    "merger": false
   },
   {
@@ -410,7 +410,7 @@
  "leak_logodds": 0.0,
  "weeks_blank": 11,
  "fcc": {
-  "as_of": "2026-12-08 08:23 ET",
+  "as_of": "2026-12-08 17:16 ET",
   "filings": [],
   "note": "The SpaceX-Grain transfer applications were filed Oct 9 (ULS 0012212612 lead) and ask for expedited consent. On Nov 10, 2026 the FCC Wireless Bureau accepted them for filing in WT Docket 26-313 (Public Notice DA 26-1218): petitions/comments due Dec 1, oppositions Dec 8, so a grant is unlikely before mid-December. The earlier T-Mobile to Grain proceeding was WT 25-178. The FCC's informal goal is 180 days for transaction review (general practice)."
  },
@@ -475,7 +475,7 @@
   "_why": "SpaceX agreed on Oct 8, 2026 to buy Grain's 800 MHz licenses, pending FCC consent. While it's pending, merger odds in the next 14 days get x0.9 (a soft reason to sequence the deal after approval). On approval, the following 5 days get x1.2. Each run checks ECFS (Grain/SpaceX filers, proceeding 25-178) and Google News for approval wording. Detection is heuristic, so confirm by hand."
  },
  "grain_check": {
-  "as_of": "2026-12-08 08:23 ET",
+  "as_of": "2026-12-08 17:16 ET",
   "approval_hits": [
    {
     "type": "news",
@@ -490,7 +490,7 @@
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-08 08:23 ET",
+  "as_of": "2026-12-08 17:16 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -512,46 +512,46 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.036,
+    "yes": 0.0275,
     "closed": false,
-    "volume": 789957.465579,
-    "volume_24h": 141888.725722,
+    "volume": 797156.133596,
+    "volume_24h": 94734.27210400002,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.095,
+    "yes": 0.085,
     "closed": false,
-    "volume": 148444.03142100002,
-    "volume_24h": 15528.896641,
+    "volume": 149103.12845400002,
+    "volume_24h": 9813.094362,
     "end": "2027-02-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-    "yes": 0.18,
+    "yes": 0.19,
     "closed": false,
-    "volume": 133927.693665,
-    "volume_24h": 8111.546432,
+    "volume": 135529.536949,
+    "volume_24h": 5003.918027,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.25,
+    "yes": 0.42,
     "closed": false,
-    "volume": 163695.543744,
-    "volume_24h": 3462.35787,
+    "volume": 168904.718268,
+    "volume_24h": 5503.6717,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.495,
+    "yes": 0.57,
     "closed": false,
-    "volume": 232901.08160099995,
-    "volume_24h": 21375.899002,
+    "volume": 241507.77986899996,
+    "volume_24h": 14199.556326000002,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -693,8 +693,8 @@
     "unlock_date": "2026-10-22"
    },
    "ok": true,
-   "as_of": "2026-12-07 22:55 ET",
-   "last_ok": "2026-12-07 22:55 ET",
+   "as_of": "2026-12-08 17:16 ET",
+   "last_ok": "2026-12-08 17:16 ET",
    "error": null
   },
   "starship": {
@@ -709,8 +709,8 @@
     }
    },
    "ok": true,
-   "as_of": "2026-12-07 22:55 ET",
-   "last_ok": "2026-12-07 22:55 ET",
+   "as_of": "2026-12-08 17:16 ET",
+   "last_ok": "2026-12-08 17:16 ET",
    "error": null
   },
   "grain": {
@@ -740,18 +740,6 @@
        "26-313"
       ],
       "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
-     },
-     {
-      "id": "26110085698",
-      "date": "2026-12-02",
-      "type": "COMMENT",
-      "filers": [
-       "AT&T"
-      ],
-      "proceedings": [
-       "26-313"
-      ],
-      "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
      },
      {
       "id": "26110085733",
@@ -790,6 +778,18 @@
       "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
      },
      {
+      "id": "26110085698",
+      "date": "2026-12-02",
+      "type": "COMMENT",
+      "filers": [
+       "AT&T"
+      ],
+      "proceedings": [
+       "26-313"
+      ],
+      "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
+     },
+     {
       "id": "26110085623",
       "date": "2026-12-01",
       "type": "COMMENT",
@@ -816,37 +816,36 @@
     ]
    },
    "ok": true,
-   "as_of": "2026-12-07 22:55 ET",
-   "last_ok": "2026-12-07 22:55 ET",
+   "as_of": "2026-12-08 17:16 ET",
+   "last_ok": "2026-12-08 17:16 ET",
    "error": null
   },
   "prices": {
    "value": {
     "TSLA": {
-     "price": 368.12,
-     "prev_close": 410.65,
-     "as_of": "2026-12-07 16:00 ET"
+     "price": 364.7,
+     "prev_close": 368.12,
+     "as_of": "2026-12-08 16:00 ET"
     },
     "SPCX": {
-     "price": 128.2,
-     "prev_close": 132.01,
-     "as_of": "2026-12-07 16:00 ET"
+     "price": 135.125,
+     "prev_close": 128.2,
+     "as_of": "2026-12-08 16:00 ET"
     },
     "guard_warnings": [],
     "_guard": {
      "last_good": {
       "TSLA": {
-       "price": 368.12,
-       "time": "2026-12-07 16:00 ET"
+       "price": 364.7,
+       "time": "2026-12-08 16:00 ET"
       },
       "SPCX": {
-       "price": 128.2,
-       "time": "2026-12-07 16:00 ET"
+       "price": 135.125,
+       "time": "2026-12-08 16:00 ET"
       }
      },
      "closes": {
       "TSLA": {
-       "2026-11-19": 374.41,
        "2026-11-20": 345.82,
        "2026-11-23": 385.46,
        "2026-11-24": 384.68,
@@ -857,10 +856,10 @@
        "2026-12-02": 424.59,
        "2026-12-03": 424.76,
        "2026-12-04": 410.65,
-       "2026-12-07": 368.12
+       "2026-12-07": 368.12,
+       "2026-12-08": 364.7
       },
       "SPCX": {
-       "2026-11-19": 138.43,
        "2026-11-20": 127.79,
        "2026-11-23": 133.35,
        "2026-11-24": 125.81,
@@ -871,15 +870,16 @@
        "2026-12-02": 139.87,
        "2026-12-03": 138.74,
        "2026-12-04": 132.01,
-       "2026-12-07": 128.2
+       "2026-12-07": 128.2,
+       "2026-12-08": 135.12
       }
      },
      "pending": {}
     }
    },
    "ok": true,
-   "as_of": "2026-12-07 22:55 ET",
-   "last_ok": "2026-12-07 22:55 ET",
+   "as_of": "2026-12-08 17:16 ET",
+   "last_ok": "2026-12-08 17:16 ET",
    "error": null
   },
   "log": [
@@ -889,99 +889,57 @@
    "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
    "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
   ],
-  "prices_written": "2026-12-07T19:23-05:00"
+  "prices_written": "2026-12-08T17:16-05:00"
  },
  "pp": null,
  "pp_split": null,
  "data_guard": {
   "warnings": [
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2026-12-16",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
+    "msg": "ATM IV for 2026-12-16 = 214.6 (+303% vs last good 53.2); kept last good 53.2"
    },
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2027-02-19",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
+    "msg": "IV 2027-02-19 52.4 confirmed on 3 runs in a row (+66% vs last good 31.6); accepted"
    },
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2027-03-19",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
+    "msg": "IV 2027-03-19 52.1 confirmed on 3 runs in a row (+59% vs last good 32.7); accepted"
    },
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2027-04-16",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
+    "msg": "IV 2027-04-16 52.0 confirmed on 3 runs in a row (+50% vs last good 34.7); accepted"
    },
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2027-05-21",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-05-21 = 51.9 (+41% vs last good 36.7); kept last good 36.7"
+    "msg": "IV 2027-05-21 52.8 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
    },
    {
-    "at": "2026-12-08 08:23 ET",
+    "at": "2026-12-08 17:16 ET",
     "key": "iv:2027-06-17",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
+    "msg": "IV 2027-06-17 52.7 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
    }
   ],
   "recent": [
    {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2027-05-21",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-05-21 = 52.8 (+44% vs last good 36.7); kept last good 36.7"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2027-06-17",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-06-17 = 52.2 (+42% vs last good 36.7); kept last good 36.7"
-   },
-   {
-    "at": "2026-12-08 08:23 ET",
-    "key": "iv:2026-12-16",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
-   },
-   {
-    "at": "2026-12-08 08:23 ET",
-    "key": "iv:2027-02-19",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
-   },
-   {
-    "at": "2026-12-08 08:23 ET",
-    "key": "iv:2027-03-19",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
-   },
-   {
-    "at": "2026-12-08 08:23 ET",
-    "key": "iv:2027-04-16",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
-   },
-   {
     "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-05-21",
     "level": "warn",
@@ -994,6 +952,48 @@
     "level": "warn",
     "review": true,
     "msg": "ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2026-12-16",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2026-12-16 = 214.6 (+303% vs last good 53.2); kept last good 53.2"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2027-02-19",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2027-02-19 52.4 confirmed on 3 runs in a row (+66% vs last good 31.6); accepted"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2027-03-19",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2027-03-19 52.1 confirmed on 3 runs in a row (+59% vs last good 32.7); accepted"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2027-04-16",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2027-04-16 52.0 confirmed on 3 runs in a row (+50% vs last good 34.7); accepted"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2027-05-21",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2027-05-21 52.8 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
+   },
+   {
+    "at": "2026-12-08 17:16 ET",
+    "key": "iv:2027-06-17",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2027-06-17 52.7 confirmed on 3 runs in a row (+44% vs last good 36.7); accepted"
    }
   ]
  },
