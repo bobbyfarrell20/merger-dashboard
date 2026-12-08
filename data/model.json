@@ -1,7 +1,7 @@
 {
  "morning_run": "2026-12-03",
- "generated": "2026-12-07 19:23 ET",
- "today": "2026-12-07",
+ "generated": "2026-12-08 08:23 ET",
+ "today": "2026-12-08",
  "window": {
   "start": "2026-10-14",
   "end": "2026-12-14"
@@ -10,71 +10,71 @@
   {
    "monday": "2026-12-07",
    "friday": "2026-12-11",
-   "first_day": "2026-12-07",
-   "A": 0.00610705227735957,
-   "B": 0.015780183475874857,
+   "first_day": "2026-12-08",
+   "A": 0.004146844732852974,
+   "B": 0.010744292893701357,
    "days": {
     "Mon": {
-     "A": 0.0019590618974206528,
-     "B": 0.005032991083009267,
-     "date": "2026-12-07",
-     "either": 0.00699205298042992
+     "A": 0,
+     "B": 0,
+     "date": null,
+     "either": 0
     },
     "Tue": {
-     "A": 0.0006757542256207404,
-     "B": 0.002153843599917709,
+     "A": 0.0006755675868418418,
+     "B": 0.0021532785374996704,
      "date": "2026-12-08",
-     "either": 0.0028295978255384498
+     "either": 0.0028288461243415122
     },
     "Wed": {
-     "A": 0.000905132156061302,
-     "B": 0.0023578259014726596,
+     "A": 0.0009048821646384673,
+     "B": 0.0023571907398730546,
      "date": "2026-12-09",
-     "either": 0.003262958057533962
+     "either": 0.003262072904511522
     },
     "Thu": {
-     "A": 0.001543916212456412,
-     "B": 0.0037376599213828454,
+     "A": 0.0015434897931671358,
+     "B": 0.0037366413654536432,
      "date": "2026-12-10",
-     "either": 0.005281576133839257
+     "either": 0.005280131158620779
     },
     "Fri": {
-     "A": 0.0008961259406295177,
-     "B": 0.0021847934707767158,
+     "A": 0.0008958784366629013,
+     "B": 0.0021841980725325516,
      "date": "2026-12-11",
-     "either": 0.0030809194114062334
+     "either": 0.003080076509195453
     },
     "Wknd": {
-     "A": 0.0001270618451709445,
-     "B": 0.00031306949931566045,
+     "A": 0.00012702675154262785,
+     "B": 0.00031298417834243716,
      "date": null,
-     "either": 0.00044013134448660495
+     "either": 0.000440010929885065
     }
    },
-   "cumA": 0.00610705227735957,
-   "cumB": 0.015780183475874857,
-   "none": 0.9781127642467656,
-   "either": 0.021887235753234428,
-   "cum": 0.021887235753234428,
-   "mon": 0.00699205298042992,
-   "tue": 0.0028295978255384498,
-   "L": 0.013439686597089788,
+   "cumA": 0.004146844732852974,
+   "cumB": 0.010744292893701357,
+   "none": 0.9851088623734456,
+   "either": 0.014891137626554331,
+   "cum": 0.014891137626554331,
+   "mon": 0,
+   "tue": 0.0028288461243415122,
+   "L": 0.0091843237909922,
    "expiry": "2026-12-11",
    "expiry_listed": true,
-   "expiry_iv": 65.2
+   "expiry_iv": 50.5
   },
   {
    "monday": "2026-12-14",
    "friday": "2026-12-18",
    "first_day": "2026-12-14",
-   "A": 0.0037833615578664152,
-   "B": 0.009420578776731735,
+   "A": 0.0037823166188123607,
+   "B": 0.009418011277739585,
    "days": {
     "Mon": {
-     "A": 0.0037833615578664152,
-     "B": 0.009420578776731735,
+     "A": 0.0037823166188123607,
+     "B": 0.009418011277739585,
      "date": "2026-12-14",
-     "either": 0.01320394033459815
+     "either": 0.013200327896551945
     },
     "Tue": {
      "A": 0,
@@ -107,71 +107,71 @@
      "either": 0
     }
    },
-   "cumA": 0.009890413835225986,
-   "cumB": 0.02520076225260659,
-   "none": 0.9649088239121674,
-   "either": 0.01320394033459815,
-   "cum": 0.035091176087832576,
-   "mon": 0.01320394033459815,
+   "cumA": 0.007929161351665335,
+   "cumB": 0.020162304171440944,
+   "none": 0.9719085344768937,
+   "either": 0.013200327896551945,
+   "cum": 0.028091465523106277,
+   "mon": 0.013200327896551945,
    "tue": 0,
-   "L": 0.008640413150470046,
+   "L": 0.008638026726385008,
    "expiry": "2026-12-18",
    "expiry_listed": true,
-   "expiry_iv": 57.8
+   "expiry_iv": 50.1
   }
  ],
  "best_week": "2026-12-07",
  "totals": {
-  "A": 0.009890413835225986,
-  "B": 0.02520076225260659,
-  "none": 0.9649088239121674
+  "A": 0.007929161351665335,
+  "B": 0.020162304171440944,
+  "none": 0.9719085344768937
  },
  "p_end": 0.9499999999999998,
  "a_share": 0.9395167965892968,
  "split": {
   "end_A": {
-   "total": 0.99,
-   "time": 0.99,
+   "total": -0.2,
+   "time": -0.2,
    "news": 0.0
   },
   "end_B": {
-   "total": -97.48,
-   "time": -97.48,
+   "total": -0.5,
+   "time": -0.5,
    "news": 0.0
   },
   "end_none": {
-   "total": 96.49,
-   "time": 96.49,
+   "total": 0.7,
+   "time": 0.7,
    "news": 0.0
   },
   "wk2026-12-07_either": {
-   "total": -1.25,
-   "time": -1.25,
+   "total": -0.7,
+   "time": -0.7,
    "news": 0.0
   },
   "wk2026-12-07_A": {
-   "total": 0.61,
-   "time": 0.61,
+   "total": -0.2,
+   "time": -0.2,
    "news": 0.0
   },
   "wk2026-12-07_B": {
-   "total": -1.86,
-   "time": -1.86,
+   "total": -0.5,
+   "time": -0.5,
    "news": 0.0
   },
   "wk2026-12-14_either": {
-   "total": 0.17,
-   "time": 0.17,
+   "total": -0.0,
+   "time": -0.0,
    "news": 0.0
   },
   "wk2026-12-14_A": {
-   "total": 0.38,
-   "time": 0.38,
+   "total": -0.0,
+   "time": -0.0,
    "news": 0.0
   },
   "wk2026-12-14_B": {
-   "total": -0.21,
-   "time": -0.21,
+   "total": -0.0,
+   "time": -0.0,
    "news": 0.0
   }
  },
@@ -189,34 +189,30 @@
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-09 = 65.4 (+44% vs last good 45.4); kept last good 45.4"
-  },
-  {
-   "type": "data_guard",
    "text": "REVIEW NEEDED: data guard: ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-02-19 = 52.3 (+66% vs last good 31.6); kept last good 31.6"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-03-19 = 51.6 (+58% vs last good 32.7); kept last good 32.7"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-04-16 = 51.5 (+48% vs last good 34.7); kept last good 34.7"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-05-21 = 52.8 (+44% vs last good 36.7); kept last good 36.7"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-05-21 = 51.9 (+41% vs last good 36.7); kept last good 36.7"
   },
   {
    "type": "data_guard",
-   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-06-17 = 52.2 (+42% vs last good 36.7); kept last good 36.7"
+   "text": "REVIEW NEEDED: data guard: ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
   }
  ],
- "prev_as_of": "2026-12-05 03:41 ET",
+ "prev_as_of": "2026-12-07 19:23 ET",
  "state": {
   "state": "letter",
   "since": "2026-10-13",
@@ -351,7 +347,7 @@
   "collar_note": "An all-stock deal at a fixed ratio leaves Tesla holders exposed if SPCX falls before the vote. To win an independent Tesla vote it likely needs downside protection (a collar or price floor). SpaceX holders would resist, because it shifts value to Tesla holders if SPCX drops. This is general M&A practice, not deal-specific.",
   "reverse_note": "Reverse case: Tesla acquires SpaceX. Tesla has one class of stock, so Musk's dual-class control would end. Shown for completeness; low probability.",
   "spcx_shares_src": "config (10-Q cover + Cursor shares)",
-  "prices_as_of": "last trade 2026-12-07 16:00 ET, fetched 2026-12-07 19:23 ET"
+  "prices_as_of": "last trade 2026-12-07 16:00 ET, fetched 2026-12-08 08:23 ET"
  },
  "blank_reasons": [
   {
@@ -375,7 +371,7 @@
    "label": "Merger process under way (committee or advisers working quietly)",
    "p": 0.0945595420317512,
    "src": null,
-   "note": "No committee, bank or law firm disclosed as of 2026-12-07 19:23 ET (EDGAR and news watcher).",
+   "note": "No committee, bank or law firm disclosed as of 2026-12-08 08:23 ET (EDGAR and news watcher).",
    "merger": true
   },
   {
@@ -383,7 +379,7 @@
    "label": "New comp/governance item being prepared",
    "p": 0.06953695333569819,
    "src": null,
-   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-07 19:23 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
+   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-08 08:23 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
    "merger": false
   },
   {
@@ -391,7 +387,7 @@
    "label": "Pairing with a product date (Roadster Oct 15, Optimus Gen 3)",
    "p": 0.06592104245661501,
    "src": null,
-   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-07 19:23 ET (news watcher).",
+   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-08 08:23 ET (news watcher).",
    "merger": false
   },
   {
@@ -414,7 +410,7 @@
  "leak_logodds": 0.0,
  "weeks_blank": 11,
  "fcc": {
-  "as_of": "2026-12-07 19:23 ET",
+  "as_of": "2026-12-08 08:23 ET",
   "filings": [],
   "note": "The SpaceX-Grain transfer applications were filed Oct 9 (ULS 0012212612 lead) and ask for expedited consent. On Nov 10, 2026 the FCC Wireless Bureau accepted them for filing in WT Docket 26-313 (Public Notice DA 26-1218): petitions/comments due Dec 1, oppositions Dec 8, so a grant is unlikely before mid-December. The earlier T-Mobile to Grain proceeding was WT 25-178. The FCC's informal goal is 180 days for transaction review (general practice)."
  },
@@ -431,10 +427,10 @@
   "No 2026 meeting date yet. The clock started Sep 21, and 11 full blank weeks have passed since.",
   "Most likely reasons for the blank page: ordinary drift or lateness (Tesla's 2025 meeting was Nov 6) 59%; musk asked the board to hold the date; no committee or bankers yet 15%; merger process under way (committee or advisers working quietly) 9%. Merger-related reasons add up to 24%, and non-merger reasons to 76%.",
   "No committee, bankers or law firms have leaked. That costs the merger share -1.20 log-odds, softened to 0.00, because the quiet-hold path (15%) wouldn't leak.",
-  "Deadlines force some announcement (95% by Dec 14): the e-proxy cutoff is ~Oct 27 and the last Texas 10-day notice is Nov 26. By Dec 14: 1% meeting with a merger, 3% routine, 96% nothing, so 28% of announcements come with a merger.",
+  "Deadlines force some announcement (95% by Dec 14): the e-proxy cutoff is ~Oct 27 and the last Texas 10-day notice is Nov 26. By Dec 14: 1% meeting with a merger, 2% routine, 97% nothing, so 28% of announcements come with a merger.",
   "Dead days roll off: a day with no filing closes at 8 PM ET and its odds move to the remaining open days. On a scheduled Tesla/SpaceX event day (e.g. Roadster, Oct 15, 8:55 PM ET) the day stays open until the event ends (default start + 2.5h), since an on-stage or X statement that night with an 8-K next morning counts as that day; after that the residual rolls to the next open morning.",
   "Mondays are likeliest, then Tuesdays. Merger news should avoid SpaceX unlock days, Starship launch plus the day after, and the Oct 15-22 Roadster/earnings stretch, Oct 16 included.",
-  "Merger and routine now carry separate deadline pressure. After Oct 26, merger odds keep only the active-process share (39%) and decay daily; the quiet-hold path gets no deadline pressure. That moves 2.2% to 'routine date now, merger letter later (2027 special meeting)'. Missed-card switch: disarmed (merger filing found)."
+  "Merger and routine now carry separate deadline pressure. After Oct 26, merger odds keep only the active-process share (39%) and decay daily; the quiet-hold path gets no deadline pressure. That moves 1.8% to 'routine date now, merger letter later (2027 special meeting)'. Missed-card switch: disarmed (merger filing found)."
  ],
  "kill": null,
  "leak": {
@@ -479,7 +475,7 @@
   "_why": "SpaceX agreed on Oct 8, 2026 to buy Grain's 800 MHz licenses, pending FCC consent. While it's pending, merger odds in the next 14 days get x0.9 (a soft reason to sequence the deal after approval). On approval, the following 5 days get x1.2. Each run checks ECFS (Grain/SpaceX filers, proceeding 25-178) and Google News for approval wording. Detection is heuristic, so confirm by hand."
  },
  "grain_check": {
-  "as_of": "2026-12-07 19:23 ET",
+  "as_of": "2026-12-08 08:23 ET",
   "approval_hits": [
    {
     "type": "news",
@@ -494,7 +490,7 @@
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-07 19:23 ET",
+  "as_of": "2026-12-08 08:23 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -516,46 +512,46 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.043,
+    "yes": 0.036,
     "closed": false,
-    "volume": 703278.351492,
-    "volume_24h": 178777.08751399998,
+    "volume": 789957.465579,
+    "volume_24h": 141888.725722,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.115,
+    "yes": 0.095,
     "closed": false,
-    "volume": 139504.584753,
-    "volume_24h": 26573.656316999997,
+    "volume": 148444.03142100002,
+    "volume_24h": 15528.896641,
     "end": "2027-02-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-    "yes": 0.175,
+    "yes": 0.18,
     "closed": false,
-    "volume": 132332.70253199997,
-    "volume_24h": 45401.84672899999,
+    "volume": 133927.693665,
+    "volume_24h": 8111.546432,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.305,
+    "yes": 0.25,
     "closed": false,
-    "volume": 163589.71226200002,
-    "volume_24h": 41076.89535,
+    "volume": 163695.543744,
+    "volume_24h": 3462.35787,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.465,
+    "yes": 0.495,
     "closed": false,
-    "volume": 230066.80626399996,
-    "volume_24h": 68241.136011,
+    "volume": 232901.08160099995,
+    "volume_24h": 21375.899002,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -697,8 +693,8 @@
     "unlock_date": "2026-10-22"
    },
    "ok": true,
-   "as_of": "2026-12-07 19:23 ET",
-   "last_ok": "2026-12-07 19:23 ET",
+   "as_of": "2026-12-07 22:55 ET",
+   "last_ok": "2026-12-07 22:55 ET",
    "error": null
   },
   "starship": {
@@ -713,26 +709,14 @@
     }
    },
    "ok": true,
-   "as_of": "2026-12-07 19:23 ET",
-   "last_ok": "2026-12-07 19:23 ET",
+   "as_of": "2026-12-07 22:55 ET",
+   "last_ok": "2026-12-07 22:55 ET",
    "error": null
   },
   "grain": {
    "value": {
     "status": "pending",
     "filings": [
-     {
-      "id": "26110086811",
-      "date": "2026-12-07",
-      "type": "NOTICE OF EXPARTE",
-      "filers": [
-       "SignalLink Protocol LLC"
-      ],
-      "proceedings": [
-       "26-313"
-      ],
-      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
-     },
      {
       "id": "26110086807",
       "date": "2026-12-07",
@@ -744,6 +728,18 @@
        "26-313"
       ],
       "url": null
+     },
+     {
+      "id": "26110086811",
+      "date": "2026-12-07",
+      "type": "NOTICE OF EXPARTE",
+      "filers": [
+       "SignalLink Protocol LLC"
+      ],
+      "proceedings": [
+       "26-313"
+      ],
+      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
      },
      {
       "id": "26110085698",
@@ -758,16 +754,16 @@
       "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
      },
      {
-      "id": "26110085730",
+      "id": "26110085733",
       "date": "2026-12-02",
-      "type": "COMMENT",
+      "type": "OPPOSITION",
       "filers": [
-       "Kimberly D. Bailey, M.MSc."
+       "William G Malone"
       ],
       "proceedings": [
        "26-313"
       ],
-      "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
+      "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
      },
      {
       "id": "26110085715",
@@ -782,16 +778,16 @@
       "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
      },
      {
-      "id": "26110085733",
+      "id": "26110085730",
       "date": "2026-12-02",
-      "type": "OPPOSITION",
+      "type": "COMMENT",
       "filers": [
-       "William G Malone"
+       "Kimberly D. Bailey, M.MSc."
       ],
       "proceedings": [
        "26-313"
       ],
-      "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
+      "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
      },
      {
       "id": "26110085623",
@@ -820,8 +816,8 @@
     ]
    },
    "ok": true,
-   "as_of": "2026-12-07 19:23 ET",
-   "last_ok": "2026-12-07 19:23 ET",
+   "as_of": "2026-12-07 22:55 ET",
+   "last_ok": "2026-12-07 22:55 ET",
    "error": null
   },
   "prices": {
@@ -882,8 +878,8 @@
     }
    },
    "ok": true,
-   "as_of": "2026-12-07 19:23 ET",
-   "last_ok": "2026-12-07 19:23 ET",
+   "as_of": "2026-12-07 22:55 ET",
+   "last_ok": "2026-12-07 22:55 ET",
    "error": null
   },
   "log": [
@@ -900,99 +896,50 @@
  "data_guard": {
   "warnings": [
    {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2026-12-09",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-09 = 65.4 (+44% vs last good 45.4); kept last good 45.4"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2026-12-16",
     "level": "warn",
     "review": true,
     "msg": "ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
    },
    {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-02-19",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-02-19 = 52.3 (+66% vs last good 31.6); kept last good 31.6"
+    "msg": "ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
    },
    {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-03-19",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-03-19 = 51.6 (+58% vs last good 32.7); kept last good 32.7"
+    "msg": "ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
    },
    {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-04-16",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-04-16 = 51.5 (+48% vs last good 34.7); kept last good 34.7"
+    "msg": "ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
    },
    {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-05-21",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-05-21 = 52.8 (+44% vs last good 36.7); kept last good 36.7"
+    "msg": "ATM IV for 2027-05-21 = 51.9 (+41% vs last good 36.7); kept last good 36.7"
    },
    {
-    "at": "2026-12-07 19:23 ET",
+    "at": "2026-12-08 08:23 ET",
     "key": "iv:2027-06-17",
     "level": "warn",
     "review": true,
-    "msg": "ATM IV for 2027-06-17 = 52.2 (+42% vs last good 36.7); kept last good 36.7"
+    "msg": "ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
    }
   ],
   "recent": [
    {
-    "at": "2026-12-07 08:13 ET",
-    "key": "iv:2027-01-22",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-01-22 = 28.8 (-41% vs last good 49.0); kept last good 49.0"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2026-12-09",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-09 = 65.4 (+44% vs last good 45.4); kept last good 45.4"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2026-12-16",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2027-02-19",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-02-19 = 52.3 (+66% vs last good 31.6); kept last good 31.6"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2027-03-19",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-03-19 = 51.6 (+58% vs last good 32.7); kept last good 32.7"
-   },
-   {
-    "at": "2026-12-07 19:23 ET",
-    "key": "iv:2027-04-16",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2027-04-16 = 51.5 (+48% vs last good 34.7); kept last good 34.7"
-   },
-   {
     "at": "2026-12-07 19:23 ET",
     "key": "iv:2027-05-21",
     "level": "warn",
@@ -1005,6 +952,48 @@
     "level": "warn",
     "review": true,
     "msg": "ATM IV for 2027-06-17 = 52.2 (+42% vs last good 36.7); kept last good 36.7"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2026-12-16",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2026-12-16 = 189.9 (+257% vs last good 53.2); kept last good 53.2"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2027-02-19",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2027-02-19 = 49.8 (+58% vs last good 31.6); kept last good 31.6"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2027-03-19",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2027-03-19 = 49.8 (+52% vs last good 32.7); kept last good 32.7"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2027-04-16",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2027-04-16 = 49.6 (+43% vs last good 34.7); kept last good 34.7"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2027-05-21",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2027-05-21 = 51.9 (+41% vs last good 36.7); kept last good 36.7"
+   },
+   {
+    "at": "2026-12-08 08:23 ET",
+    "key": "iv:2027-06-17",
+    "level": "warn",
+    "review": true,
+    "msg": "ATM IV for 2027-06-17 = 51.8 (+41% vs last good 36.7); kept last good 36.7"
    }
   ]
  },
@@ -1014,14 +1003,14 @@
   "mc_shift": 0.0,
   "mc_projected": 0.0,
   "active_share": 0.3890688196918702,
-  "p": 0.022080099747559836
+  "p": 0.017822350517377208
  },
  "special_meeting": {
   "on": false,
   "alt_totals": {
-   "A": 0.03509117608783217,
+   "A": 0.028091465523106207,
    "B": 0.0,
-   "none": 0.9649088239121678
+   "none": 0.9719085344768938
   },
   "alt_later": {
    "on": false,
@@ -1033,49 +1022,30 @@
   "alt_weeks": [
    {
     "monday": "2026-12-07",
-    "A": 0.02188723575323207,
+    "A": 0.014891137626554828,
     "B": 0.0,
-    "either": 0.02188723575323207,
-    "cum": 0.02188723575323207
+    "either": 0.014891137626554828,
+    "cum": 0.014891137626554828
    },
    {
     "monday": "2026-12-14",
-    "A": 0.0132039403346001,
+    "A": 0.013200327896551381,
     "B": 0.0,
-    "either": 0.0132039403346001,
-    "cum": 0.03509117608783217
+    "either": 0.013200327896551381,
+    "cum": 0.028091465523106207
    }
   ]
  },
- "merger_share_of_announcements": 0.2818490269596682,
+ "merger_share_of_announcements": 0.28226228870627285,
  "daily": [
   {
-   "date": "2026-12-07",
-   "cumA": 0.0019590618974206528,
-   "cumB": 0.005032991083009267,
-   "none": 0.9930079470195701,
-   "pA": 0.0019590618974206528,
-   "pB": 0.005032991083009267,
-   "pL": 0.004252825456747576,
-   "why": [
-    "Mon x3.0",
-    "urgency x0.8",
-    "merger-only x0.45 (near SPCX unlock; Grain spectrum deal pending FCC)",
-    "post-Oct 26 merger x0.32 (active-process share 0.39, decay); rest -> routine now + letter later"
-   ],
-   "events": [
-    "near SPCX unlock",
-    "Grain spectrum deal pending FCC"
-   ]
-  },
-  {
    "date": "2026-12-08",
-   "cumA": 0.002634816123041393,
-   "cumB": 0.007186834682926976,
-   "none": 0.9901783491940316,
-   "pA": 0.0006757542256207404,
-   "pB": 0.002153843599917709,
-   "pL": 0.0014777000571575783,
+   "cumA": 0.0006755675868418418,
+   "cumB": 0.0021532785374996704,
+   "none": 0.9971711538756585,
+   "pA": 0.0006755675868418418,
+   "pB": 0.0021532785374996704,
+   "pL": 0.001477291926325702,
    "why": [
     "Tue x2.6",
     "urgency x0.8",
@@ -1089,12 +1059,12 @@
   },
   {
    "date": "2026-12-09",
-   "cumA": 0.003539948279102695,
-   "cumB": 0.009544660584399636,
-   "none": 0.9869153911364977,
-   "pA": 0.000905132156061302,
-   "pB": 0.0023578259014726596,
-   "pL": 0.0019937486092172045,
+   "cumA": 0.0015804497514803092,
+   "cumB": 0.004510469277372725,
+   "none": 0.9939090809711469,
+   "pA": 0.0009048821646384673,
+   "pB": 0.0023571907398730546,
+   "pL": 0.001993197949240918,
    "why": [
     "Wed x1.4",
     "urgency x0.8",
@@ -1108,12 +1078,12 @@
   },
   {
    "date": "2026-12-10",
-   "cumA": 0.005083864491559107,
-   "cumB": 0.013282320505782482,
-   "none": 0.9816338150026584,
-   "pA": 0.001543916212456412,
-   "pB": 0.0037376599213828454,
-   "pL": 0.0034255936708781696,
+   "cumA": 0.0031239395446474453,
+   "cumB": 0.008247110642826369,
+   "none": 0.9886289498125262,
+   "pA": 0.0015434897931671358,
+   "pB": 0.0037366413654536432,
+   "pL": 0.0034246475449118117,
    "why": [
     "Thu x1.2",
     "urgency x0.8",
@@ -1126,12 +1096,12 @@
   },
   {
    "date": "2026-12-11",
-   "cumA": 0.005979990432188625,
-   "cumB": 0.015467113976559197,
-   "none": 0.9785528955912521,
-   "pA": 0.0008961259406295177,
-   "pB": 0.0021847934707767158,
-   "pL": 0.0020027548246489887,
+   "cumA": 0.0040198179813103465,
+   "cumB": 0.01043130871535892,
+   "none": 0.9855488733033307,
+   "pA": 0.0008958784366629013,
+   "pB": 0.0021841980725325516,
+   "pL": 0.0020022016772164837,
    "why": [
     "Fri x0.7",
     "urgency x0.8",
@@ -1144,12 +1114,12 @@
   },
   {
    "date": "2026-12-12",
-   "cumA": 0.006043680181749672,
-   "cumB": 0.015623489899241453,
-   "none": 0.9783328299190088,
-   "pA": 6.368974956104654e-05,
-   "pB": 0.00015637592268225595,
-   "pL": 0.00014337316224456113,
+   "cumA": 0.00408349014019029,
+   "cumB": 0.010587642021421508,
+   "none": 0.9853288678383882,
+   "pA": 6.36721588799442e-05,
+   "pB": 0.0001563333060625883,
+   "pL": 0.00014333356354001196,
    "why": [
     "Sat x0.05",
     "urgency x0.8",
@@ -1162,12 +1132,12 @@
   },
   {
    "date": "2026-12-13",
-   "cumA": 0.00610705227735957,
-   "cumB": 0.015780183475874857,
-   "none": 0.9781127642467656,
-   "pA": 6.337209560989796e-05,
-   "pB": 0.0001566935766334045,
-   "pL": 0.0001436908161957097,
+   "cumA": 0.004146844732852974,
+   "cumB": 0.010744292893701357,
+   "none": 0.9851088623734456,
+   "pA": 6.335459266268364e-05,
+   "pB": 0.00015665087227984887,
+   "pL": 0.00014365112975727254,
    "why": [
     "Sun x0.05",
     "urgency x0.8",
@@ -1180,12 +1150,12 @@
   },
   {
    "date": "2026-12-14",
-   "cumA": 0.009890413835225986,
-   "cumB": 0.02520076225260659,
-   "none": 0.9649088239121674,
-   "pA": 0.0037833615578664152,
-   "pB": 0.009420578776731735,
-   "pL": 0.008640413150470046,
+   "cumA": 0.007929161351665335,
+   "cumB": 0.020162304171440944,
+   "none": 0.9719085344768937,
+   "pA": 0.0037823166188123607,
+   "pB": 0.009418011277739585,
+   "pL": 0.008638026726385008,
    "why": [
     "Mon x3.0",
     "urgency x0.8",
