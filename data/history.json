@@ -24565,17 +24565,17 @@
  {
   "v": 2,
   "date": "2026-12-09",
-  "as_of": "2026-12-09 08:30 ET",
+  "as_of": "2026-12-09 14:06 ET",
   "metrics": {
-   "end_A": 0.007255842185987739,
-   "end_B": 0.018014633148652474,
-   "end_none": 0.9747295246653598,
-   "wk2026-12-07_either": 0.012066043877007535,
-   "wk2026-12-07_A": 0.0034723531496108793,
-   "wk2026-12-07_B": 0.008593690727396654,
-   "wk2026-12-14_either": 0.013204431457632679,
-   "wk2026-12-14_A": 0.0037834890363768595,
-   "wk2026-12-14_B": 0.00942094242125582
+   "end_A": 0.0,
+   "end_B": 1.0,
+   "end_none": 0.0,
+   "wk2026-12-07_either": 0.013311342734017014,
+   "wk2026-12-07_A": 0.0,
+   "wk2026-12-07_B": 0.013311342734017014,
+   "wk2026-12-14_either": 0.01176712803405274,
+   "wk2026-12-14_A": 0.0,
+   "wk2026-12-14_B": 0.01176712803405274
   },
   "inputs": {
    "window": {
@@ -25023,6 +25023,148 @@
       "src": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=8-K"
      }
     ]
+   }
+  },
+  "pp": {
+   "blend": 0.295391030277396,
+   "rules": 0.06913531052541687,
+   "market": 0.45261958129148316,
+   "w": 0.59,
+   "near": 0.023451755446843966,
+   "inputs": {
+    "_doc": "Overrides post_proxy while state is terminated (talks ended Dec 7, 2026). Rules model = small restart probability: 7% unconditional from Dec 7, 2026 to Jun 30, 2027 (about 1% of it in Dec 2026, so the Dec 31 rules number is ~1%). Judgment, not data. Markets keep their liquidity-weighted blend (weight 30% to 60% by depth), so the dashboard number leans on them. Revisit if talks restart.",
+    "start": "2026-12-07",
+    "by": "2027-06-30",
+    "rules_total_from_start": 0.07,
+    "_rules_why": "Rules model: 0.6 x the pre-proxy merger share (letter_after_kill). With the committee signal on (Oct 20: both boards formed special committees), that share is 94%, so the rules number is 0.6 x 0.94 = 56%. The 0.6 keeps a haircut because Musk said no terms are agreed, there's no guarantee, and the Tesla vote needs 50% of all shares. Judgment, not data. Nov 12, 2026: raised from 0.5637 to 0.60 after Bloomberg ('people familiar') reported talks are progressing with boards and advisers working through terms and governance; open hurdles (Tesla China, SpaceX defense ties, shareholder/regulatory approval) keep the haircut. Judgment, not data. Nov 15, 2026 calibration review: raised from 0.60 to 0.64. The Nov 12 step (0.5637 to 0.60) was an under-reaction: a Bloomberg 'people familiar' report that talks are progressing and advisers are working through terms is worth roughly a 1.4x odds update, which gives ~0.64. Part of the old haircut was also completion risk (the 50%-of-shares vote, Texas/China/defense reviews), which matters for closing, not for announcing. The remaining haircut covers failure to agree terms and slippage past Jun 30, 2027. Judgment, not data. Nov 29, 2026: raised from 0.64 to 0.70 after WSJ (Becky Peterson, Ben Dummett; 'people familiar', 4:38 PM ET) reported SpaceX and Tesla are close to an all-stock merger, with special committees negotiating the exchange ratio and an agreement possible before year-end or soon after. The Tesla vote (majority of all outstanding shares, ~20%+ premium seen as needed) and the 'talks could drag on' caveat keep a haircut. Judgment, not data. Dec 3, 2026: raised from 0.70 to 0.75 after CNBC's David Faber (people close to the situation, 11:24 AM ET) reported the special committees are in 'heated negotiations', talks are progressing quickly and both sides are rushing to agree terms before Christmas. A second major outlet confirming late-stage talks within four days; the 50%-of-outstanding-shares vote, exchange-ratio fight and national-security/China reviews keep a haircut. Judgment, not data.",
+    "month_weights": {
+     "2026-12": 0.14,
+     "2027-01": 0.143,
+     "2027-02": 0.143,
+     "2027-03": 0.143,
+     "2027-04": 0.143,
+     "2027-05": 0.143,
+     "2027-06": 0.145
+    },
+    "_month_why": "How the rules model spreads the letter odds over time. Spread fairly evenly, with a bit more weight in Dec (AGM Q&A, Day-180 unlock) and Feb (after SpaceX's Q4 results). Then multiplied by catalyst-day weights below. Oct 22, 2026: shifted 11 pts of weight from Oct-Dec 2026 into Jan-Jun 2027 after Bloomberg ('people familiar') said an announcement is targeted for the first half of 2027 and Reuters (person with direct knowledge) said Musk's public comments could delay the process by several weeks and talks are at an early stage. Total letter odds by Jun 30, 2027 unchanged; judgment, not data. Nov 12, 2026: shifted 6 pts of weight back into Dec 2026 (from Mar-Jun 2027) after Bloomberg ('people familiar', 3:09 PM ET) said merger talks are progressing, advisers are discussing terms, and a deal could be announced as soon as December but could slip into 2027. Judgment, not data. Nov 15, 2026 calibration review: Jan 2027 raised from 14% to 17% (1 pt each from Feb, Mar, Apr). With December as the 'as soon as' case, January is the first slip month and Tesla's Q4 report lands late January, so it should not sit below December. The rules model keeps December as the early scenario (about 22% of its Jun 30 odds land by Dec 31, vs about 37% in the markets): no merger item at the Dec 3 AGM, fairness opinions still to come, and the holidays. Inside December, odds are shifted toward Dec 7-23 (AGM day weight cut from 4x to 2x, Dec 8 unlock 0.4x, holiday lull 0.5x). The Dec 18 options expiry gets no weight: nothing ties a deal to it. Nov 29, 2026: shifted 10 pts of weight into Dec 2026 (+6) and Jan 2027 (+4), from Feb-Jun 2027, after WSJ ('people familiar') said an agreement could come before year-end or soon after. Judgment, not data. Dec 3, 2026: shifted 12 pts of weight into Dec 2026 (Jan -2, Feb -3, Mar -3, Apr -2, May -1, Jun -1) after CNBC (Faber, people close to the situation) said the companies aim to announce a deal before Christmas. Judgment, not data.",
+    "market_weight": 0.4,
+    "_market_why": "Share of the dashboard number taken from the prediction-market composite. Since Nov 15, 2026 it scales with market depth: weight = 30% + 30% x L / (L + $10K), where L is the median over the last 3 days of total 24h volume across live contracts. Thin weeks (~$5K/day) get about 40% (the old fixed weight), busy weeks ($20K+/day) about 50%, capped at 60% so the rules model always keeps at least 40%.",
+    "market": {
+     "min_vol_weight": 250,
+     "use_last_if_thin": true,
+     "_why": "Composite: every live Kalshi (definitive agreement before X) and Polymarket (announced by X) contract counts as the same event. Since Nov 15, 2026: (1) each contract's weight is its liquidity quality: 24h volume (saturating, half at $500) x spread tightness (full at 2c or less; a last-trade quote counts 25%); (2) a move one contract makes on its own is damped instead of dropped: compared with the median of its own quotes over the past 24h, it keeps the share of the move other contracts confirm, plus up to half the rest (less when the book is thin), so a lone spike counts partly and a market-wide move counts nearly in full; (3) expired contracts and quotes more than 12h old (or 3h behind the other contracts) are left out; (4) a liquidity-weighted monotone fit is drawn through the rest. Polymarket 'announced' can include a non-binding letter while Kalshi needs a definitive agreement, so Kalshi should trade at or below Polymarket for the same date; in practice it trades at or above, so no venue adjustment is applied. Shorter December contracts (Kalshi before Dec 18 and before Dec 25) count in that monotone fit, so they can lift or bind the Dec 31 reading, but the headline stays the fitted odds by Dec 31, not the shorter-contract prices themselves.",
+     "method": "liquidity_v2",
+     "vol_half": 500,
+     "spread_full": 0.02,
+     "last_factor": 0.25,
+     "min_q": 0.02,
+     "damp_hours": 24,
+     "damp_min": 0.3,
+     "damp_full_q": 0.6,
+     "solo_max": 0.5,
+     "damp_ignore": 0.15
+    },
+    "smart_money": {
+     "flag_pp": 5,
+     "flag_min_vol24": 1000,
+     "nudge_pp": 10,
+     "nudge_window_hours": 72,
+     "nudge_share": 0.25,
+     "nudge_cap_pp": 4,
+     "_why": "Flag 'Market moved before news': a contract moves 5+ pts in 24h with at least $1K traded and no filing or strict-filtered deal headline in that window. Nudge: if a flagged-quality move is 10+ pts within 72h, the dashboard adds 25% of that move (capped at 4 pts) on top of the blend, until news explains it or the move ages out."
+    },
+    "catalysts": [],
+    "chart_events": [
+     {
+      "t": "2026-10-14T15:00",
+      "label": "Barclays note"
+     },
+     {
+      "t": "2026-10-15T20:55",
+      "label": "Roadster"
+     },
+     {
+      "t": "2026-10-19T06:15",
+      "label": "Routine proxy"
+     },
+     {
+      "t": "2026-11-12T15:09",
+      "label": "Bloomberg: talks progress"
+     },
+     {
+      "t": "2026-11-29T16:38",
+      "label": "WSJ: close to deal"
+     },
+     {
+      "t": "2026-12-03T11:24",
+      "label": "CNBC: deal by Christmas"
+     }
+    ],
+    "month_weights_before_oct22": {
+     "2026-10": 0.05,
+     "2026-11": 0.11,
+     "2026-12": 0.15,
+     "2027-01": 0.13,
+     "2027-02": 0.14,
+     "2027-03": 0.13,
+     "2027-04": 0.11,
+     "2027-05": 0.1,
+     "2027-06": 0.08
+    },
+    "month_weights_before_nov12": {
+     "2026-10": 0.02,
+     "2026-11": 0.07,
+     "2026-12": 0.11,
+     "2027-01": 0.14,
+     "2027-02": 0.17,
+     "2027-03": 0.16,
+     "2027-04": 0.13,
+     "2027-05": 0.11,
+     "2027-06": 0.09
+    },
+    "market_weight_rule": {
+     "min": 0.3,
+     "max": 0.6,
+     "vol_half": 10000,
+     "days": 3
+    },
+    "month_weights_before_nov15": {
+     "2026-10": 0.02,
+     "2026-11": 0.07,
+     "2026-12": 0.17,
+     "2027-01": 0.14,
+     "2027-02": 0.17,
+     "2027-03": 0.14,
+     "2027-04": 0.11,
+     "2027-05": 0.1,
+     "2027-06": 0.08
+    },
+    "rules_total_before_nov15": 0.6,
+    "model_version": "2026-12-09 talks ended v1",
+    "rules_total_before_nov29": 0.64,
+    "month_weights_before_nov29": {
+     "2026-10": 0.02,
+     "2026-11": 0.07,
+     "2026-12": 0.17,
+     "2027-01": 0.17,
+     "2027-02": 0.16,
+     "2027-03": 0.13,
+     "2027-04": 0.1,
+     "2027-05": 0.1,
+     "2027-06": 0.08
+    },
+    "rules_total_before_dec3": 0.7,
+    "month_weights_before_dec3": {
+     "2026-10": 0.02,
+     "2026-11": 0.07,
+     "2026-12": 0.23,
+     "2027-01": 0.21,
+     "2027-02": 0.14,
+     "2027-03": 0.1,
+     "2027-04": 0.08,
+     "2027-05": 0.08,
+     "2027-06": 0.07
+    }
    }
   }
  }

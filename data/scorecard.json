@@ -538,7 +538,7 @@
   {
    "date": "2026-12-04",
    "as_of": "2026-12-04 08:25 ET",
-   "backfilled": false,
+   "backfilled": true,
    "dec31": {
     "rules": 0.24426,
     "markets": 0.61583,
@@ -548,6 +548,22 @@
     "rules": 0.718007,
     "markets": 0.932485,
     "blend": 0.842404
+   },
+   "source": "git 9521c81 Morning review 2026-12-04"
+  },
+  {
+   "date": "2026-12-09",
+   "as_of": "2026-12-09 14:06 ET",
+   "backfilled": false,
+   "dec31": {
+    "rules": 0.008879,
+    "markets": 0.033578,
+    "blend": 0.023452
+   },
+   "jun30": {
+    "rules": 0.069135,
+    "markets": 0.45262,
+    "blend": 0.295391
    },
    "source": "data/model.json"
   }

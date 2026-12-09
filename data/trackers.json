@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-08 17:16 ET",
-  "last_ok": "2026-12-08 17:16 ET",
+  "as_of": "2026-12-09 14:05 ET",
+  "last_ok": "2026-12-09 14:05 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,38 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-08 17:16 ET",
-  "last_ok": "2026-12-08 17:16 ET",
+  "as_of": "2026-12-09 14:05 ET",
+  "last_ok": "2026-12-09 14:05 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110086900",
+     "date": "2026-12-09",
+     "type": "OPPOSITION",
+     "filers": [
+      "Space Exploration, Technologies Corp."
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
+    },
+    {
+     "id": "26110086891",
+     "date": "2026-12-09",
+     "type": "REPLY TO COMMENTS",
+     "filers": [
+      "Grain Management, LLC"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110086891/1"
+    },
     {
      "id": "26110086807",
      "date": "2026-12-07",
@@ -58,6 +82,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
+    },
+    {
+     "id": "26110085730",
+     "date": "2026-12-02",
+     "type": "COMMENT",
+     "filers": [
+      "Kimberly D. Bailey, M.MSc."
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
     },
     {
      "id": "26110085733",
@@ -84,18 +120,6 @@
      "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
     },
     {
-     "id": "26110085730",
-     "date": "2026-12-02",
-     "type": "COMMENT",
-     "filers": [
-      "Kimberly D. Bailey, M.MSc."
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
-    },
-    {
      "id": "26110085698",
      "date": "2026-12-02",
      "type": "COMMENT",
@@ -106,30 +130,6 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
-    },
-    {
-     "id": "26110085623",
-     "date": "2026-12-01",
-     "type": "COMMENT",
-     "filers": [
-      "SignalLink Protocol LLC"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": null
-    },
-    {
-     "id": "26110085503",
-     "date": "2026-11-30",
-     "type": "COMMENT",
-     "filers": [
-      "R. Neil Johnston MD"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085503/1"
     }
    ],
    "seen_ids": [
@@ -149,36 +149,38 @@
     "26110085730",
     "26110085733",
     "26110086807",
-    "26110086811"
+    "26110086811",
+    "26110086891",
+    "26110086900"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-08 17:16 ET",
-  "last_ok": "2026-12-08 17:16 ET",
+  "as_of": "2026-12-09 14:05 ET",
+  "last_ok": "2026-12-09 14:05 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 364.7,
-    "prev_close": 368.12,
-    "as_of": "2026-12-08 16:00 ET"
+    "price": 352.95,
+    "prev_close": 364.7,
+    "as_of": "2026-12-09 14:05 ET"
    },
    "SPCX": {
-    "price": 135.125,
-    "prev_close": 128.2,
-    "as_of": "2026-12-08 16:00 ET"
+    "price": 136.43,
+    "prev_close": 135.125,
+    "as_of": "2026-12-09 14:05 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 364.7,
-      "time": "2026-12-08 16:00 ET"
+      "price": 352.95,
+      "time": "2026-12-09 14:05 ET"
      },
      "SPCX": {
-      "price": 135.125,
-      "time": "2026-12-08 16:00 ET"
+      "price": 136.43,
+      "time": "2026-12-09 14:05 ET"
      }
     },
     "closes": {
@@ -215,8 +217,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-08 17:16 ET",
-  "last_ok": "2026-12-08 17:16 ET",
+  "as_of": "2026-12-09 14:05 ET",
+  "last_ok": "2026-12-09 14:05 ET",
   "error": null
  },
  "log": [
@@ -226,5 +228,5 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-08T17:16-05:00"
+ "prices_written": "2026-12-09T14:05-05:00"
 }

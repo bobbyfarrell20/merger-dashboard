@@ -1,5 +1,5 @@
 {
- "state": "letter",
+ "state": "terminated",
  "since": "2026-10-13",
  "changed": "2026-12-07",
  "evidence": {
@@ -7,8 +7,8 @@
   "form": "8-K",
   "date": "2026-12-07",
   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-  "to": "letter",
-  "evidence": "special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX"
+  "to": "terminated",
+  "evidence": "the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved (SpaceX filed a matching 8-K the same day)"
  },
- "_doc": "pre = no meeting date and no letter; meeting_only = meeting date set with no merger language (2026 regular-meeting merger path closed); letter = merger letter/agreement/committee disclosed (switch to close timing)."
+ "_doc": "pre = no meeting date and no letter; meeting_only = meeting date set with no merger language (2026 regular-meeting merger path closed); letter = merger letter/agreement/committee disclosed (switch to close timing); terminated = both companies said merger talks ended (Dec 7, 2026 8-Ks). terminated goes back to letter only on a later filing with merger language that is not itself a termination."
 }

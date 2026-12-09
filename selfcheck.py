@@ -116,7 +116,46 @@ def model_tests():
     c = rows_at("2026-11-12T20:36-05:00")["polymarket:2252540"]
     check(c["k"] >= 0.75, "Nov 12 Bloomberg move (all contracts moved) mostly passes through", f"price {c['p']}, used {c['p_used']}, kept {c['k']:.0%}")
 
+TERM_8K = ("Item 8.01 Other Events. As previously disclosed, the Board of Directors of Tesla, Inc. (\u201cTesla\u201d) had formed a special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination. "
+           "The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. "
+           "Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated .")
+RESTART_8K = "Item 8.01 Other Events. Tesla and SpaceX have resumed discussions regarding a potential business combination, following the termination of discussions disclosed on December 7, 2026. Tesla formed a new special committee to evaluate a merger with SpaceX."
+
+def terminated_tests():
+    import statecheck as SC, scorecard as SCO, postproxy as P
+    print("== Talks-ended (Dec 7, 2026 termination) state")
+    check(SC.classify("TSLA", "8-K", TERM_8K)[0] == "terminated", "Tesla termination 8-K is terminated, not letter")
+    check(SC.classify("SPCX", "8-K", "SpaceX and Tesla have terminated discussions regarding a potential business combination. The special committee has been dissolved.")[0] == "terminated", "SpaceX termination 8-K is terminated")
+    check(SC.classify("TSLA", "8-K", RESTART_8K)[0] == "letter", "an 8-K saying discussions resumed is a letter, not terminated")
+    pre = {"state": "pre", "since": "2026-10-13"}; mo = {"state": "meeting_only", "since": "2026-10-13", "changed": "2026-12-02"}
+    h = lambda d, to: {"date": d, "to": to, "co": "TSLA", "form": "8-K", "url": "u", "evidence": "x"}
+    tm = SC.apply_hits(mo, [h("2026-12-07", "terminated")])
+    check(tm["state"] == "terminated" and tm["changed"] == "2026-12-07", "meeting_only -> terminated on the termination filing")
+    check(SC.apply_hits(pre, [h("2026-12-02", "meeting_only"), h("2026-12-07", "terminated")])["state"] == "terminated", "meeting then termination in one scan ends terminated")
+    check(SC.apply_hits(tm, [h("2026-12-07", "letter")])["state"] == "terminated", "same-day merger-language filing does not leave terminated")
+    check(SC.apply_hits(tm, [h("2026-12-05", "letter")])["state"] == "terminated", "older filing does not leave terminated")
+    check(SC.apply_hits(tm, [h("2026-12-09", "meeting_only")])["state"] == "terminated", "meeting-only filing does not leave terminated")
+    check(SC.apply_hits(tm, [h("2026-12-07", "terminated")])["state"] == "terminated", "repeat termination filing is a no-op")
+    check(SC.apply_hits(tm, [h("2027-01-12", "letter")])["state"] == "letter", "new later merger filing moves terminated -> letter")
+    lt = {"state": "letter", "since": "2026-10-13", "changed": "2026-10-20"}
+    check(SC.apply_hits(lt, [h("2026-12-07", "terminated")])["state"] == "terminated", "letter -> terminated on a later termination filing")
+    check(json.load(open(SC.D / "state.json"))["state"] in ("terminated", "letter", "meeting_only", "pre"), "state.json holds a known state")
+    # scorecard: termination never resolves YES
+    sc = {"resolved": {}, "entries": []}; today = dt.date(2026, 12, 9)
+    for st_ in (tm, {**tm, "state": "letter", "evidence": {"evidence": "the companies have terminated discussions regarding a potential business combination"}}, pre, mo):
+        check(all(SCO.resolve_deadline(d, sc, today, st_) is None for d in SCO.DEADLINES), f"scorecard: state {st_['state']} resolves nothing before the deadlines")
+    real = {"state": "letter", "since": "2026-10-13", "changed": "2026-12-20", "evidence": {"form": "8-K", "evidence": "Tesla and SpaceX entered into a merger agreement"}}
+    check((SCO.resolve_deadline(SCO.DEC31, sc, today, real) or {}).get("outcome") is True, "scorecard: a real merger agreement still resolves YES")
+    # model: terminated config gives ~1% Dec 31 / small Jun 30 rules odds, markets weighted inside bounds
+    cfg = json.load(open(P.D / "config.json")); live = json.load(open(P.D / "live.json"))
+    tc = {**cfg, "post_proxy": {**cfg["post_proxy"], **cfg["post_proxy_terminated"]}}
+    r = P.run(tc, dt.datetime.now(ET).date(), live); H = r["headline"]
+    check(0.003 <= H["near"]["rules"] <= 0.02, "terminated: Dec 31 rules odds about 1%", f"{H['near']['rules']:.3f}")
+    check(0.05 <= H["rules"] <= 0.10, "terminated: Jun 30 rules odds are a small restart probability (5-10%)", f"{H['rules']:.3f}")
+    check(abs(sum(cfg["post_proxy_terminated"]["month_weights"].values()) - 1) < 1e-9, "terminated month weights sum to 1")
+    check(H["market_weight"] <= 0.6 and H["near"]["blend"] <= H["blend"], "terminated: market weight capped at 60%, Dec 31 <= Jun 30")
+
 if __name__ == "__main__":
-    guard_tests(); model_tests()
+    guard_tests(); model_tests(); terminated_tests()
     print(f"\n{N[0] - len(FAILS)}/{N[0]} checks passed" + (": FAILED " + "; ".join(FAILS) if FAILS else ""))
     sys.exit(1 if FAILS else 0)

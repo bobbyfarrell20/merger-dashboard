@@ -181,10 +181,14 @@ def backfill(sc):
     return added, updated
 
 def letter_announced(state):
-    """True if the repo's state machine has switched to a merger letter/agreement."""
+    """True only if the state machine is in a merger letter/agreement state whose evidence is not termination wording."""
     if not state:
         return False
-    return state.get("state") == "letter"
+    if state.get("state") != "letter":
+        return False   # terminated (talks ended), pre, meeting_only: never a YES
+    import statecheck
+    ev = state.get("evidence") or {}
+    return not statecheck.TERMINATED_RE.search(ev.get("evidence") or "") or bool(statecheck.RESTART_RE.search(ev.get("evidence") or ""))
 
 def resolve_deadline(deadline, sc, today, state):
     manual = (sc.get("resolved") or {}).get(deadline) or {}

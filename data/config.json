@@ -938,5 +938,21 @@
   "quote_max_lag_h": 3,
   "quote_last_slack": 0.02,
   "_doc": "Input checks in dataguard.py (used by update.py, trackers.py, watch.py and postproxy.py). A bad price, previous close or IV is replaced by the last good value, logged, and raised as 'REVIEW NEEDED: data guard' (once per field per day). A rejected value that repeats on 3 runs in a row is accepted as a real move. Run python selfcheck.py to replay the Nov 13, 2026 bad pull."
+ },
+ "post_proxy_terminated": {
+  "_doc": "Overrides post_proxy while state is terminated (talks ended Dec 7, 2026). Rules model = small restart probability: 7% unconditional from Dec 7, 2026 to Jun 30, 2027 (about 1% of it in Dec 2026, so the Dec 31 rules number is ~1%). Judgment, not data. Markets keep their liquidity-weighted blend (weight 30% to 60% by depth), so the dashboard number leans on them. Revisit if talks restart.",
+  "start": "2026-12-07",
+  "rules_total_from_start": 0.07,
+  "month_weights": {
+   "2026-12": 0.14,
+   "2027-01": 0.143,
+   "2027-02": 0.143,
+   "2027-03": 0.143,
+   "2027-04": 0.143,
+   "2027-05": 0.143,
+   "2027-06": 0.145
+  },
+  "catalysts": [],
+  "model_version": "2026-12-09 talks ended v1"
  }
 }

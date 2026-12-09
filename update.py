@@ -193,9 +193,12 @@ def odds_history(cfg, today, inp, prev, news_day, kill=None, ppm=None, pps=None)
         if pps and pps.get("model") is not None:
             pt["model"] = pps["model"]
             pt["events"] = [e for e in pt["events"] if e.get("label") != "Model recalibrated"] + [{"callout": True, "label": "Model recalibrated", "delta": pps["model"], "title": f"Calibration review ({pps.get('model_version')}): liquidity-weighted market composite, market weight scales with market depth, rules timing/total reassessed. Not news.", "source": "model change"}]
-        if pps and pps.get("first"):
+        if pps and pps.get("ended"):
+            ev = (kill or {}).get("ended_ev") or {}
+            pt["events"].append({"callout": True, "label": "Talks ended", "delta": pps["total"], "title": "Tesla and SpaceX end merger talks (Dec 7 8-Ks)", "url": ev.get("url"), "source": "SEC 8-K"})
+        elif pps and pps.get("first"):
             pt["events"].append({"callout": True, "label": "Market blend added", "delta": pps["markets"], "title": f"Dashboard now blends in the prediction-market composite ({hh['market_weight']:.0%} weight)", "source": "model change"})
-    if abs(pt["news"]) >= 0.05:
+    if abs(pt["news"]) >= 0.05 and not (pps and pps.get("ended")):
         items = (news_day or {}).get("items", [])
         tagged = [i for i in items if i.get("odds_event")]
         for i in tagged or items[:1]:
@@ -489,6 +492,11 @@ def make_why(cfg, m, br, today, state):
 
 def make_why_pp(cfg, pp, state):
     H = pp["headline"]; w = H["market_weight"]; ev = state.get("evidence") or {}
+    if state["state"] == "terminated":
+        return [f"Tesla and SpaceX both filed 8-Ks on {fmt(state.get('changed', '2026-12-07'))} saying their special committees could not agree on terms, including valuation. The companies terminated merger discussions and Tesla's committee was dissolved.",
+                f"The rules model now holds only a small restart probability: {H['near']['rules']:.0%} by Dec 31, 2026 and {H['rules']:.0%} by {fmt(pp['by'])}, 2027. That is a judgment call, not data.",
+                f"Prediction markets still price a deal at {H['market']:.0%} by {fmt(pp['by'])}, 2027 on the liquidity-weighted Kalshi and Polymarket composite, so they get {w:.0%} of the weight. Dashboard number: {1-w:.0%} x {H['rules']:.1%} + {w:.0%} x {H['market']:.1%}" + (f" + smart-money nudge {H['nudge']*100:+.1f} pts" if H['nudge'] else "") + f" = {H['blend']:.1%}.",
+                "The page keeps watching EDGAR, news and the markets. It goes back to a deal state only on a new filing with merger language that is not itself a termination."]
     committee = any(x["id"] == "committee_or_leak" and x["active"] for x in cfg["signals"])
     if committee:
         out = ["On SpaceX's Oct 20 earnings call, Musk said the Tesla and SpaceX boards have each formed a special committee of independent directors to look at a merger. He called it a good idea but said no terms are agreed and there's no guarantee.",
@@ -549,16 +557,19 @@ def main():
                 import pm_backfill; pm_backfill.run()
             except Exception as ex: live.setdefault("errors", []).append(f"{now_et()} pm_backfill: {ex}")
         save("live.json", live)
+    ended = state["state"] == "terminated"   # talks ended (Dec 7, 2026 8-Ks): small-restart rules model, markets blended as usual
+    if ended: cfg = {**cfg, "post_proxy": {**cfg["post_proxy"], **cfg["post_proxy_terminated"]}}
     m = compute(cfg, today)
     pre_kill = m
     kill = None
-    if state["state"] == "meeting_only":   # kill switch: 2026 merger path closed, bars re-weighted, letter moves to a 2027 special meeting
+    if state["state"] in ("meeting_only", "terminated"):   # kill switch: 2026 merger path closed, bars re-weighted, letter moves to a 2027 special meeting
         m = compute(cfg, today, force_no_merger=True)
         lk = cfg["letter_after_kill"]
         kill = {"letter_by": lk["by"], "p_letter": lk["mult_of_prior"] * pre_kill["a_share"], "why": lk["_why"]}
         m["totals"] = {"A": 0.0, "B": 1.0, "none": 0.0}
     pp = None
-    if state["state"] == "meeting_only":   # post-proxy model: rules x (1-w) + prediction-market composite x w (+ smart-money nudge)
+    if state["state"] == "terminated": kill["ended_ev"] = state.get("evidence")
+    if state["state"] in ("meeting_only", "terminated"):   # post-proxy model: rules x (1-w) + prediction-market composite x w (+ smart-money nudge)
         import postproxy
         pp = postproxy.run(cfg, today, live)
         kill["p_rules"] = kill["p_letter"]; kill["p_letter"] = pp["headline"]["blend"]
@@ -606,16 +617,19 @@ def main():
             if ohp:
                 pps = {"total": round((H["blend"] - ohp["X"]) * 100, 2), "time": 0.0, "news": round((H["rules"] - ohp["X"]) * 100, 2),
                        "markets": round((H["blend"] - H["rules"]) * 100, 2), "first": True}
+    if pps and pps.get("first") and state["state"] == "terminated":
+        pps["ended"] = True; ev = state.get("evidence") or {}
+        drivers = drivers + [f"Tesla and SpaceX filed 8-Ks on {ev.get('date', state.get('changed'))} ending merger talks (special committees could not agree on terms; Tesla's committee dissolved)"]
     hist.append({"v": 2, "date": str(today), "as_of": now_et(), "metrics": met, "inputs": inp,
                  **({"pp": {"blend": pp["headline"]["blend"], "rules": pp["headline"]["rules"], "market": pp["headline"]["market"],
                             "w": pp["headline"]["market_weight"], "near": pp["headline"]["near"]["blend"], "inputs": cfg["post_proxy"]}} if pp else {})})
     hist = [h for i, h in enumerate(hist) if h["date"] != str(today) or i == len(hist) - 1]
     save("history.json", hist[-200:])
-    news_moved = (abs(pps["news"]) >= 0.5) if pps else (False if pp else any(abs(v["news"]) > 0.005 for v in split.values()))
+    news_moved = (abs(pps["news"]) >= 0.5 and not pps.get("ended")) if pps else (False if pp else any(abs(v["news"]) > 0.005 for v in split.values()))
     day = next((d for d in news["days"] if d["date"] == str(today)), None)
     if not day:
         day = {"date": str(today), "odds_note": "", "items": []}; news["days"].insert(0, day)
-    if kill and state.get("changed") == str(today) and not any(d.startswith("Tesla filed a routine") for d in drivers):
+    if kill and state["state"] == "meeting_only" and state.get("changed") == str(today) and not any(d.startswith("Tesla filed a routine") for d in drivers):
         ev = state.get("evidence") or {}
         drivers = drivers + [f"Tesla filed a routine meeting proxy ({ev.get('form', 'filing')} {ev.get('date', '')}) with no merger item, closing the 2026 regular-card merger path"]
     if pps:

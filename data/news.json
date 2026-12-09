@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-09",
-   "odds_note": "By Dec 14: with merger -0.1 pts (time -0.1, news +0.0); routine -0.2 (time -0.2, news +0.0); nothing +0.3. No new information, so this is just time passing.",
+   "odds_note": "Merger letter by Jun 30, 2027: -54.7 pts (filings/news -77.3, prediction markets +22.6, time +0.0). Why: Tesla and SpaceX filed 8-Ks on 2026-12-07 ending merger talks (special committees could not agree on terms; Tesla's committee dissolved).",
    "items": [
     {
      "time_et": "05:29",
@@ -13,23 +13,135 @@
      "factor": "prices",
      "effect": "auto-tagged; review",
      "auto": true
+    },
+    {
+     "time_et": "05:44",
+     "title": "BNP Paribas Exane initiates SpaceX stock with Underperform, $100 target By Investing.com - Investing.com Canada",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQy00c2J5VkJja1Q1UTFobWJEZjJHVHhiemdFRDYtRWd1V0tOUlpWUWItYzRqV1U4MGsxMnlPUUJlc3pNRm5jSUJxMHdKeTREMmc2SEphcXBZdnp6QzRCUG5GVnZpYVRPN2FqZ19EcVJTYWljYVRZaHdubnR2akNGcWxNN3NzSFlLV2kwcmVrUGlhRmJxamZMN0ZUTTdQMl82QWNjemR4SExzOGc5V2Z0TEJmTXZDRHFaWEhJeWpTZFdqbkVxM19GaHlB?oc=5",
+     "source": "Investing.com Canada",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "09:41",
+     "title": "Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn'",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRE5qWVJQRzNWdHZfdGZfQm5idzhaRXZGOW9WTTI0eTRhb29NLWttcHltdGw3VXVtdTRDNWNGNllCQWZ1X01VdHNmc3FrSjhGQ1RDZkhGNTV2ZTNUYnpJMTk1U2N0WHFJOElkTlJfODdIX3BPLWFHUlhjVGN5Y0NQWkNIb0RXT2dQUmRn?oc=5",
+     "source": "Investor's Business Daily",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "09:04",
+     "title": "The SpaceX-Tesla Merger Is Off. Is That Good or Bad News for Tesla Investors?",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeWFkTXdxYWd2R04zTXo4NFJfdmtUTG5MT1laQk52OEc4VEdNQW5qRUtLaVZJMzVORG03YmVuSkZXSDd2Y1NiX0YzcHBvNVM3WnBXZW5STGNTX2pTTktVb1dNdFE0MWdtWDRseEttNnR1eGotaUIwNEtfck9ldWxocjB2aG1rWjQzUE8xZ3o0NWJ5ZVh0V0xBQw?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "08:01",
+     "title": "Tesla Stock Falls Again as Failed SpaceX Merger Weighs on Shares",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYm5BRnFmZjdPOUdBaDlSYmNqSWZURzJBdEVyY2VkNmVwZWpBZnBUdjdRUG84em9tWkpfU3RaLUlfLWViSGZ3UHdvTzRmNE5NOVlreS0zWlhobThoXzZoblZTLTJibDZZVDctd0NjbnZpMDk2cTlWbkJWSnFlYU92YUpR?oc=5",
+     "source": "Barron's",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "09:51",
+     "title": "Tesla: The Lower It Goes, The More A SpaceX Merger Makes Sense (Rating Upgrade)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVJpTXNJcUFnS0RFMHBoWVZVOUdNbEFvR01uVVp6SmJPVC1qVDJWOU1fTS1xc0FGQUJNU1VFLUNLUjMwN1Q1TS03Mm8tMjdCdlNyY2phV016MUFMRWJ1TnF3SWpSazVtb19ja0VrUTNjQUxWZ2t5elpmb3d6TWlkZG1heGFZVjE3Uk9qZ0h2b3BROTQyRlByOXpwZXZ2UG9EZGtnWjBETkV4QUloc2c?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "10:41",
+     "title": "No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemRyVmE5ejNGUmZEZlRfMEQwZXh2ODVxbUlnemRMUEloMVNsYWdMcTFfR3I2Z0FTTGlpS0xadWp6aGZFd1hDWDhyX3VWM3V2TlQzeFh6b0dLR3B4bWhXcnlXSzFvM01EVW1UcnVkOWwtekhxd1d0c2ZsX2NVeldYQ0F4NC15Nzg0S2M5ZWFodGRxWTlNYTg0?oc=5",
+     "source": "Investor's Business Daily",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "00:59",
+     "title": "Gary Black Cites Warren Buffett Advice to Explain Tesla-SpaceX Merger Failure, Rejects Musk \u2018Hater\u2019 Label",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOR0ExZFdIM2lDUXFqcUpSLU5pQ1pKMnFsZnRKUG4zaFdTNnE5SXQ5aDNSWUtFSmNyYUhNaTZFM2NJSjIySjE0MmMxS083ZFNYU1FKWlc0OUw5SjdaRlQ0bVpCcUJ6LXBYTWdndFhWYmc3MUxGZ29qNXdCcmxTdnVZNExVakhEZTVOLUFpNWZhRnFWMTRYZ3dnQ3AyWDBPbHRRbmV1c2thenRfa2ZycUlDWExhWTZuaUdCeHpmZXBvOE1QQ2c2MjFJU2gyWUlEX3ZaVUlvd1JnYzVheGhtRkIyRk9IYmdYTmxaSFo5YnJ6cEJkSEtfdXNSZjBuM1NrMFdrZC05eUxFblpSNm4xNEE?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "03:18",
+     "title": "Tesla Stock Risks 26% Drop as Analyst Says SpaceX Merger Collapse Removes \u2018Blanketed' Valuation Support",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMUU3MlZzVHlOQjF3cUQ5RUQ4Z1pLaEM2dzFjUXVxazJPUmJvOFg3ekNoMmVxaWpJMExIU0JRQXhlZHNYbkUtZ0FkZGFSRzFGOExIY0FPSjd1RGJOcjhiTEZRVVBUMEwxazRCWklBYW85SUpBVVItWWp0QXNVOVVkZUk5VDR2RjJwWkpEWVZnSHFjOG1XcmhXVFdkNjB3OE0wWWxqTlYxczN3WGQwcURZUllWbmpPVHdtVE1VamVqOW5Tbl8wbjF2TWU4S0ZxcVFFQUtDUW40VUx6TVpwclA5ajBBcGd4a0RYdEhSbGtPRWxKbEFsVDBubkJJMlF2Y3VRRFNB?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "03:30",
+     "title": "Kalshi Trader Made Nearly $1 Million Betting on Jensen Huang\u2019s Return \u2014 Now He Sees Tesla-SpaceX Merger T",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVHg3S0xuTHNHNUhYcHpMazdLd0t3LXhTbWdvend5MURjeFRMS3FRVDQ0OEI1MFBmU29ocDI0VEhvV1RNYmpLZzZRc0lIaGQ1cWlkUUpSZExIWmFUSXFILXpUTVFsWWhZMTFYQkxOUHo4OV9uY0tDYmRORW1JY0J6ZlhfWUc5SGNRd2tkd1lTeHhPaW9JYXNQbGwxY1ZTUjRxdTRrN2RPR0wxYXFmbjJIVnR5UV9mTmVGTXBoRDNZLUp1RzFQVkdGaGF5RkdHSXRvZjFQUnFqbDk2cnpWTnhaaGFEbnhPdzZmcFhzVWZuOXVrVm51Ull6WU52WW5EamQwdURUUllLeTJwRjdRSHc?oc=5",
+     "source": "Benzinga",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "14:05",
+     "title": "FCC ECFS new filing 2026-12-09: OPPOSITION by Space Exploration, Technologies Corp. (26-313)",
+     "url": "https://www.fcc.gov/ecfs/document/26110086900/1",
+     "source": "tracker",
+     "factor": "grain",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "14:05",
+     "title": "FCC ECFS new filing 2026-12-09: REPLY TO COMMENTS by Grain Management, LLC (26-313)",
+     "url": "https://www.fcc.gov/ecfs/document/26110086891/1",
+     "source": "tracker",
+     "factor": "grain",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "14:05",
+     "title": "Kalshi: definitive agreement Before 2028: 54.5% -> 67.0% (+12.5 pts in 39.2h)",
+     "url": "https://kalshi.com/markets/kxcompanyactionmerger/company-merger/kxcompanyactionmerger-27",
+     "source": "Kalshi",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
     }
    ],
    "split": {
-    "end_A": {
-     "total": -0.07,
-     "time": -0.07,
-     "news": 0.0
-    },
-    "end_B": {
-     "total": -0.21,
-     "time": -0.21,
-     "news": 0.0
-    },
-    "end_none": {
-     "total": 0.28,
-     "time": 0.28,
-     "news": 0.0
+    "pp": {
+     "total": -54.72,
+     "time": 0.0,
+     "news": -77.35,
+     "markets": 22.63,
+     "first": true,
+     "ended": true
     }
    }
   },
@@ -362,6 +474,35 @@
      "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia\u2019s Maguire Says",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnBIVFVtSDdxV29OSGtjMDY0QWw0aU9nQnNOT3dwRF9Sc0xuRFZjZ2lfay1ENVJDSU92alRCSm1SWGN4czBxMVRqU2FQNlE3OVByV2dQay0wMnRQLWNOR09JZ2xCQ0k2ZVF5Vmd4dlV3TjBNb0F5Y3R4ZXA4WWh5OVZLdjVLR3NJbWFKUnZuVXhrOG9MejBER1BEYTA5NUozSnNQendR?oc=5",
      "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "20:14",
+     "title": "SpaceX at Wells Fargo TMT Summit: scale, reusability and AI push - Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjJUVkRoeWdTZW1hN05JSEhXVW4zdDNIT1prZWV3WG5nUEVSX3g2aTZLQVlhRHNjaHpJZjBVYmZYTEI3bnhwd0NOekRiM1Y1V29WdVBpR0lLMU1fQ1dUX2diZG9nNDZkZ0d3UEMzamc3ME9LOFFxRkF1ZHRQVjc2eWdCTE5NTDN4Q1lnTWhpRkNrallRU0VJTmY1bGNOa3kwclBIOFZsYWVKNW1McjhYbnJpVUtYTllWSlM1YkdManU?oc=5",
+     "source": "Investing.com UK",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "16:08",
+     "title": "Tesla-SpaceX Merger Talks Collapse \u2013 Dan Ives Still Expects a Deal at Some Point",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSG1OQm1kNG0wb2w3T1BQQXpJbXNPSHdTWmRIQ0h4ZWdaajFWU21oU3Z2ZnppdTlmVjhuaVJYY3N0SmVtaFdTZU1nR0dJb2ZZdXM1aEhrN0RjN3ltNC05MVlMcWF5RjJQMWI5el9vSExFWHo3NTF4UzE2YXN5NS1ULWhYRlhMWkZ0M0w3ZmhqZmJ1ZWlaVElyM2hDOEFSbm11?oc=5",
+     "source": "Yahoo Finance",
+     "factor": "news",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    },
+    {
+     "time_et": "21:33",
+     "title": "Cathie Wood Buys Tesla Stock After SpaceX Merger Talks Collapse \u2014 Ark Sells Nvidia, Adds AMD Shares",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVjFnSmlpaTJISk4wUDZVNXhIRm9mcnJpSzB0T2ZHUU0tbFhRVEVWZ3ZsVTZTMHB6dzh1YnF4UW1uN2pyZ3Z2U0hDZUxhQUo3U29IVEtoNjBlS1NBTTk4RkpkdDhTQml3cTQxcXNudmRnSWxWNmtOUkdjcXo2UTQ1VVZfdmI2anVNaHpCVVc3U3JWMExrTDVaSUlPcDdBaXlydGJKcVM1R0VLSTNLZ2ltNzRHbHBsSTBuS2VfdklNVGNibDExT2I2MHNrNXVZUUVuaElMWEtkbTN5dkpGR2hNa0ZkSFZNM1A5eU9qNFBZcGpOQUk5TWc?oc=5",
+     "source": "Benzinga",
      "factor": "news",
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
