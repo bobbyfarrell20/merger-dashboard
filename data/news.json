@@ -2,6 +2,38 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-09",
+   "odds_note": "By Dec 14: with merger -0.1 pts (time -0.1, news +0.0); routine -0.2 (time -0.2, news +0.0); nothing +0.3. No new information, so this is just time passing.",
+   "items": [
+    {
+     "time_et": "05:29",
+     "title": "BNP Paribas Exane initiates SpaceX stock with Underperform, $100 target By Investing.com - Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeUhKSWJDMHJEU1Z1THNzSkJNb2NDMk5CbDlvUHo4OUY5Ymg2UXdYZUJmTUszV21nNWZFRmZtcUtiYjNsc0taRWZ0OUdGVVFyQjQ3SnBvZHNGMnNiWmhESU5VOUFXRUlTWGltb2Q4SVFqaUJiNXgzM2tDV1NGZnpXVUFFejEwWGR0MW5oZGpQTzVPcU44dFRkYWFXanhOZ2pGSzBkRGRSWElQWGpva00zUnFUSFZPeWVnME90eFNlRENiWG9jaFFBdUpn?oc=5",
+     "source": "Investing.com India",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "end_A": {
+     "total": -0.07,
+     "time": -0.07,
+     "news": 0.0
+    },
+    "end_B": {
+     "total": -0.21,
+     "time": -0.21,
+     "news": 0.0
+    },
+    "end_none": {
+     "total": 0.28,
+     "time": 0.28,
+     "news": 0.0
+    }
+   }
+  },
+  {
    "date": "2026-12-08",
    "odds_note": "By Dec 14: with merger -0.2 pts (time -0.2, news +0.0); routine -0.5 (time -0.5, news +0.0); nothing +0.7. No new information, so this is just time passing.",
    "items": [
@@ -1528,6 +1560,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "20:15",
+     "title": "SpaceX lockup ends tonight with 797.6 million shares free to sell after Tesla talks collapse - Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMHRycDlkam9sRUM1allvamNNOFB5NGtjM211QXdpSEwwX2h5Ym5oN2NOSnczZFRpUUlONm1La0NuMkVFclZ6bmpuN0t1bS14WFNYd2NkeUI0YzZmS1lHNjRDanM4OURWbUR1NWp5d3hGOUktdkl3VVkyRTctTHlrcVlkMDd2djBJc21VVW1paDAxdDdFRkhZakMtcFFEODFuTGV3WjR1TDZzZ194QUlOTkRwS1ZGZjJ2Mmtj?oc=5",
+     "source": "Startup Fortune",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
