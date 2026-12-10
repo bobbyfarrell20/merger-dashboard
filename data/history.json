@@ -24565,17 +24565,17 @@
  {
   "v": 2,
   "date": "2026-12-09",
-  "as_of": "2026-12-09 14:06 ET",
+  "as_of": "2026-12-09 20:22 ET",
   "metrics": {
    "end_A": 0.0,
    "end_B": 1.0,
    "end_none": 0.0,
-   "wk2026-12-07_either": 0.013311342734017014,
+   "wk2026-12-07_either": 0.00788787178935757,
    "wk2026-12-07_A": 0.0,
-   "wk2026-12-07_B": 0.013311342734017014,
-   "wk2026-12-14_either": 0.01176712803405274,
+   "wk2026-12-07_B": 0.00788787178935757,
+   "wk2026-12-14_either": 0.011831807684036359,
    "wk2026-12-14_A": 0.0,
-   "wk2026-12-14_B": 0.01176712803405274
+   "wk2026-12-14_B": 0.011831807684036359
   },
   "inputs": {
    "window": {
@@ -25026,11 +25026,11 @@
    }
   },
   "pp": {
-   "blend": 0.295391030277396,
+   "blend": 0.2796264773154209,
    "rules": 0.06913531052541687,
-   "market": 0.45261958129148316,
+   "market": 0.4259,
    "w": 0.59,
-   "near": 0.023451755446843966,
+   "near": 0.018855196005644535,
    "inputs": {
     "_doc": "Overrides post_proxy while state is terminated (talks ended Dec 7, 2026). Rules model = small restart probability: 7% unconditional from Dec 7, 2026 to Jun 30, 2027 (about 1% of it in Dec 2026, so the Dec 31 rules number is ~1%). Judgment, not data. Markets keep their liquidity-weighted blend (weight 30% to 60% by depth), so the dashboard number leans on them. Revisit if talks restart.",
     "start": "2026-12-07",

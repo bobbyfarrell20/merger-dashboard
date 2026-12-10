@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-09",
-   "odds_note": "Merger letter by Jun 30, 2027: -54.7 pts (filings/news -77.3, prediction markets +22.6, time +0.0). Why: Tesla and SpaceX filed 8-Ks on 2026-12-07 ending merger talks (special committees could not agree on terms; Tesla's committee dissolved).",
+   "odds_note": "Merger letter by Jun 30, 2027: -56.3 pts (filings/news -77.3, prediction markets +21.1, time +0.0). Why: Tesla and SpaceX filed 8-Ks on 2026-12-07 ending merger talks (special committees could not agree on terms; Tesla's committee dissolved).",
    "items": [
     {
      "time_et": "05:29",
@@ -172,14 +172,23 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "05:10",
+     "title": "BNP Paribas Exane initiates SpaceX stock with Underperform, $100 target By Investing.com - Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWmJzNk9xcEdlT1gyZ2xtNWVTSElsNGJ2UEdWQTlZSEk4SnFHaFZuZ1dvaHlQNm9qQmVqZDA0VkdfOWp6Q0d1YWdfQ1ZfLWE4SFZBZXludEpnYVVUdGNaZXIyeVpHbkRYcXBiZFctOXdxUDJ3TlNXOXdpZkx4OTBTQW85dzc1X25NWTNDMkk4NTBfOHFOYXcwVnVzTzlvQ2dJMXc1TmdYeXROUFRBSEcxRUtmMGxmZWpRWFMwNy1lcTQ5d3lUMmZQU0xR?oc=5",
+     "source": "Investing.com UK",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
     "pp": {
-     "total": -54.72,
+     "total": -56.3,
      "time": 0.0,
      "news": -77.35,
-     "markets": 22.63,
+     "markets": 21.05,
      "first": true,
      "ended": true
     }
@@ -557,6 +566,33 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "17:31",
+     "title": "Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related) - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWNNalg2YVJld1BtUWk0V2tCWlA5ZnRacVh2MTVXTElBS2Z2R2t1Y1YtUmdkUWVaclNoWWNWVzlQVDFmSGgxSXJFMmstZ19sOFZFU0FJWnVfY3lfLWwtNmtIcVJxd1UwX0lqeGd6T3ZteWhleWFuQk1qa2hMOTZ1ZTRDZW8tZzJuRmFzal9PaE9FY3JRckZaZ1lISFU3QVVOdFZPd0FJN25JT00?oc=5",
+     "source": "The Motley Fool",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "17:11",
+     "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia\u2019s Maguire Says - Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZFVUVWo0QlhNYVRCQ3VCR2dmS0N1SDJrcWtEMEFjMGYzaW12ZUFRcmpRYUNvTnB0cTdEVUtkLTJVb3VZZklRNW90QUp1Yk9qMTRBQlBmV3RBdzh6cUFrRHpCNVhKRjR5U1Rsd21wT1h3UDBWX0JsZ1MzeExRY0ZiTzZDX0I0cFpFcDRLOFdwZVIzRmhkTkxyTWJRQXdBM01MZGduSWloTUZMRGZyMlpTNmptdmFpY0RmenVnN2I1eGZVVEVRSHE2ZTFQREp5X1g0dG1Z?oc=5",
+     "source": "Stocktwits",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "14:48",
+     "title": "What's Going On With SpaceX Stock Tuesday? - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeEhhUE9OTEQwZzMtOWg1Ym1NM3EtcEwtRkxVcW1xQ3NDT3VCY0w3WFAxY2NzU3pxRm1yOW00WThHclFKUWtKVDdvRkhRQW9pSVFmY19ITkpzZmpVZ05yTy1icl8waWo0UDJOLWl1Z2k2TWFfM3R3czQ1cGNRd2ljSkFBWjhmNEdpd1o2V2NyaGJsM3RaTk96Qzh3Rmg0dw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
