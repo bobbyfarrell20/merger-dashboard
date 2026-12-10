@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-09 14:05 ET",
-  "last_ok": "2026-12-09 14:05 ET",
+  "as_of": "2026-12-09 20:21 ET",
+  "last_ok": "2026-12-09 20:21 ET",
   "error": null
  },
  "starship": {
@@ -27,8 +27,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-09 14:05 ET",
-  "last_ok": "2026-12-09 14:05 ET",
+  "as_of": "2026-12-09 20:21 ET",
+  "last_ok": "2026-12-09 20:21 ET",
   "error": null
  },
  "grain": {
@@ -84,16 +84,16 @@
      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
     },
     {
-     "id": "26110085730",
+     "id": "26110085715",
      "date": "2026-12-02",
-     "type": "COMMENT",
+     "type": "PETITION",
      "filers": [
-      "Kimberly D. Bailey, M.MSc."
+      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
      ],
      "proceedings": [
       "26-313"
      ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
+     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
     },
     {
      "id": "26110085733",
@@ -108,16 +108,16 @@
      "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
     },
     {
-     "id": "26110085715",
+     "id": "26110085730",
      "date": "2026-12-02",
-     "type": "PETITION",
+     "type": "COMMENT",
      "filers": [
-      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
+      "Kimberly D. Bailey, M.MSc."
      ],
      "proceedings": [
       "26-313"
      ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
+     "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
     },
     {
      "id": "26110085698",
@@ -155,37 +155,36 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-09 14:05 ET",
-  "last_ok": "2026-12-09 14:05 ET",
+  "as_of": "2026-12-09 20:21 ET",
+  "last_ok": "2026-12-09 20:21 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 352.95,
+    "price": 349.02,
     "prev_close": 364.7,
-    "as_of": "2026-12-09 14:05 ET"
+    "as_of": "2026-12-09 16:00 ET"
    },
    "SPCX": {
-    "price": 136.43,
+    "price": 137.98,
     "prev_close": 135.125,
-    "as_of": "2026-12-09 14:05 ET"
+    "as_of": "2026-12-09 16:00 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 352.95,
-      "time": "2026-12-09 14:05 ET"
+      "price": 349.02,
+      "time": "2026-12-09 16:00 ET"
      },
      "SPCX": {
-      "price": 136.43,
-      "time": "2026-12-09 14:05 ET"
+      "price": 137.98,
+      "time": "2026-12-09 16:00 ET"
      }
     },
     "closes": {
      "TSLA": {
-      "2026-11-20": 345.82,
       "2026-11-23": 385.46,
       "2026-11-24": 384.68,
       "2026-11-25": 380.14,
@@ -196,10 +195,10 @@
       "2026-12-03": 424.76,
       "2026-12-04": 410.65,
       "2026-12-07": 368.12,
-      "2026-12-08": 364.7
+      "2026-12-08": 364.7,
+      "2026-12-09": 349.02
      },
      "SPCX": {
-      "2026-11-20": 127.79,
       "2026-11-23": 133.35,
       "2026-11-24": 125.81,
       "2026-11-25": 127.44,
@@ -210,15 +209,16 @@
       "2026-12-03": 138.74,
       "2026-12-04": 132.01,
       "2026-12-07": 128.2,
-      "2026-12-08": 135.12
+      "2026-12-08": 135.12,
+      "2026-12-09": 137.98
      }
     },
     "pending": {}
    }
   },
   "ok": true,
-  "as_of": "2026-12-09 14:05 ET",
-  "last_ok": "2026-12-09 14:05 ET",
+  "as_of": "2026-12-09 20:21 ET",
+  "last_ok": "2026-12-09 20:21 ET",
   "error": null
  },
  "log": [
@@ -228,5 +228,5 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-09T14:05-05:00"
+ "prices_written": "2026-12-09T20:21-05:00"
 }
