@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-10 07:05 ET",
-  "last_ok": "2026-12-10 07:05 ET",
+  "as_of": "2026-12-11 06:17 ET",
+  "last_ok": "2026-12-11 06:17 ET",
   "error": null
  },
  "starship": {
@@ -27,26 +27,14 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-10 07:05 ET",
-  "last_ok": "2026-12-10 07:05 ET",
+  "as_of": "2026-12-11 06:17 ET",
+  "last_ok": "2026-12-11 06:17 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
-    {
-     "id": "26110086900",
-     "date": "2026-12-09",
-     "type": "OPPOSITION",
-     "filers": [
-      "Space Exploration, Technologies Corp."
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
-    },
     {
      "id": "26110086891",
      "date": "2026-12-09",
@@ -58,6 +46,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110086891/1"
+    },
+    {
+     "id": "26110086900",
+     "date": "2026-12-09",
+     "type": "OPPOSITION",
+     "filers": [
+      "Space Exploration, Technologies Corp."
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
     },
     {
      "id": "26110086807",
@@ -84,28 +84,16 @@
      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
     },
     {
-     "id": "26110085715",
+     "id": "26110085698",
      "date": "2026-12-02",
-     "type": "PETITION",
+     "type": "COMMENT",
      "filers": [
-      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
+      "AT&T"
      ],
      "proceedings": [
       "26-313"
      ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
-    },
-    {
-     "id": "26110085733",
-     "date": "2026-12-02",
-     "type": "OPPOSITION",
-     "filers": [
-      "William G Malone"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
+     "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
     },
     {
      "id": "26110085730",
@@ -120,16 +108,28 @@
      "url": "https://www.fcc.gov/ecfs/document/26110085730/1"
     },
     {
-     "id": "26110085698",
+     "id": "26110085733",
      "date": "2026-12-02",
-     "type": "COMMENT",
+     "type": "OPPOSITION",
      "filers": [
-      "AT&T"
+      "William G Malone"
      ],
      "proceedings": [
       "26-313"
      ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
+     "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
+    },
+    {
+     "id": "26110085715",
+     "date": "2026-12-02",
+     "type": "PETITION",
+     "filers": [
+      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
     }
    ],
    "seen_ids": [
@@ -155,37 +155,36 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-10 07:05 ET",
-  "last_ok": "2026-12-10 07:05 ET",
+  "as_of": "2026-12-11 06:17 ET",
+  "last_ok": "2026-12-11 06:17 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 349.02,
-    "prev_close": 364.7,
-    "as_of": "2026-12-09 16:00 ET"
+    "price": 347.87,
+    "prev_close": 349.02,
+    "as_of": "2026-12-10 16:00 ET"
    },
    "SPCX": {
-    "price": 137.98,
-    "prev_close": 135.125,
-    "as_of": "2026-12-09 16:00 ET"
+    "price": 139.22,
+    "prev_close": 137.98,
+    "as_of": "2026-12-10 16:00 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 349.02,
-      "time": "2026-12-09 16:00 ET"
+      "price": 347.87,
+      "time": "2026-12-10 16:00 ET"
      },
      "SPCX": {
-      "price": 137.98,
-      "time": "2026-12-09 16:00 ET"
+      "price": 139.22,
+      "time": "2026-12-10 16:00 ET"
      }
     },
     "closes": {
      "TSLA": {
-      "2026-11-23": 385.46,
       "2026-11-24": 384.68,
       "2026-11-25": 380.14,
       "2026-11-27": 400.0,
@@ -196,10 +195,10 @@
       "2026-12-04": 410.65,
       "2026-12-07": 368.12,
       "2026-12-08": 364.7,
-      "2026-12-09": 349.02
+      "2026-12-09": 349.02,
+      "2026-12-10": 347.87
      },
      "SPCX": {
-      "2026-11-23": 133.35,
       "2026-11-24": 125.81,
       "2026-11-25": 127.44,
       "2026-11-27": 133.59,
@@ -210,15 +209,16 @@
       "2026-12-04": 132.01,
       "2026-12-07": 128.2,
       "2026-12-08": 135.12,
-      "2026-12-09": 137.98
+      "2026-12-09": 137.98,
+      "2026-12-10": 139.22
      }
     },
     "pending": {}
    }
   },
   "ok": true,
-  "as_of": "2026-12-10 07:05 ET",
-  "last_ok": "2026-12-10 07:05 ET",
+  "as_of": "2026-12-11 06:17 ET",
+  "last_ok": "2026-12-11 06:17 ET",
   "error": null
  },
  "log": [
@@ -228,5 +228,5 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-09T20:21-05:00"
+ "prices_written": "2026-12-11T06:17-05:00"
 }
