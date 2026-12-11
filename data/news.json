@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-11",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: -1.1 pts (filings/news +0.0, prediction markets -1.1, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "00:36",
@@ -25,7 +25,15 @@
      "auto": true,
      "watch": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": -1.07,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -1.05
+    }
+   }
   },
   {
    "date": "2026-12-10",
@@ -139,6 +147,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "11:24",
+     "title": "Tesla SpaceX Merger Called Off After Talks Fail on Price - Gotrade",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM3pYd01iaC1ZU2FFcUhKcEVvY3dJWkdKSGYzQjZDZXEtUDJQeGxTTnpiaFRNSTFrWV9SVVdMYklIUURUcE1oNzlzQV9FcEthaGhRS1BYZWYyRW5HekpwOXBSOEdoUkR1Y1lGN0ZrbDU5VnNRM3A5SUNGc3J0bDhrMGI4T3FaOW5mdVNz?oc=5",
+     "source": "Gotrade",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
@@ -340,6 +357,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "12:07",
+     "title": "Elon Musk Praises Xi Jinping\u2019s \u2018Incredible\u2019 China, Warns US Risks Falling Behind as Tesla, SpaceX Target 100GW Per Year Capacity - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdkZ0U2swaVk5eERJYmttaTlzVnd5RWxVdmxJWFpFMW55dkR0VXVPRDhaUXY5eEp5QnZxTWN1UWo4dTJobF90LTY3UUxsWXRobUdiNDN6R0JjaGxtYXA1eDNVNU52eHBfSlZQd1gzR1ZRS0Y3MWk1am5aWlc0dzhNUDFzV1BvLU1UbUQtMzdZSmhLWTFmVjNwRUIxdnc4eHZoWXJzWjE3VVRlR2JJUzhiNndqeTBUZ2k3TVhxbmo4QVBReTlqcENLZGZ0TllQNUNIOUVGTVl1MVZOVkV3dXBXR0wxRmVPUkJaYlZqTWVyVS1VUVVJVzN0Sm5naHVncDZENjJGLURuYjF3V3V3?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {

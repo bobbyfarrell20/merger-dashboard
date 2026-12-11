@@ -1,163 +1,205 @@
 {
  "prices": {
   "TSLA": {
-   "close": 349.02,
-   "prev": 364.7,
-   "date": "2026-12-09 16:00 ET",
-   "market_time": "2026-12-09 16:00 ET"
+   "close": 347.87,
+   "prev": 349.02,
+   "date": "2026-12-10 16:00 ET",
+   "market_time": "2026-12-10 16:00 ET"
   },
   "SPCX": {
-   "close": 137.98,
-   "prev": 135.13,
-   "date": "2026-12-09 16:00 ET",
-   "market_time": "2026-12-09 16:00 ET"
+   "close": 139.22,
+   "prev": 137.98,
+   "date": "2026-12-10 16:00 ET",
+   "market_time": "2026-12-10 16:00 ET"
   }
  },
- "prices_as_of": "2026-12-10 08:23 ET",
+ "prices_as_of": "2026-12-11 06:18 ET",
  "options": [
   {
    "expiry": "2026-12-11",
-   "atm_iv": 81.8,
-   "call_vol": 16241,
-   "put_vol": 22609,
-   "call_oi": 164374
+   "atm_iv": null,
+   "call_vol": 395414,
+   "put_vol": 270116,
+   "call_oi": 164374,
+   "iv_note": "0 DTE: not shown"
   },
   {
    "expiry": "2026-12-14",
    "atm_iv": 60.5,
-   "call_vol": 6453,
-   "put_vol": 7258,
-   "call_oi": 38257
+   "call_vol": 33685,
+   "put_vol": 13221,
+   "call_oi": 38257,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2026-12-16",
-   "atm_iv": 293.3,
-   "call_vol": 1164,
-   "put_vol": 4355,
-   "call_oi": 5653,
-   "iv_note": "held: outside 15-250"
+   "atm_iv": 368.2,
+   "call_vol": 1858,
+   "put_vol": 4819,
+   "call_oi": 5653
   },
   {
    "expiry": "2026-12-18",
    "atm_iv": 64.2,
-   "call_vol": 34861,
-   "put_vol": 31492,
-   "call_oi": 506049
+   "call_vol": 82347,
+   "put_vol": 57871,
+   "call_oi": 506049,
+   "iv_note": "feed empty (off-hours); last good"
+  },
+  {
+   "expiry": "2026-12-21",
+   "atm_iv": null,
+   "call_vol": 0,
+   "put_vol": 0,
+   "call_oi": 0,
+   "iv_note": "feed empty"
+  },
+  {
+   "expiry": "2026-12-23",
+   "atm_iv": null,
+   "call_vol": 0,
+   "put_vol": 0,
+   "call_oi": 0,
+   "iv_note": "feed empty"
   },
   {
    "expiry": "2026-12-24",
    "atm_iv": 60.2,
-   "call_vol": 9580,
-   "put_vol": 12360,
-   "call_oi": 39504
+   "call_vol": 14796,
+   "put_vol": 5976,
+   "call_oi": 39504,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2026-12-31",
    "atm_iv": 56.5,
-   "call_vol": 7983,
-   "put_vol": 5334,
-   "call_oi": 62419
+   "call_vol": 15574,
+   "put_vol": 6411,
+   "call_oi": 62419,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-01-08",
    "atm_iv": 55.0,
-   "call_vol": 5518,
-   "put_vol": 3269,
-   "call_oi": 22121
+   "call_vol": 6965,
+   "put_vol": 3494,
+   "call_oi": 22121,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-01-15",
    "atm_iv": 54.1,
-   "call_vol": 18876,
-   "put_vol": 22781,
-   "call_oi": 760998
+   "call_vol": 40578,
+   "put_vol": 35484,
+   "call_oi": 760914,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-01-22",
    "atm_iv": 53.4,
-   "call_vol": 3495,
-   "put_vol": 1336,
-   "call_oi": 7335
+   "call_vol": 4218,
+   "put_vol": 1107,
+   "call_oi": 7335,
+   "iv_note": "feed empty (off-hours); last good"
+  },
+  {
+   "expiry": "2027-01-29",
+   "atm_iv": null,
+   "call_vol": 0,
+   "put_vol": 0,
+   "call_oi": 0,
+   "iv_note": "feed empty"
   },
   {
    "expiry": "2027-02-19",
    "atm_iv": 56.1,
-   "call_vol": 6798,
-   "put_vol": 3590,
-   "call_oi": 132711
+   "call_vol": 8471,
+   "put_vol": 4980,
+   "call_oi": 132711,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-03-19",
    "atm_iv": 55.1,
-   "call_vol": 11072,
-   "put_vol": 8557,
-   "call_oi": 152304
+   "call_vol": 11495,
+   "put_vol": 6026,
+   "call_oi": 152304,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-04-16",
    "atm_iv": 54.8,
-   "call_vol": 5723,
-   "put_vol": 3698,
-   "call_oi": 59657
+   "call_vol": 4405,
+   "put_vol": 3208,
+   "call_oi": 59657,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-05-21",
    "atm_iv": 55.4,
-   "call_vol": 1945,
-   "put_vol": 1677,
-   "call_oi": 17235
+   "call_vol": 1654,
+   "put_vol": 1751,
+   "call_oi": 17235,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-06-17",
    "atm_iv": 53.9,
-   "call_vol": 10639,
-   "put_vol": 5346,
-   "call_oi": 358049
+   "call_vol": 5167,
+   "put_vol": 4500,
+   "call_oi": 358044,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-09-17",
    "atm_iv": 55.2,
-   "call_vol": 6024,
-   "put_vol": 1174,
-   "call_oi": 66647
+   "call_vol": 2641,
+   "put_vol": 1857,
+   "call_oi": 66647,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2027-12-17",
    "atm_iv": 55.6,
-   "call_vol": 3982,
-   "put_vol": 2544,
-   "call_oi": 242272
+   "call_vol": 3465,
+   "put_vol": 1998,
+   "call_oi": 242272,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2028-01-21",
    "atm_iv": 55.5,
-   "call_vol": 8681,
-   "put_vol": 4823,
-   "call_oi": 177222
+   "call_vol": 5294,
+   "put_vol": 3600,
+   "call_oi": 177222,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2028-06-16",
    "atm_iv": 56.2,
-   "call_vol": 2279,
-   "put_vol": 2316,
-   "call_oi": 93351
+   "call_vol": 3611,
+   "put_vol": 2373,
+   "call_oi": 93351,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2028-12-15",
    "atm_iv": 56.9,
-   "call_vol": 3440,
-   "put_vol": 3104,
-   "call_oi": 222344
+   "call_vol": 5494,
+   "put_vol": 2396,
+   "call_oi": 222344,
+   "iv_note": "feed empty (off-hours); last good"
   },
   {
    "expiry": "2029-01-19",
    "atm_iv": 58.2,
-   "call_vol": 2962,
-   "put_vol": 1851,
-   "call_oi": 29866
+   "call_vol": 5129,
+   "put_vol": 3155,
+   "call_oi": 29866,
+   "iv_note": "feed empty (off-hours); last good"
   }
  ],
- "options_as_of": "2026-12-10 08:23 ET",
+ "options_as_of": "2026-12-11 06:18 ET",
  "edgar": {
   "TSLA": [
    {
@@ -514,7 +556,7 @@
    }
   ]
  },
- "edgar_as_of": "2026-12-10 08:23 ET",
+ "edgar_as_of": "2026-12-11 06:18 ET",
  "errors": [
   "2026-10-14 23:00 ET fetch_options: No module named 'yfinance'",
   "2026-10-15 08:24 ET fetch_options: No module named 'yfinance'",
@@ -537,19 +579,8 @@
   }
  },
  "fcc": {
-  "as_of": "2026-12-10 08:23 ET",
+  "as_of": "2026-12-11 06:18 ET",
   "filings": [
-   {
-    "date": "2026-12-09",
-    "proceedings": [
-     "26-313"
-    ],
-    "filers": [
-     "Space Exploration, Technologies Corp."
-    ],
-    "type": "OPPOSITION",
-    "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
-   },
    {
     "date": "2026-12-09",
     "proceedings": [
@@ -560,12 +591,23 @@
     ],
     "type": "REPLY TO COMMENTS",
     "url": "https://www.fcc.gov/ecfs/document/26110086891/1"
+   },
+   {
+    "date": "2026-12-09",
+    "proceedings": [
+     "26-313"
+    ],
+    "filers": [
+     "Space Exploration, Technologies Corp."
+    ],
+    "type": "OPPOSITION",
+    "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
    }
   ],
   "note": "The SpaceX-Grain transfer applications were filed Oct 9 (ULS 0012212612 lead) and ask for expedited consent. On Nov 10, 2026 the FCC Wireless Bureau accepted them for filing in WT Docket 26-313 (Public Notice DA 26-1218): petitions/comments due Dec 1, oppositions Dec 8, so a grant is unlikely before mid-December. The earlier T-Mobile to Grain proceeding was WT 25-178. The FCC's informal goal is 180 days for transaction review (general practice)."
  },
  "grain_check": {
-  "as_of": "2026-12-10 08:23 ET",
+  "as_of": "2026-12-11 06:18 ET",
   "approval_hits": [
    {
     "type": "news",
@@ -576,16 +618,11 @@
     "type": "news",
     "title": "FCC accepts SpaceX's 800 MHz filing but has not approved the deal yet - Pasquale Pillitteri",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHVOMlAwdXllYXJRTE5CRkQ5TmR3RkJHb3ppYlFqeXNkX0pWVXZMYlFIU1hEZGRiSXE3d2pPTnBtVjZhTldUeDVfbjFxRDhZWWtJSDFoX3BkZmNtYzdudGpLc0k0UlNtc2tHMnlMeldaNU44Zi1ZdlJNOE4tRFVvS2tUcjhJblNYLUwwWlh4dS1TRklF?oc=5"
-   },
-   {
-    "type": "news",
-    "title": "SpaceX gains FCC approval for 15,000-satellite constellation and agrees to acquire 800 MHz spectrum - Digg",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBoTG4yYXgwUEoycTVkQVRCVnl4cXk5aFhfckdIZXRta1lhWnFqUGpMMDhBUU50amlvVkNGc25xUWpEQ2ZK?oc=5"
    }
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-10 08:23 ET",
+  "as_of": "2026-12-11 06:18 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -607,46 +644,46 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.014,
+    "yes": 0.0135,
     "closed": false,
-    "volume": 836588.7233469998,
-    "volume_24h": 13088.711683,
+    "volume": 863657.400854,
+    "volume_24h": 27392.805602999997,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.09,
+    "yes": 0.07,
     "closed": false,
-    "volume": 171727.85802499996,
-    "volume_24h": 8717.109193,
+    "volume": 174946.991645,
+    "volume_24h": 3859.280574,
     "end": "2027-02-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-    "yes": 0.235,
+    "yes": 0.165,
     "closed": false,
-    "volume": 150811.66901800002,
-    "volume_24h": 10610.628679,
+    "volume": 155337.266743,
+    "volume_24h": 4528.0977250000005,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.46,
+    "yes": 0.48,
     "closed": false,
-    "volume": 170294.695802,
-    "volume_24h": 668.8394639999999,
+    "volume": 170689.431584,
+    "volume_24h": 446.776599,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.595,
+    "yes": 0.665,
     "closed": false,
-    "volume": 245274.80963,
-    "volume_24h": 1084.385726,
+    "volume": 246903.314576,
+    "volume_24h": 1628.504946,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -683,17 +720,16 @@
  "guard": {
   "last_good": {
    "TSLA": {
-    "price": 349.02,
-    "time": "2026-12-09 16:00 ET"
+    "price": 347.87,
+    "time": "2026-12-10 16:00 ET"
    },
    "SPCX": {
-    "price": 137.98,
-    "time": "2026-12-09 16:00 ET"
+    "price": 139.22,
+    "time": "2026-12-10 16:00 ET"
    }
   },
   "closes": {
    "TSLA": {
-    "2026-11-23": 385.46,
     "2026-11-24": 384.68,
     "2026-11-25": 380.14,
     "2026-11-27": 400.0,
@@ -704,10 +740,10 @@
     "2026-12-04": 410.65,
     "2026-12-07": 368.12,
     "2026-12-08": 364.7,
-    "2026-12-09": 349.02
+    "2026-12-09": 349.02,
+    "2026-12-10": 347.87
    },
    "SPCX": {
-    "2026-11-23": 133.35,
     "2026-11-24": 125.81,
     "2026-11-25": 127.44,
     "2026-11-27": 133.59,
@@ -718,7 +754,8 @@
     "2026-12-04": 132.01,
     "2026-12-07": 128.2,
     "2026-12-08": 135.12,
-    "2026-12-09": 137.98
+    "2026-12-09": 137.98,
+    "2026-12-10": 139.22
    }
   },
   "pending": {
@@ -732,10 +769,6 @@
    },
    "iv:2026-11-30": {
     "v": 69.9,
-    "n": 2
-   },
-   "iv:2026-12-16": {
-    "v": 337.2,
     "n": 2
    }
   },
@@ -813,8 +846,8 @@
     "as_of": "2026-12-10 08:23 ET"
    },
    "2026-12-16": {
-    "iv": 293.3,
-    "as_of": "2026-12-09 14:06 ET"
+    "iv": 368.2,
+    "as_of": "2026-12-11 06:18 ET"
    },
    "2027-01-22": {
     "iv": 53.4,
@@ -822,13 +855,6 @@
    }
   },
   "log": [
-   {
-    "at": "2026-11-30 08:25 ET",
-    "key": "iv:2026-12-09",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-09 = 93.0 (+65% vs last good 56.2); kept last good 56.2"
-   },
    {
     "at": "2026-11-30 08:25 ET",
     "key": "iv:2026-12-11",
@@ -1101,6 +1127,13 @@
     "level": "warn",
     "review": true,
     "msg": "ATM IV for 2026-12-16 = 337.2 (outside 15-250); kept last good 293.3"
+   },
+   {
+    "at": "2026-12-11 06:18 ET",
+    "key": "iv:2026-12-16",
+    "level": "warn",
+    "review": true,
+    "msg": "IV 2026-12-16 368.2 confirmed on 3 runs in a row (outside 15-250); accepted"
    }
   ]
  }
