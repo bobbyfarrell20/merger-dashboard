@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-11",
-   "odds_note": "Merger letter by Jun 30, 2027: -0.1 pts (filings/news +0.0, prediction markets -0.1, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "odds_note": "Merger letter by Jun 30, 2027: +1.0 pts (filings/news +0.0, prediction markets +1.1, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "00:36",
@@ -114,14 +114,32 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "10:04",
+     "title": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "options",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "19:09",
+     "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOamZ2MlA2MWg3dGxRTFJpV3p6YlNVNDRlODktVVhhTkdmcHJvLUlRM0NwREJZMHJPUVRLSWNxWURuOUw2WVlEOU1xOGFRU09TUXpsYjNfLWowNWJLNkpSVHQ5MkVfSEttV2NJVktKSWFqYzdkQVVob0pzYXZvUi1Jc2NxU2g3cll4UkZLcFduU0JydlhjUDE0UGVvV2JqTm1qVVBJZGRNM2pXbUxTaGo4WW9JQUwyYlFNMkdXalN5MnJZUXZPSUJacG5aQWtSZGYxdjRnNmQ3Z0Q4cG5kSWFZdlhUQU9Ma01qNDFxem91TWZ2cHlLMVFkajdoT2lDZ3dwcXJVa1RNSkFCbzNwd0QyWFVFc3BScXJvdVcxMHRIdGVDZTQ?oc=5",
+     "source": "TradingView",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
     "pp": {
-     "total": -0.11,
+     "total": 1.03,
      "time": -0.02,
      "news": 0.0,
-     "markets": -0.09
+     "markets": 1.05
     }
    }
   },
