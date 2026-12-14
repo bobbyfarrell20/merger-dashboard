@@ -2,6 +2,44 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-14",
+   "odds_note": "Merger letter by Jun 30, 2027: -5.4 pts (filings/news +0.0, prediction markets -5.3, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "08:08",
+     "title": "Goldman Sachs reiterates Buy on SpaceX stock, keeps $245 target By Investing.com - Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDZVN0ZFOHpJcUF1bmNDLTJ5NEhOSm05b1dlMWUzQTgzRUFteDd1SXZ4YUFmZ1NNWkc3bm1VandhLXFUY3gtc0hXaEdKQWczLU5kenJmZnRNcmJXODVseEc1M043aUJBcUhIaURpbXl3M3NVbk1oc21lUmZITjFrM3Vzem1xOEtza2JTakx2cVY4UHZPMGtWQzQxanloVXpiQmRtZFhLeTlPN2RBNDE2cTRXcFJ0VlBFNFItQ1YtZw?oc=5",
+     "source": "Investing.com UK",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": -5.36,
+     "time": -0.03,
+     "news": 0.0,
+     "markets": -5.33
+    }
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "odds_note": "",
+   "items": [
+    {
+     "time_et": "06:33",
+     "title": "$1,000 invested in SpaceX at IPO is now worth - Finbold",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlam5EcHVtd3hDbXBaZVl2M3NzS2V2YzRtYjB0M3ViWktPOXFub2tPVlU5UDVTTnN1d1phNG50YVBCOGxvdFY2aU1maUJLUTQxX09WSVN4ZC1FZ3gtTWFQelIxc1hSTHJNTG95LUFDRlJiZw?oc=5",
+     "source": "Finbold",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "odds_note": "",
    "items": [
@@ -54,6 +92,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "11:49",
+     "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakxQSk9fNGlnZW1WSW5DMHRQa294YXI3cW85ZWRwZFVvWE4yWGQ4ZDBvaUNvR25rMGhYOUlUcDVuZ1hsWllQTDBDRGZkc0VmNVZfZC1hWkQyZHhjM2h4c3VuenFLYl9LcnNkN1hGRWJ5WjY3ZzBPNEo3WmJWajdjUVA5VG04a011aktuR2pKY2hMS1JNNXRIaV9QaUhUdU1zcU9SbTRYbjBiMFR6eW1JSHN5OHRHYk9HczhfZEFHT0VMRE0?oc=5",
+     "source": "The Motley Fool",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ]
   },
