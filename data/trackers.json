@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-12 15:19 ET",
-  "last_ok": "2026-12-12 15:19 ET",
+  "as_of": "2026-12-13 19:31 ET",
+  "last_ok": "2026-12-13 19:31 ET",
   "error": null
  },
  "starship": {
@@ -26,10 +26,10 @@
     "partial": []
    }
   },
-  "ok": true,
-  "as_of": "2026-12-12 15:19 ET",
+  "ok": false,
+  "as_of": "2026-12-13 19:31 ET",
   "last_ok": "2026-12-12 15:19 ET",
-  "error": null
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "grain": {
   "value": {
@@ -108,18 +108,6 @@
      "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
     },
     {
-     "id": "26110085715",
-     "date": "2026-12-02",
-     "type": "PETITION",
-     "filers": [
-      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
-    },
-    {
      "id": "26110085733",
      "date": "2026-12-02",
      "type": "OPPOSITION",
@@ -130,6 +118,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
+    },
+    {
+     "id": "26110085715",
+     "date": "2026-12-02",
+     "type": "PETITION",
+     "filers": [
+      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association and Serhiy Matviiuk"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110085715/1"
     }
    ],
    "seen_ids": [
@@ -156,8 +156,8 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-12 15:19 ET",
-  "last_ok": "2026-12-12 15:19 ET",
+  "as_of": "2026-12-13 19:31 ET",
+  "last_ok": "2026-12-13 19:31 ET",
   "error": null
  },
  "prices": {
@@ -218,8 +218,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-12 15:19 ET",
-  "last_ok": "2026-12-12 15:19 ET",
+  "as_of": "2026-12-13 19:31 ET",
+  "last_ok": "2026-12-13 19:31 ET",
   "error": null
  },
  "log": [
@@ -227,7 +227,8 @@
   "2026-11-09 16:21 ET grain: FAILED, kept last value (The read operation timed out)",
   "2026-11-15 03:43 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
-  "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
+  "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
+  "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
  "prices_written": "2026-12-11T23:55-05:00"
 }
