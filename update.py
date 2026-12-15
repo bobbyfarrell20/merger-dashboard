@@ -593,7 +593,7 @@ def main():
         cf = metrics(compute({**cfg, **prev["inputs"]}, today))
         drivers = drivers_diff(prev["inputs"], inp)
         for k, v in met.items():
-            if k in prev["metrics"]:
+            if k in prev["metrics"] and k in cf:
                 split[k] = {"total": round((v - prev["metrics"][k]) * 100, 2), "time": round((cf[k] - prev["metrics"][k]) * 100, 2),
                             "news": round((v - cf[k]) * 100, 2)}
     pps = None
