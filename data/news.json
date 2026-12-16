@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-16",
+   "odds_note": "Merger letter by Jun 30, 2027: -2.5 pts (filings/news +0.0, prediction markets -2.5, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": -2.48,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -2.46
+    }
+   }
+  },
+  {
    "date": "2026-12-15",
    "odds_note": "Merger letter by Jun 30, 2027: -2.2 pts (filings/news +0.0, prediction markets -2.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -54,6 +67,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "08:41",
+     "title": "SpaceX: Thinking Of Getting Tesla On The Cheap Is Insane (NASDAQ:SPCX) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmlkSEJSaVljNE5XQThxdTNZblI1RUN2UXFHWTBNdk1TNnI2Q1F4dUhzTTVZdzZWc2xUYXFkeExMTVFfUWlYUFFjN29jd2VPZkoxZjlWMjNMMXZmb1VRNmhWa0RsRjB1ekx3NXpQX0lJY1BVUVlCblBvN2pOemxxQm0ta1pZMXdsZ1ZVWGJtbjVuZXdpWm1Qell2OFM?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
@@ -106,6 +128,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "23:54",
+     "title": "\u2018Never Happened Before\u2019: Elon Musk Reacts as NASA Commander Barry \u2018Butch\u2019 Wilmore Recalls Boeing Starliner\u2019s Terrifying Thruster Failure - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQaGUxRnZlYWJCbnJIQWw2VU9nYndIMkoyUEtfRnBzamFzbDhrbDlfbzZSd05ROW00NjIwSHlJY0poNXJBX1dxd3U1N1VaSENobm9weTZGNEJnaVN5RFJJTTdoTGlkYURpYU1WaEl3WVNTcm5Ed0hiaWZfVVVPelRfRGxSQVVtVy04OGlWQ0Vwb2pIOUVjLXZtZGNuZHJDWWNzbldaVDhsSEpPT2RpZVhHNktjQUwzWVdoTEQ4cmhnTVZVbEJjaUNqcGlvQWpVVmlaWlVrMFZ1bEdqWkxOVkpvdFNrck1PckxoVlltZFRudmhGTzhfRGFlMXRETWFFenJTZ2wwRjlZVC1fLTZhTU1aeS1PVWg5QQ?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
