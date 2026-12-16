@@ -1,6 +1,6 @@
 {
- "morning_run": "2026-12-14",
- "generated": "2026-12-16 01:16 ET",
+ "morning_run": "2026-12-16",
+ "generated": "2026-12-16 08:32 ET",
  "today": "2026-12-16",
  "window": {
   "start": "2026-10-14",
@@ -153,7 +153,7 @@
   "collar_note": "An all-stock deal at a fixed ratio leaves Tesla holders exposed if SPCX falls before the vote. To win an independent Tesla vote it likely needs downside protection (a collar or price floor). SpaceX holders would resist, because it shifts value to Tesla holders if SPCX drops. This is general M&A practice, not deal-specific.",
   "reverse_note": "Reverse case: Tesla acquires SpaceX. Tesla has one class of stock, so Musk's dual-class control would end. Shown for completeness; low probability.",
   "spcx_shares_src": "config (10-Q cover + Cursor shares)",
-  "prices_as_of": "last trade 2026-12-15 16:00 ET, fetched 2026-12-16 01:16 ET"
+  "prices_as_of": "last trade 2026-12-15 16:00 ET, fetched 2026-12-16 08:32 ET"
  },
  "blank_reasons": [
   {
@@ -177,7 +177,7 @@
    "label": "Merger process under way (committee or advisers working quietly)",
    "p": 0.08471762076096143,
    "src": null,
-   "note": "No committee, bank or law firm disclosed as of 2026-12-16 01:16 ET (EDGAR and news watcher).",
+   "note": "No committee, bank or law firm disclosed as of 2026-12-16 08:32 ET (EDGAR and news watcher).",
    "merger": true
   },
   {
@@ -185,7 +185,7 @@
    "label": "New comp/governance item being prepared",
    "p": 0.06922158503390698,
    "src": null,
-   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-16 01:16 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
+   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-16 08:32 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
    "merger": false
   },
   {
@@ -193,7 +193,7 @@
    "label": "Pairing with a product date (Roadster Oct 15, Optimus Gen 3)",
    "p": 0.062340969595114384,
    "src": null,
-   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-16 01:16 ET (news watcher).",
+   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-16 08:32 ET (news watcher).",
    "merger": false
   },
   {
@@ -216,7 +216,7 @@
  "leak_logodds": 0.0,
  "weeks_blank": 12,
  "fcc": {
-  "as_of": "2026-12-16 01:16 ET",
+  "as_of": "2026-12-16 08:32 ET",
   "filings": [
    {
     "date": "2026-12-09",
@@ -334,7 +334,7 @@
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-16 01:16 ET",
+  "as_of": "2026-12-16 08:32 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -356,46 +356,46 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.0105,
+    "yes": 0.0095,
     "closed": false,
-    "volume": 930825.997228,
-    "volume_24h": 17805.183111,
+    "volume": 931000.243227,
+    "volume_24h": 8428.404571,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.0395,
+    "yes": 0.0445,
     "closed": false,
     "volume": 197059.245867,
-    "volume_24h": 383.89,
+    "volume_24h": 85.34,
     "end": "2027-02-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-    "yes": 0.09,
+    "yes": 0.085,
     "closed": false,
-    "volume": 184635.514762,
-    "volume_24h": 281.808182,
+    "volume": 185125.004762,
+    "volume_24h": 489.49,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.315,
+    "yes": 0.285,
     "closed": false,
     "volume": 173580.563056,
-    "volume_24h": 202.826843,
+    "volume_24h": 66.475491,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.555,
+    "yes": 0.505,
     "closed": false,
-    "volume": 258610.889046,
-    "volume_24h": 1181.515017,
+    "volume": 258911.13156,
+    "volume_24h": 1456.416151,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -738,9 +738,9 @@
  },
  "pp": {
   "by": "2027-06-30",
-  "market_depth": 32321.804056499997,
+  "market_depth": 33638.886309999994,
   "data_issues": [
-   "Polymarket: announced by June 30, 2027: last quote 13h old"
+   "Polymarket: announced by June 30, 2027: last quote 20h old"
   ],
   "model_version": "2026-12-09 talks ended v1",
   "headline": {
@@ -1995,7 +1995,7 @@
    {
     "date": "2026-12-18",
     "listed": true,
-    "iv": 55.2,
+    "iv": 73.1,
     "rules": 0.0013983659095514103,
     "market": 0.005,
     "blend": 0.003307231977489163
@@ -2003,7 +2003,7 @@
    {
     "date": "2027-01-15",
     "listed": true,
-    "iv": 50.5,
+    "iv": 55.1,
     "rules": 0.011330503714774672,
     "market": 0.04303267326732673,
     "blend": 0.028132653577627263
@@ -2011,7 +2011,7 @@
    {
     "date": "2027-02-19",
     "listed": true,
-    "iv": 53.0,
+    "iv": 56.7,
     "rules": 0.023517979549344998,
     "market": 0.0896722668275231,
     "blend": 0.05857975180677939
@@ -2019,7 +2019,7 @@
    {
     "date": "2027-03-19",
     "listed": true,
-    "iv": 52.5,
+    "iv": 55.4,
     "rules": 0.032723672196336276,
     "market": 0.1627798861480076,
     "blend": 0.10165346559072208
@@ -2027,7 +2027,7 @@
    {
     "date": "2027-04-16",
     "listed": true,
-    "iv": 52.5,
+    "iv": 54.9,
     "rules": 0.041811857599768895,
     "market": 0.23233333333333334,
     "blend": 0.14278823973855806
@@ -2035,7 +2035,7 @@
    {
     "date": "2027-05-21",
     "listed": true,
-    "iv": 53.5,
+    "iv": 56.1,
     "rules": 0.053441390734011676,
     "market": 0.2906306457009033,
     "blend": 0.17915169586646426
@@ -2043,7 +2043,7 @@
    {
     "date": "2027-06-17",
     "listed": true,
-    "iv": 53.2,
+    "iv": 55.0,
     "rules": 0.06239037196379767,
     "market": 0.32358433303063616,
     "blend": 0.20082317132922206
@@ -2314,7 +2314,7 @@
     "vol24": 17805.183111,
     "ch24": -0.29999999999999993,
     "ch7": -1.7000000000000002,
-    "ch72": -0.35,
+    "ch72": -0.5499999999999999,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.034,
@@ -2455,7 +2455,7 @@
     "vol24": 383.89,
     "ch24": -2.5500000000000003,
     "ch7": -5.55,
-    "ch72": -2.05,
+    "ch72": -2.5500000000000003,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.115,
@@ -2502,7 +2502,7 @@
     "vol24": 724.4,
     "ch24": -1.9999999999999991,
     "ch7": -7.999999999999999,
-    "ch72": -1.0000000000000009,
+    "ch72": -3.0,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.255,
@@ -2549,7 +2549,7 @@
     "vol24": 281.808182,
     "ch24": -2.500000000000001,
     "ch7": -11.000000000000002,
-    "ch72": -1.5,
+    "ch72": -2.500000000000001,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.225,
@@ -2643,7 +2643,7 @@
     "vol24": 1272.39,
     "ch24": -11.5,
     "ch7": -10.499999999999998,
-    "ch72": -10.999999999999998,
+    "ch72": -12.5,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.405,
@@ -2690,7 +2690,7 @@
     "vol24": 959.266843,
     "ch24": -7.000000000000001,
     "ch7": -2.500000000000002,
-    "ch72": -10.999999999999998,
+    "ch72": -2.0000000000000018,
     "as_of": "2026-12-15T12:40-05:00",
     "spark": [
      0.51,
@@ -2711,7 +2711,7 @@
     ],
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
     "expired": false,
-    "stale": "last quote 13h old",
+    "stale": "last quote 20h old",
     "q": 0.164,
     "ref": 0.38,
     "k": 1.0,
@@ -2734,7 +2734,7 @@
     "vol24": 683.54,
     "ch24": -3.0000000000000027,
     "ch7": -2.0000000000000018,
-    "ch72": -6.500000000000005,
+    "ch72": -5.000000000000004,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.67,
@@ -2781,7 +2781,7 @@
     "vol24": 1181.515017,
     "ch24": -5.999999999999995,
     "ch7": 1.0000000000000009,
-    "ch72": -7.499999999999996,
+    "ch72": -6.999999999999995,
     "as_of": "2026-12-16T01:15-05:00",
     "spark": [
      0.645,
@@ -26511,11 +26511,11 @@
  "data_guard": {
   "warnings": [
    {
-    "at": "2026-12-16 01:16 ET",
+    "at": "2026-12-16 08:32 ET",
     "key": "markets:stale",
     "level": "warn",
     "review": false,
-    "msg": "Polymarket: announced by June 30, 2027: last quote 13h old"
+    "msg": "Polymarket: announced by June 30, 2027: last quote 20h old"
    }
   ],
   "recent": [

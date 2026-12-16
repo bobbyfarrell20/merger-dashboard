@@ -4,7 +4,27 @@
   {
    "date": "2026-12-16",
    "odds_note": "Merger letter by Jun 30, 2027: -2.5 pts (filings/news +0.0, prediction markets -2.5, time -0.0). No new filing or news, so only the markets and time moved it.",
-   "items": [],
+   "items": [
+    {
+     "time_et": "01:58",
+     "title": "SpaceX Confirms Fire at Starbase Test Site, Says Incident Was \u2018Unrelated\u2019 to Starship - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWpsQzBUQktiMERieWZrN18zOVFPNE0wQ1pqVWRWcWM5RGpac29jejBHYjZ3SW1RN3RiVTFwaHA1V1YwaWx2SEF5cFE3blk2d3pOMkhZelFCVDdsQmVBcnZYSmdic2E5ZFdwQkU4OGhuRlpaMXBaMUViNk54dmVIUmtILVg2bm9LTHpGZXVvRjYzNWVuZVA2OU16RTJTZGlidDlNUG84NXIzTVBpYWlVVUVNYzJUSG82ZldvYXpVbG5NZ1ZBUXJwUHZyX0pEbHdkVFhDVw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "08:32",
+     "title": "Polymarket: announced by June 30, 2027: 45.0% -> 28.5% (-16.5 pts in 61.0h)",
+     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
+     "source": "Polymarket",
+     "factor": "markets",
+     "effect": "prediction-market move; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ],
    "split": {
     "pp": {
      "total": -2.48,
