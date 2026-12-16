@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-16 01:15 ET",
-  "last_ok": "2026-12-16 01:15 ET",
+  "as_of": "2026-12-16 15:11 ET",
+  "last_ok": "2026-12-16 15:11 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,38 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-16 01:15 ET",
-  "last_ok": "2026-12-16 01:15 ET",
+  "as_of": "2026-12-16 15:11 ET",
+  "last_ok": "2026-12-16 15:11 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110087208",
+     "date": "2026-12-16",
+     "type": "DECISION",
+     "filers": [
+      "R. Neil Johnston MD"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087208/1"
+    },
+    {
+     "id": "26110087213",
+     "date": "2026-12-16",
+     "type": "REPLY",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087213/1"
+    },
     {
      "id": "26110087077",
      "date": "2026-12-14",
@@ -106,30 +130,6 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
-    },
-    {
-     "id": "26110085698",
-     "date": "2026-12-02",
-     "type": "COMMENT",
-     "filers": [
-      "AT&T"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085698/1"
-    },
-    {
-     "id": "26110085733",
-     "date": "2026-12-02",
-     "type": "OPPOSITION",
-     "filers": [
-      "William G Malone"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110085733/1"
     }
    ],
    "seen_ids": [
@@ -153,36 +153,38 @@
     "26110086891",
     "26110086900",
     "26110087025",
-    "26110087077"
+    "26110087077",
+    "26110087208",
+    "26110087213"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-16 01:15 ET",
-  "last_ok": "2026-12-16 01:15 ET",
+  "as_of": "2026-12-16 15:11 ET",
+  "last_ok": "2026-12-16 15:11 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 366.18,
-    "prev_close": 362.57,
-    "as_of": "2026-12-15 16:00 ET"
+    "price": 367.51,
+    "prev_close": 366.18,
+    "as_of": "2026-12-16 15:11 ET"
    },
    "SPCX": {
-    "price": 149.25,
-    "prev_close": 146.95,
-    "as_of": "2026-12-15 16:00 ET"
+    "price": 147.84,
+    "prev_close": 149.25,
+    "as_of": "2026-12-16 15:11 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 366.18,
-      "time": "2026-12-15 16:00 ET"
+      "price": 367.51,
+      "time": "2026-12-16 15:11 ET"
      },
      "SPCX": {
-      "price": 149.25,
-      "time": "2026-12-15 16:00 ET"
+      "price": 147.84,
+      "time": "2026-12-16 15:11 ET"
      }
     },
     "closes": {
@@ -219,8 +221,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-16 01:15 ET",
-  "last_ok": "2026-12-16 01:15 ET",
+  "as_of": "2026-12-16 15:11 ET",
+  "last_ok": "2026-12-16 15:11 ET",
   "error": null
  },
  "log": [
@@ -231,5 +233,5 @@
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-16T01:15-05:00"
+ "prices_written": "2026-12-16T15:11-05:00"
 }
