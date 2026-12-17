@@ -27586,7 +27586,7 @@
  {
   "v": 2,
   "date": "2026-12-16",
-  "as_of": "2026-12-16 15:11 ET",
+  "as_of": "2026-12-16 20:26 ET",
   "metrics": {
    "end_A": 0.0,
    "end_B": 1.0,
@@ -28041,11 +28041,11 @@
    }
   },
   "pp": {
-   "blend": 0.19499794525825537,
+   "blend": 0.2017629452582554,
    "rules": 0.0666621005739008,
-   "market": 0.3,
+   "market": 0.3123,
    "w": 0.55,
-   "near": 0.00997733587328643,
+   "near": 0.010229565318453926,
    "inputs": {
     "_doc": "Overrides post_proxy while state is terminated (talks ended Dec 7, 2026). Rules model = small restart probability: 7% unconditional from Dec 7, 2026 to Jun 30, 2027 (about 1% of it in Dec 2026, so the Dec 31 rules number is ~1%). Judgment, not data. Markets keep their liquidity-weighted blend (weight 30% to 60% by depth), so the dashboard number leans on them. Revisit if talks restart.",
     "start": "2026-12-07",
