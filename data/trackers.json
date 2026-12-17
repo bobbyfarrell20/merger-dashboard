@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-16 20:26 ET",
-  "last_ok": "2026-12-16 20:26 ET",
+  "as_of": "2026-12-17 12:08 ET",
+  "last_ok": "2026-12-17 12:08 ET",
   "error": null
  },
  "starship": {
@@ -27,26 +27,14 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-16 20:26 ET",
-  "last_ok": "2026-12-16 20:26 ET",
+  "as_of": "2026-12-17 12:08 ET",
+  "last_ok": "2026-12-17 12:08 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
-    {
-     "id": "26110087213",
-     "date": "2026-12-16",
-     "type": "REPLY",
-     "filers": [
-      "William G. Malone"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110087213/1"
-    },
     {
      "id": "26110087208",
      "date": "2026-12-16",
@@ -58,6 +46,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110087208/1"
+    },
+    {
+     "id": "26110087213",
+     "date": "2026-12-16",
+     "type": "REPLY",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087213/1"
     },
     {
      "id": "26110087077",
@@ -159,32 +159,32 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-16 20:26 ET",
-  "last_ok": "2026-12-16 20:26 ET",
+  "as_of": "2026-12-17 12:08 ET",
+  "last_ok": "2026-12-17 12:08 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 363.56,
-    "prev_close": 366.18,
-    "as_of": "2026-12-16 16:00 ET"
+    "price": 376.769,
+    "prev_close": 363.56,
+    "as_of": "2026-12-17 12:08 ET"
    },
    "SPCX": {
-    "price": 147.21,
-    "prev_close": 149.25,
-    "as_of": "2026-12-16 16:00 ET"
+    "price": 149.98,
+    "prev_close": 147.21,
+    "as_of": "2026-12-17 12:07 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 363.56,
-      "time": "2026-12-16 16:00 ET"
+      "price": 376.769,
+      "time": "2026-12-17 12:08 ET"
      },
      "SPCX": {
-      "price": 147.21,
-      "time": "2026-12-16 16:00 ET"
+      "price": 149.98,
+      "time": "2026-12-17 12:07 ET"
      }
     },
     "closes": {
@@ -221,8 +221,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-16 20:26 ET",
-  "last_ok": "2026-12-16 20:26 ET",
+  "as_of": "2026-12-17 12:08 ET",
+  "last_ok": "2026-12-17 12:08 ET",
   "error": null
  },
  "log": [
@@ -233,5 +233,5 @@
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-16T20:26-05:00"
+ "prices_written": "2026-12-17T12:08-05:00"
 }
