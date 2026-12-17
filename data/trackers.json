@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-17 12:08 ET",
-  "last_ok": "2026-12-17 12:08 ET",
+  "as_of": "2026-12-17 16:15 ET",
+  "last_ok": "2026-12-17 16:15 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,38 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-17 12:08 ET",
-  "last_ok": "2026-12-17 12:08 ET",
+  "as_of": "2026-12-17 16:15 ET",
+  "last_ok": "2026-12-17 16:15 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110087317",
+     "date": "2026-12-17",
+     "type": "SUPPLEMENT",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087317/1"
+    },
+    {
+     "id": "26110087318",
+     "date": "2026-12-17",
+     "type": "SUPPLEMENT",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087318/1"
+    },
     {
      "id": "26110087208",
      "date": "2026-12-16",
@@ -106,30 +130,6 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
-    },
-    {
-     "id": "26110086807",
-     "date": "2026-12-07",
-     "type": "COMMENT",
-     "filers": [
-      "Bobbi Jo Denny"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": null
-    },
-    {
-     "id": "26110086811",
-     "date": "2026-12-07",
-     "type": "NOTICE OF EXPARTE",
-     "filers": [
-      "SignalLink Protocol LLC"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110086811/1"
     }
    ],
    "seen_ids": [
@@ -155,41 +155,42 @@
     "26110087025",
     "26110087077",
     "26110087208",
-    "26110087213"
+    "26110087213",
+    "26110087317",
+    "26110087318"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-17 12:08 ET",
-  "last_ok": "2026-12-17 12:08 ET",
+  "as_of": "2026-12-17 16:15 ET",
+  "last_ok": "2026-12-17 16:15 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 376.769,
+    "price": 376.03,
     "prev_close": 363.56,
-    "as_of": "2026-12-17 12:08 ET"
+    "as_of": "2026-12-17 16:00 ET"
    },
    "SPCX": {
-    "price": 149.98,
+    "price": 152.41,
     "prev_close": 147.21,
-    "as_of": "2026-12-17 12:07 ET"
+    "as_of": "2026-12-17 16:00 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 376.769,
-      "time": "2026-12-17 12:08 ET"
+      "price": 376.03,
+      "time": "2026-12-17 16:00 ET"
      },
      "SPCX": {
-      "price": 149.98,
-      "time": "2026-12-17 12:07 ET"
+      "price": 152.41,
+      "time": "2026-12-17 16:00 ET"
      }
     },
     "closes": {
      "TSLA": {
-      "2026-12-01": 424.46,
       "2026-12-02": 424.59,
       "2026-12-03": 424.76,
       "2026-12-04": 410.65,
@@ -200,10 +201,10 @@
       "2026-12-11": 349.17,
       "2026-12-14": 362.57,
       "2026-12-15": 366.18,
-      "2026-12-16": 363.56
+      "2026-12-16": 363.56,
+      "2026-12-17": 376.03
      },
      "SPCX": {
-      "2026-12-01": 137.5,
       "2026-12-02": 139.87,
       "2026-12-03": 138.74,
       "2026-12-04": 132.01,
@@ -214,15 +215,16 @@
       "2026-12-11": 144.76,
       "2026-12-14": 146.95,
       "2026-12-15": 149.25,
-      "2026-12-16": 147.21
+      "2026-12-16": 147.21,
+      "2026-12-17": 152.41
      }
     },
     "pending": {}
    }
   },
   "ok": true,
-  "as_of": "2026-12-17 12:08 ET",
-  "last_ok": "2026-12-17 12:08 ET",
+  "as_of": "2026-12-17 16:15 ET",
+  "last_ok": "2026-12-17 16:15 ET",
   "error": null
  },
  "log": [
@@ -233,5 +235,5 @@
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-17T12:08-05:00"
+ "prices_written": "2026-12-17T16:15-05:00"
 }
