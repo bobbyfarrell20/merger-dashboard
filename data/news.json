@@ -2,6 +2,29 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-17",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.9 pts (filings/news +0.0, prediction markets -0.9, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "05:28",
+     "title": "Cramer: SpaceX Holders Dodged a Tesla Deal at $1.5T - shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTjN4ZWloMnkzR1pZQWhfby05M29xWC1DXzZiZFJCMlJZMWNpNldmVXg0VDFBNFl4enFrbXdHZS1iTExOUklOY2c5ZGd4bWVOWVJxa19wQ0FqVnhLYWNIel9mMmswS2JrbXZEV0xyZ21GS2tRWGVRdGZVdjJ5dHhNYkpMLWY2UlNmYTNiMlJrc2ZFQXVUSkpSbkpTZUVTdEFKeUE?oc=5",
+     "source": "shattered.io",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": -0.93,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -0.91
+    }
+   }
+  },
+  {
    "date": "2026-12-16",
    "odds_note": "Merger letter by Jun 30, 2027: -3.4 pts (filings/news +0.0, prediction markets -3.4, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -50,6 +73,33 @@
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOa0JfSHpBWUxpZ093QmRLWC1FLXduOWFjdUtsT2VHMjFOQnVvbjRSeHhvWEJqR01OdW5iZXQ1YVpEYldCYU1uMTZibzRwcG00bGE1U0E5LWZKd0hVQmd1OVViUVBpdU9LdGNiM083cWc3RlpPR09xbHBkaFJQbnE3ZjNCel9LUkI0NUduaFVjNWdsX3otUkFyYVc3Q3VyamdHSHlobVpMLUhnQVNqRG52YU5TM0gtR0hHSUlDNzlQVUhwbnRCRDdUTk5vdjdzZ0o5SGRvczFGYXZZNlNGMFFaR2xJcC14eDV2Mm5fRFZzWi1XcXItdWdnVWwzMkJRZXJ0dG5Rb2stb2d1MHB6VjBjV3ZBMlc?oc=5",
      "source": "24/7 Wall St.",
      "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "22:24",
+     "title": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOODVCTEtOa0k1cEFNQXZXU1dZb2gteGlESFNRQ2FqazRVX0xtTzRWbE1USHF0WjdRNi1tanUyQVJSZGFxNGt0Qlhya0N1UFd2dGhHZHdVdl9YY0JpVmRXZDQ1OHd5Y1I2Y0NwRjJwZUE5eTJPa2VBY1k5YkNjd2ZJeFphRERvMlZidjFJdlVRUTVIU0FidElDWEFWZ1RzR0VMSGFocW5GNkh0c3pXMFlObGd0WXg5Ql9kdWE1bTJDWHFKMlRlTDFaZDFsNXRDU09TU0JDcUw2ZTE4eTRZaEFDQUNXamdONXhBRXZYUGJEVkhDS1l4b1JuX2NHYlJfRjdxNkpZUHFtZzIxVHBtZFpURHhyX3pfRzJjWlM2MVIyajdrNHVwaktj?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "16:49",
+     "title": "SpaceX AI Chip With Broadcom Targets 2028 to Cut Nvidia Reliance, Reuters Reports - FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SdmdKck9SSE82X1ZIQlpPY3Zja1hmSzV0NWNDMlhSQUF6MGRuZ0lzdmdQVWZPVGxIZjN0RU5pb0ZmNV9KSXE5VFZmQjJoQXdFdDdBRk41LWNWZ2U3eVNQNnlCcFc0WldnNFhVcmE4NlZYQQ?oc=5",
+     "source": "FinanceFeeds",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "17:54",
+     "title": "Tesla Organizational Structure 2026: How It Works - FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwSnR5RW5UX0xuWnlTYVpWeE5MclNxcE54S3RZLV96ZWxnRU1tSmY1cnAxMXRjSDdoMlVISzR0OEQ1TmpCcHpmN1l6Z3djei1vYkRQX25nS0M5YzFndWFUUjc1NUpFZw?oc=5",
+     "source": "FourWeekMBA",
+     "factor": "news",
      "effect": "auto-tagged; review",
      "auto": true
     }
