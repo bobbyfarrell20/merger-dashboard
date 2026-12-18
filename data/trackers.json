@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-18 11:39 ET",
-  "last_ok": "2026-12-18 11:39 ET",
+  "as_of": "2026-12-18 15:51 ET",
+  "last_ok": "2026-12-18 15:51 ET",
   "error": null
  },
  "starship": {
@@ -26,10 +26,10 @@
     "partial": []
    }
   },
-  "ok": true,
-  "as_of": "2026-12-18 11:39 ET",
+  "ok": false,
+  "as_of": "2026-12-18 15:51 ET",
   "last_ok": "2026-12-18 11:39 ET",
-  "error": null
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
  },
  "grain": {
   "value": {
@@ -161,32 +161,32 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-18 11:39 ET",
-  "last_ok": "2026-12-18 11:39 ET",
+  "as_of": "2026-12-18 15:51 ET",
+  "last_ok": "2026-12-18 15:51 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 390.14,
+    "price": 389.46,
     "prev_close": 376.03,
-    "as_of": "2026-12-18 11:39 ET"
+    "as_of": "2026-12-18 15:51 ET"
    },
    "SPCX": {
-    "price": 151.29,
+    "price": 154.56,
     "prev_close": 152.41,
-    "as_of": "2026-12-18 11:39 ET"
+    "as_of": "2026-12-18 15:51 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 390.14,
-      "time": "2026-12-18 11:39 ET"
+      "price": 389.46,
+      "time": "2026-12-18 15:51 ET"
      },
      "SPCX": {
-      "price": 151.29,
-      "time": "2026-12-18 11:39 ET"
+      "price": 154.56,
+      "time": "2026-12-18 15:51 ET"
      }
     },
     "closes": {
@@ -223,8 +223,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-18 11:39 ET",
-  "last_ok": "2026-12-18 11:39 ET",
+  "as_of": "2026-12-18 15:51 ET",
+  "last_ok": "2026-12-18 15:51 ET",
   "error": null
  },
  "log": [
@@ -233,7 +233,8 @@
   "2026-11-15 03:43 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
-  "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
+  "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
+  "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-18T11:39-05:00"
+ "prices_written": "2026-12-18T15:51-05:00"
 }
