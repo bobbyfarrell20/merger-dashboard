@@ -2,6 +2,29 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-18",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.2 pts (filings/news +0.0, prediction markets -0.2, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "06:26",
+     "title": "SpaceX stock Buy rating reiterated by TD Cowen ahead of Starship Flight 16 - Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdW80VTVyRDVhUm1zVDNEaVBJZUJQMHhOUG5RR3M4cF9VbnNFWmVJY3o0TzhXUlR6Q0trNjVkRk9fdkV6ZENDTmY0V2V0bHRUaGVXcXhkX04tcUpHaXhzMWdIMEZ5U05nLXlLTVNFR042WFlLM0NQRFZodWRJYWt0UERZUS1XUHZzalhVQ0NOT25ITGdvOXRkSmNvUkpFcDFXWjV4a1I3SzVvdklBT1ZZd29HNTFZNDhmeVlyaXBBcnpFRlQtNlpURllDdmVkS1U?oc=5",
+     "source": "Investing.com",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": -0.21,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -0.19
+    }
+   }
+  },
+  {
    "date": "2026-12-17",
    "odds_note": "Merger letter by Jun 30, 2027: +1.3 pts (filings/news +0.0, prediction markets +1.3, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
