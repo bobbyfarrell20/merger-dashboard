@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-18 19:11 ET",
-  "last_ok": "2026-12-18 19:11 ET",
+  "as_of": "2026-12-21 15:07 ET",
+  "last_ok": "2026-12-21 15:07 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,26 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-18 19:11 ET",
-  "last_ok": "2026-12-18 19:11 ET",
+  "as_of": "2026-12-21 15:07 ET",
+  "last_ok": "2026-12-21 15:07 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110087418",
+     "date": "2026-12-21",
+     "type": "LETTER",
+     "filers": [
+      "Frequency Forward, Ukrainian Congress Committee of America, Inc., Ukrainian American Bar Association, Serhiy Matviiuk"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087418/1"
+    },
     {
      "id": "26110087317",
      "date": "2026-12-17",
@@ -118,18 +130,6 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110086891/1"
-    },
-    {
-     "id": "26110086900",
-     "date": "2026-12-09",
-     "type": "OPPOSITION",
-     "filers": [
-      "Space Exploration, Technologies Corp."
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
     }
    ],
    "seen_ids": [
@@ -157,36 +157,37 @@
     "26110087208",
     "26110087213",
     "26110087317",
-    "26110087318"
+    "26110087318",
+    "26110087418"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-18 19:11 ET",
-  "last_ok": "2026-12-18 19:11 ET",
+  "as_of": "2026-12-21 15:07 ET",
+  "last_ok": "2026-12-21 15:07 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 393.33,
-    "prev_close": 376.03,
-    "as_of": "2026-12-18 16:00 ET"
+    "price": 394.28,
+    "prev_close": 393.33,
+    "as_of": "2026-12-21 15:07 ET"
    },
    "SPCX": {
-    "price": 154.0,
-    "prev_close": 152.41,
-    "as_of": "2026-12-18 16:00 ET"
+    "price": 152.43,
+    "prev_close": 154.0,
+    "as_of": "2026-12-21 15:07 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 393.33,
-      "time": "2026-12-18 16:00 ET"
+      "price": 394.28,
+      "time": "2026-12-21 15:07 ET"
      },
      "SPCX": {
-      "price": 154.0,
-      "time": "2026-12-18 16:00 ET"
+      "price": 152.43,
+      "time": "2026-12-21 15:07 ET"
      }
     },
     "closes": {
@@ -223,8 +224,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-18 19:11 ET",
-  "last_ok": "2026-12-18 19:11 ET",
+  "as_of": "2026-12-21 15:07 ET",
+  "last_ok": "2026-12-21 15:07 ET",
   "error": null
  },
  "log": [
@@ -236,5 +237,5 @@
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-18T19:11-05:00"
+ "prices_written": "2026-12-21T15:07-05:00"
 }
