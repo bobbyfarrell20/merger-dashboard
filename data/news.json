@@ -2,6 +2,29 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-21",
+   "odds_note": "Merger letter by Jun 30, 2027: -3.5 pts (filings/news +0.0, prediction markets -3.4, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "05:00",
+     "title": "SpaceX Stock Before Starship Flight 16: Can SPCX Clear $158.39? - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTY0ay1NSk5XNy05d0FOYTVKNERsRWp2OXNKUlk5dEdvb3NlT3F6S0FVT3lWcFNiaGJ4a2xoaUE4TDFCR1kxalpEcUM0QlQwTTU2U3F3djN1SFdEUURIcFlLMGQzQWs5S1hYQ2kzRkFxWmxaZERBc0xTdGUtV2o4d1Z3bXZYS2tLVVlyRHh6Mi1LaWJ0aHVST0otYzZpNXUtaFVZUTVELVVhVVYxMWpPanhiNWJmZDViMGpOb3Jn?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": -3.46,
+     "time": -0.03,
+     "news": 0.0,
+     "markets": -3.42
+    }
+   }
+  },
+  {
    "date": "2026-12-20",
    "odds_note": "",
    "items": [
@@ -34,6 +57,24 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "07:17",
+     "title": "SpaceX: I Was Bullish, But I Underestimated The Opportunity (SPCX) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM2Q4eDVfaHhiZDQzaVdtRVdrRThET2FsTThMcWRJY1RyU1loRmo2RVJ6dVZFUm5FUW1admZPWGpZR0xmd1ZTWWVxTlY0OFlWTTVLaUlBQjNjSXNhNWVsVWFDQTFTNU4xbGpHcVRuYWVRN090SFZmVGI5UjVhRS1UWnNUcFJEY25PVV9KcHpGT2pPTmo1M0gzcXhmM1FZV3c?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "22:57",
+     "title": "SpaceX Postpones Starship Flight 16 After Launchpad Glitches, Elon Musk Says Ships Were \u2018Too Close to Flight Path\u2019 - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbmdla2Nldk9uNnBVMHpkOTBUZEdfZS1wSjgxN29vaHViRWpZeFR3VmRNcEVJU1ZDQVlvdlBzR0MtcXEzWFNfN21MbHpnTFJXa0NOUXVybmtuOG1zU09zVjZLcVZnWmlCVl9SQ2tmMmV2dnpNS3ZoNnU1c0FEWTZBV1g1MFRYOG5RbTNuUVFCNjdkQkZBRXY4SWlIbFc3Ym96RWk3eVhKam4yVVk4ZkhOQ2FvSzB0YURWTDhZVkh5Rm12UnU5ZWdkbE9hUDZQZk15d1FpYnE5OWZzeVVVTm5Ra3NTcVZCSEt3TkJyWUhRUXJ2THZBdDgtcmlZQQ?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ]
   },
