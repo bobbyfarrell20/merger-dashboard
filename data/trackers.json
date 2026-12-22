@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-21 15:07 ET",
-  "last_ok": "2026-12-21 15:07 ET",
+  "as_of": "2026-12-22 03:18 ET",
+  "last_ok": "2026-12-22 03:18 ET",
   "error": null
  },
  "starship": {
@@ -27,8 +27,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-21 15:07 ET",
-  "last_ok": "2026-12-21 15:07 ET",
+  "as_of": "2026-12-22 03:18 ET",
+  "last_ok": "2026-12-22 03:18 ET",
   "error": null
  },
  "grain": {
@@ -48,18 +48,6 @@
      "url": "https://www.fcc.gov/ecfs/document/26110087418/1"
     },
     {
-     "id": "26110087317",
-     "date": "2026-12-17",
-     "type": "SUPPLEMENT",
-     "filers": [
-      "William G. Malone"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110087317/1"
-    },
-    {
      "id": "26110087318",
      "date": "2026-12-17",
      "type": "SUPPLEMENT",
@@ -70,6 +58,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110087318/1"
+    },
+    {
+     "id": "26110087317",
+     "date": "2026-12-17",
+     "type": "SUPPLEMENT",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087317/1"
     },
     {
      "id": "26110087208",
@@ -120,16 +120,16 @@
      "url": "https://www.fcc.gov/ecfs/document/26110087025/1"
     },
     {
-     "id": "26110086891",
+     "id": "26110086900",
      "date": "2026-12-09",
-     "type": "REPLY TO COMMENTS",
+     "type": "OPPOSITION",
      "filers": [
-      "Grain Management, LLC"
+      "Space Exploration, Technologies Corp."
      ],
      "proceedings": [
       "26-313"
      ],
-     "url": "https://www.fcc.gov/ecfs/document/26110086891/1"
+     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
     }
    ],
    "seen_ids": [
@@ -162,37 +162,36 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-21 15:07 ET",
-  "last_ok": "2026-12-21 15:07 ET",
+  "as_of": "2026-12-22 03:18 ET",
+  "last_ok": "2026-12-22 03:18 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 394.28,
+    "price": 391.54,
     "prev_close": 393.33,
-    "as_of": "2026-12-21 15:07 ET"
+    "as_of": "2026-12-21 16:00 ET"
    },
    "SPCX": {
-    "price": 152.43,
+    "price": 151.77,
     "prev_close": 154.0,
-    "as_of": "2026-12-21 15:07 ET"
+    "as_of": "2026-12-21 16:00 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 394.28,
-      "time": "2026-12-21 15:07 ET"
+      "price": 391.54,
+      "time": "2026-12-21 16:00 ET"
      },
      "SPCX": {
-      "price": 152.43,
-      "time": "2026-12-21 15:07 ET"
+      "price": 151.77,
+      "time": "2026-12-21 16:00 ET"
      }
     },
     "closes": {
      "TSLA": {
-      "2026-12-03": 424.76,
       "2026-12-04": 410.65,
       "2026-12-07": 368.12,
       "2026-12-08": 364.7,
@@ -203,10 +202,10 @@
       "2026-12-15": 366.18,
       "2026-12-16": 363.56,
       "2026-12-17": 376.03,
-      "2026-12-18": 393.33
+      "2026-12-18": 393.33,
+      "2026-12-21": 391.54
      },
      "SPCX": {
-      "2026-12-03": 138.74,
       "2026-12-04": 132.01,
       "2026-12-07": 128.2,
       "2026-12-08": 135.12,
@@ -217,15 +216,16 @@
       "2026-12-15": 149.25,
       "2026-12-16": 147.21,
       "2026-12-17": 152.41,
-      "2026-12-18": 154.0
+      "2026-12-18": 154.0,
+      "2026-12-21": 151.77
      }
     },
     "pending": {}
    }
   },
   "ok": true,
-  "as_of": "2026-12-21 15:07 ET",
-  "last_ok": "2026-12-21 15:07 ET",
+  "as_of": "2026-12-22 03:18 ET",
+  "last_ok": "2026-12-22 03:18 ET",
   "error": null
  },
  "log": [
@@ -237,5 +237,5 @@
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-21T15:07-05:00"
+ "prices_written": "2026-12-22T03:18-05:00"
 }
