@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-22 03:18 ET",
-  "last_ok": "2026-12-22 03:18 ET",
+  "as_of": "2026-12-22 12:53 ET",
+  "last_ok": "2026-12-22 12:53 ET",
   "error": null
  },
  "starship": {
@@ -27,14 +27,26 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-22 03:18 ET",
-  "last_ok": "2026-12-22 03:18 ET",
+  "as_of": "2026-12-22 12:53 ET",
+  "last_ok": "2026-12-22 12:53 ET",
   "error": null
  },
  "grain": {
   "value": {
    "status": "pending",
    "filings": [
+    {
+     "id": "26110087443",
+     "date": "2026-12-22",
+     "type": "SUPPLEMENT",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087443/1"
+    },
     {
      "id": "26110087418",
      "date": "2026-12-21",
@@ -48,18 +60,6 @@
      "url": "https://www.fcc.gov/ecfs/document/26110087418/1"
     },
     {
-     "id": "26110087318",
-     "date": "2026-12-17",
-     "type": "SUPPLEMENT",
-     "filers": [
-      "William G. Malone"
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110087318/1"
-    },
-    {
      "id": "26110087317",
      "date": "2026-12-17",
      "type": "SUPPLEMENT",
@@ -70,6 +70,18 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110087317/1"
+    },
+    {
+     "id": "26110087318",
+     "date": "2026-12-17",
+     "type": "SUPPLEMENT",
+     "filers": [
+      "William G. Malone"
+     ],
+     "proceedings": [
+      "26-313"
+     ],
+     "url": "https://www.fcc.gov/ecfs/document/26110087318/1"
     },
     {
      "id": "26110087208",
@@ -118,18 +130,6 @@
       "26-313"
      ],
      "url": "https://www.fcc.gov/ecfs/document/26110087025/1"
-    },
-    {
-     "id": "26110086900",
-     "date": "2026-12-09",
-     "type": "OPPOSITION",
-     "filers": [
-      "Space Exploration, Technologies Corp."
-     ],
-     "proceedings": [
-      "26-313"
-     ],
-     "url": "https://www.fcc.gov/ecfs/document/26110086900/1"
     }
    ],
    "seen_ids": [
@@ -158,36 +158,37 @@
     "26110087213",
     "26110087317",
     "26110087318",
-    "26110087418"
+    "26110087418",
+    "26110087443"
    ]
   },
   "ok": true,
-  "as_of": "2026-12-22 03:18 ET",
-  "last_ok": "2026-12-22 03:18 ET",
+  "as_of": "2026-12-22 12:53 ET",
+  "last_ok": "2026-12-22 12:53 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 391.54,
-    "prev_close": 393.33,
-    "as_of": "2026-12-21 16:00 ET"
+    "price": 389.49,
+    "prev_close": 391.54,
+    "as_of": "2026-12-22 12:53 ET"
    },
    "SPCX": {
-    "price": 151.77,
-    "prev_close": 154.0,
-    "as_of": "2026-12-21 16:00 ET"
+    "price": 148.35,
+    "prev_close": 151.77,
+    "as_of": "2026-12-22 12:53 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 391.54,
-      "time": "2026-12-21 16:00 ET"
+      "price": 389.49,
+      "time": "2026-12-22 12:53 ET"
      },
      "SPCX": {
-      "price": 151.77,
-      "time": "2026-12-21 16:00 ET"
+      "price": 148.35,
+      "time": "2026-12-22 12:53 ET"
      }
     },
     "closes": {
@@ -224,8 +225,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-22 03:18 ET",
-  "last_ok": "2026-12-22 03:18 ET",
+  "as_of": "2026-12-22 12:53 ET",
+  "last_ok": "2026-12-22 12:53 ET",
   "error": null
  },
  "log": [
@@ -237,5 +238,5 @@
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-22T03:18-05:00"
+ "prices_written": "2026-12-22T12:53-05:00"
 }

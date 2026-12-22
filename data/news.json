@@ -4,7 +4,18 @@
   {
    "date": "2026-12-22",
    "odds_note": "Merger letter by Jun 30, 2027: +0.4 pts (filings/news +0.0, prediction markets +0.4, time -0.0). No new filing or news, so only the markets and time moved it.",
-   "items": [],
+   "items": [
+    {
+     "time_et": "12:53",
+     "title": "FCC ECFS new filing 2026-12-22: SUPPLEMENT by William G. Malone (26-313)",
+     "url": "https://www.fcc.gov/ecfs/document/26110087443/1",
+     "source": "tracker",
+     "factor": "grain",
+     "effect": "intraday watcher hit; odds not yet re-assessed",
+     "auto": true,
+     "watch": true
+    }
+   ],
    "split": {
     "pp": {
      "total": 0.4,
