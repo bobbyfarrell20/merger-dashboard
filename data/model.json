@@ -1,6 +1,6 @@
 {
- "morning_run": "2026-12-22",
- "generated": "2026-12-23 12:47 ET",
+ "morning_run": "2026-12-23",
+ "generated": "2026-12-23 13:57 ET",
  "today": "2026-12-23",
  "window": {
   "start": "2026-10-14",
@@ -40,82 +40,82 @@
  },
  "deal_math": {
   "gap": {
-   "implied_ratio": 2.4991099809281625,
+   "implied_ratio": 2.506076996500159,
    "parity_ratio": 3.4337598735928263,
-   "parity_price": 540.1304281161516,
-   "parity_premium": 0.3739931014630806,
-   "cap_gap": 581136165460.4402,
-   "ratio_gap": 0.9346498926646638
+   "parity_price": 539.6153641351127,
+   "parity_premium": 0.37017333401496266,
+   "cap_gap": 576254256495.5701,
+   "ratio_gap": 0.9276828770926673
   },
-  "tsla_price": 393.11,
-  "spcx_price": 157.3,
+  "tsla_price": 393.83,
+  "spcx_price": 157.15,
   "tsla_shares": 3952757946,
   "spcx_shares": 13572821625,
-  "tsla_cap": 1553868676152.06,
-  "spcx_cap": 2135004841612.5002,
+  "tsla_cap": 1556714661873.18,
+  "spcx_cap": 2132968918368.75,
   "musk_votes_now": 0.8426779107419812,
   "cases": [
    {
     "label": "At market (0%)",
-    "ratio": 2.4991099809281625,
-    "tsla_price": 393.11,
+    "ratio": 2.506076996500159,
+    "tsla_price": 393.83,
     "premium": 0.0,
-    "new_spcx_shares": 9878376835.041702,
-    "tesla_holders_pct": 0.4212312156188258,
-    "musk_votes_spacex_survives": 0.7523743063931356,
-    "musk_votes_tesla_survives": 0.3333252709021177,
+    "new_spcx_shares": 9905915761.203817,
+    "tesla_holders_pct": 0.4219100711533392,
+    "musk_votes_spacex_survives": 0.7521567909527291,
+    "musk_votes_tesla_survives": 0.3331418952352854,
     "passes_floor": false,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "20% premium",
-    "ratio": 2.998931977113795,
-    "tsla_price": 471.73199999999997,
+    "ratio": 3.007292395800191,
+    "tsla_price": 472.596,
     "premium": 0.19999999999999996,
-    "new_spcx_shares": 11854052202.050043,
-    "tesla_holders_pct": 0.4662017156603525,
-    "musk_votes_spacex_survives": 0.7371759312573647,
-    "musk_votes_tesla_survives": 0.32117762679576456,
+    "new_spcx_shares": 11887098913.444582,
+    "tesla_holders_pct": 0.4668945802676413,
+    "musk_votes_spacex_survives": 0.7369285354925322,
+    "musk_votes_tesla_survives": 0.32099046693195477,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "30% premium",
-    "ratio": 3.2488429752066112,
-    "tsla_price": 511.043,
+    "ratio": 3.2579000954502066,
+    "tsla_price": 511.979,
     "premium": 0.30000000000000004,
-    "new_spcx_shares": 12841889885.554214,
-    "tesla_holders_pct": 0.48616430584233833,
-    "musk_votes_spacex_survives": 0.729873907541769,
-    "musk_votes_tesla_survives": 0.31578523754619386,
+    "new_spcx_shares": 12877690489.564962,
+    "tesla_holders_pct": 0.4868597792658187,
+    "musk_votes_spacex_survives": 0.7296128449243061,
+    "musk_votes_tesla_survives": 0.31559737297661905,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$450/TSLA",
-    "ratio": 2.860775588048315,
-    "tsla_price": 450.0,
-    "premium": 0.14471776347587184,
-    "new_spcx_shares": 11307953437.3808,
-    "tesla_holders_pct": 0.4544855780830632,
-    "musk_votes_spacex_survives": 0.74129604805869,
-    "musk_votes_tesla_survives": 0.3243424452758472,
+    "ratio": 2.8635062042634423,
+    "tsla_price": 449.99999999999994,
+    "premium": 0.14262499047812494,
+    "new_spcx_shares": 11318746902.32262,
+    "tesla_holders_pct": 0.4547221236740634,
+    "musk_votes_spacex_survives": 0.7412140282836235,
+    "musk_votes_tesla_survives": 0.3242785484623418,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
    },
    {
     "label": "$500/TSLA",
-    "ratio": 3.1786395422759055,
+    "ratio": 3.181673560292714,
     "tsla_price": 500.0,
-    "premium": 0.271908626084302,
-    "new_spcx_shares": 12564392708.200888,
-    "tesla_holders_pct": 0.48070894426729033,
-    "musk_votes_spacex_survives": 0.7319058489653864,
-    "musk_votes_tesla_survives": 0.317258865609568,
+    "premium": 0.2695833227534723,
+    "new_spcx_shares": 12576385447.025135,
+    "tesla_holders_pct": 0.48094710529404794,
+    "musk_votes_spacex_survives": 0.7318177247663216,
+    "musk_votes_tesla_survives": 0.3171945324269175,
     "passes_floor": true,
     "control_ok": true,
     "survivor": "SpaceX"
@@ -123,8 +123,8 @@
    {
     "label": "1:1 market-cap parity (50/50)",
     "ratio": 3.4337598735928263,
-    "tsla_price": 540.1304281161516,
-    "premium": 0.3739931014630806,
+    "tsla_price": 539.6153641351127,
+    "premium": 0.37017333401496266,
     "new_spcx_shares": 13572821625.0,
     "tesla_holders_pct": 0.5,
     "musk_votes_spacex_survives": 0.724592282060252,
@@ -135,13 +135,13 @@
    },
    {
     "label": "Reverse: Tesla acquires SpaceX (at market)",
-    "ratio": 2.4991099809281625,
-    "tsla_price": 393.11,
+    "ratio": 2.506076996500159,
+    "tsla_price": 393.83,
     "premium": 0.0,
-    "new_spcx_shares": 9878376835.041702,
-    "tesla_holders_pct": 0.4212312156188258,
-    "musk_votes_spacex_survives": 0.7523743063931356,
-    "musk_votes_tesla_survives": 0.3333252709021177,
+    "new_spcx_shares": 9905915761.203817,
+    "tesla_holders_pct": 0.4219100711533392,
+    "musk_votes_spacex_survives": 0.7521567909527291,
+    "musk_votes_tesla_survives": 0.3331418952352854,
     "passes_floor": false,
     "control_ok": false,
     "survivor": "Tesla",
@@ -158,7 +158,7 @@
   "collar_note": "An all-stock deal at a fixed ratio leaves Tesla holders exposed if SPCX falls before the vote. To win an independent Tesla vote it likely needs downside protection (a collar or price floor). SpaceX holders would resist, because it shifts value to Tesla holders if SPCX drops. This is general M&A practice, not deal-specific.",
   "reverse_note": "Reverse case: Tesla acquires SpaceX. Tesla has one class of stock, so Musk's dual-class control would end. Shown for completeness; low probability.",
   "spcx_shares_src": "config (10-Q cover + Cursor shares)",
-  "prices_as_of": "last trade 2026-12-23 12:47 ET, fetched 2026-12-23 12:47 ET"
+  "prices_as_of": "last trade 2026-12-23 13:57 ET, fetched 2026-12-23 13:57 ET"
  },
  "blank_reasons": [
   {
@@ -182,7 +182,7 @@
    "label": "Merger process under way (committee or advisers working quietly)",
    "p": 0.07571860410897402,
    "src": null,
-   "note": "No committee, bank or law firm disclosed as of 2026-12-23 12:47 ET (EDGAR and news watcher).",
+   "note": "No committee, bank or law firm disclosed as of 2026-12-23 13:57 ET (EDGAR and news watcher).",
    "merger": true
   },
   {
@@ -190,7 +190,7 @@
    "label": "New comp/governance item being prepared",
    "p": 0.06874290464274735,
    "src": null,
-   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-23 12:47 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
+   "note": "Cut from 20%. Searches turned up no 2026 pay item, board fight or governance proposal as of 2026-12-23 13:57 ET. The only nearby fact is the forfeited 2025 interim award (13G/A, Apr 2026), which is a past event.",
    "merger": false
   },
   {
@@ -198,7 +198,7 @@
    "label": "Pairing with a product date (Roadster Oct 15, Optimus Gen 3)",
    "p": 0.05881437646665379,
    "src": null,
-   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-23 12:47 ET (news watcher).",
+   "note": "Roadster demo Oct 15 (Tesla). No Optimus Gen 3 date announced as of 2026-12-23 13:57 ET (news watcher).",
    "merger": false
   },
   {
@@ -221,7 +221,7 @@
  "leak_logodds": 0.0,
  "weeks_blank": 13,
  "fcc": {
-  "as_of": "2026-12-23 12:47 ET",
+  "as_of": "2026-12-23 13:57 ET",
   "filings": [
    {
     "date": "2026-12-09",
@@ -319,7 +319,7 @@
   "_why": "SpaceX agreed on Oct 8, 2026 to buy Grain's 800 MHz licenses, pending FCC consent. While it's pending, merger odds in the next 14 days get x0.9 (a soft reason to sequence the deal after approval). On approval, the following 5 days get x1.2. Each run checks ECFS (Grain/SpaceX filers, proceeding 25-178) and Google News for approval wording. Detection is heuristic, so confirm by hand."
  },
  "grain_check": {
-  "as_of": "2026-12-23 12:47 ET",
+  "as_of": "2026-12-23 13:57 ET",
   "approval_hits": [
    {
     "type": "news",
@@ -339,7 +339,7 @@
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-23 12:47 ET",
+  "as_of": "2026-12-23 13:57 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -361,16 +361,16 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.0055,
+    "yes": 0.0045,
     "closed": false,
-    "volume": 1005241.940179,
-    "volume_24h": 8574.734073,
+    "volume": 1009933.975379,
+    "volume_24h": 13266.769273,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-    "yes": 0.0405,
+    "yes": 0.0395,
     "closed": false,
     "volume": 215876.686789,
     "volume_24h": 1327.328347,
@@ -388,10 +388,10 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.255,
+    "yes": 0.26,
     "closed": false,
     "volume": 174159.369898,
-    "volume_24h": 150.49846,
+    "volume_24h": 133.93846,
     "end": "2027-07-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
@@ -399,8 +399,8 @@
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
     "yes": 0.51,
     "closed": false,
-    "volume": 265524.178512,
-    "volume_24h": 2819.403201,
+    "volume": 265529.798512,
+    "volume_24h": 2770.053201,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -1959,7 +1959,7 @@
    {
     "date": "2027-01-15",
     "listed": true,
-    "iv": 37.7,
+    "iv": 38.6,
     "rules": 0.008696714746537626,
     "market": 0.015,
     "blend": 0.012163521635941931
@@ -1967,7 +1967,7 @@
    {
     "date": "2027-02-19",
     "listed": true,
-    "iv": 44.4,
+    "iv": 45.3,
     "rules": 0.020916657689200577,
     "market": 0.05481663345912871,
     "blend": 0.039561644362661054
@@ -1975,7 +1975,7 @@
    {
     "date": "2027-03-19",
     "listed": true,
-    "iv": 44.7,
+    "iv": 45.4,
     "rules": 0.03014687405400629,
     "market": 0.10422609602131233,
     "blend": 0.07089044613602462
@@ -1983,7 +1983,7 @@
    {
     "date": "2027-04-16",
     "listed": true,
-    "iv": 45.3,
+    "iv": 45.9,
     "rules": 0.039259270139114455,
     "market": 0.19133333333333333,
     "blend": 0.12290000489593485
@@ -1991,7 +1991,7 @@
    {
     "date": "2027-05-21",
     "listed": true,
-    "iv": 47.2,
+    "iv": 47.7,
     "rules": 0.050919784037090465,
     "market": 0.24844262295081967,
     "blend": 0.15955734543964153
@@ -1999,7 +1999,7 @@
    {
     "date": "2027-06-17",
     "listed": true,
-    "iv": 47.1,
+    "iv": 47.8,
     "rules": 0.059892605112374396,
     "market": 0.2528688524590164,
     "blend": 0.1660295411530275
@@ -2486,7 +2486,7 @@
     "ask": 0.049,
     "last": 0.041,
     "vol24": 1327.328347,
-    "ch24": 0.5499999999999998,
+    "ch24": 0.5999999999999999,
     "ch7": -0.2999999999999996,
     "ch72": 0.15000000000000013,
     "as_of": "2026-12-23T12:46-05:00",
@@ -2616,9 +2616,9 @@
     "ask": 0.063,
     "last": 0.046,
     "vol24": 1788.495075,
-    "ch24": 0.6500000000000006,
+    "ch24": 0.7000000000000006,
     "ch7": -2.6500000000000004,
-    "ch72": -0.04999999999999935,
+    "ch72": 0.050000000000000044,
     "as_of": "2026-12-23T12:46-05:00",
     "spark": [
      0.065,
@@ -2681,7 +2681,7 @@
     "ask": 0.14,
     "last": 0.15,
     "vol24": 1902.5,
-    "ch24": -1.4999999999999987,
+    "ch24": 1.0000000000000009,
     "ch7": -6.5,
     "ch72": -2.4999999999999996,
     "as_of": "2026-12-23T12:46-05:00",
@@ -2748,7 +2748,7 @@
     "vol24": 9434.51,
     "ch24": -0.5000000000000004,
     "ch7": -2.0000000000000018,
-    "ch72": 1.9999999999999991,
+    "ch72": 1.4999999999999987,
     "as_of": "2026-12-23T12:46-05:00",
     "spark": [
      0.295,
@@ -2811,7 +2811,7 @@
     "ask": 0.27,
     "last": 0.24,
     "vol24": 150.49846,
-    "ch24": 1.0000000000000009,
+    "ch24": 1.5000000000000013,
     "ch7": -2.9999999999999973,
     "ch72": 0.0,
     "as_of": "2026-12-23T12:46-05:00",
@@ -2873,9 +2873,9 @@
     "ask": 0.59,
     "last": 0.59,
     "vol24": 1690.41,
-    "ch24": 1.0000000000000009,
+    "ch24": 0.0,
     "ch7": -2.0000000000000018,
-    "ch72": 1.5000000000000013,
+    "ch72": 2.0000000000000018,
     "as_of": "2026-12-23T12:46-05:00",
     "spark": [
      0.605,
@@ -2938,7 +2938,7 @@
     "ask": 0.52,
     "last": 0.51,
     "vol24": 2819.403201,
-    "ch24": -4.5000000000000036,
+    "ch24": -2.500000000000002,
     "ch7": 0.5000000000000004,
     "ch72": -2.0000000000000018,
     "as_of": "2026-12-23T12:46-05:00",
@@ -27412,7 +27412,7 @@
  "data_guard": {
   "warnings": [
    {
-    "at": "2026-12-23 12:47 ET",
+    "at": "2026-12-23 13:57 ET",
     "key": "SPCX:prev",
     "level": "warn",
     "review": true,
@@ -27420,13 +27420,6 @@
    }
   ],
   "recent": [
-   {
-    "at": "2026-12-21 08:25 ET",
-    "key": "iv:2026-12-24",
-    "level": "warn",
-    "review": true,
-    "msg": "ATM IV for 2026-12-24 = 66.0 (+70% vs last good 38.8); kept last good 38.8"
-   },
    {
     "at": "2026-12-21 08:25 ET",
     "key": "iv:2026-12-31",
@@ -27471,6 +27464,13 @@
    },
    {
     "at": "2026-12-23 12:47 ET",
+    "key": "SPCX:prev",
+    "level": "warn",
+    "review": true,
+    "msg": "SPCX previous close 151.77000427246094 doesn't match the recorded 2026-12-22 close 150.35 (+0.9%); used 150.35"
+   },
+   {
+    "at": "2026-12-23 13:57 ET",
     "key": "SPCX:prev",
     "level": "warn",
     "review": true,
