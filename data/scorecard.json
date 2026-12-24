@@ -713,17 +713,33 @@
   },
   {
    "date": "2026-12-23",
-   "as_of": "2026-12-23 13:57 ET",
-   "backfilled": false,
+   "as_of": "2026-12-23 08:30 ET",
+   "backfilled": true,
    "dec31": {
     "rules": 0.003599,
-    "markets": 0.005845,
-    "blend": 0.004834
+    "markets": 0.006165,
+    "blend": 0.004908
    },
    "jun30": {
     "rules": 0.064176,
-    "markets": 0.255,
-    "blend": 0.169129
+    "markets": 0.259352,
+    "blend": 0.163716
+   },
+   "source": "git 9c2a0de Morning review 2026-12-23"
+  },
+  {
+   "date": "2026-12-24",
+   "as_of": "2026-12-24 08:28 ET",
+   "backfilled": false,
+   "dec31": {
+    "rules": 0.003133,
+    "markets": 0.003841,
+    "blend": 0.003515
+   },
+   "jun30": {
+    "rules": 0.063738,
+    "markets": 0.265,
+    "blend": 0.17242
    },
    "source": "data/model.json"
   }

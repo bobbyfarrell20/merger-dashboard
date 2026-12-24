@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-24",
+   "odds_note": "Merger letter by Jun 30, 2027: +0.1 pts (filings/news +0.0, prediction markets +0.1, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": 0.05,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": 0.07
+    }
+   }
+  },
+  {
    "date": "2026-12-23",
    "odds_note": "Merger letter by Jun 30, 2027: +0.4 pts (filings/news +0.0, prediction markets +0.5, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -38,6 +51,15 @@
      "title": "SpaceX stock price target raised to $250 by Yorkville Ives on Flight 16 milestone - Investing.com Canada",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSVFYYXBsTzE3a0czTjB0al9Lel9kY244dmtlUE5rTHRKTTFGU3F1U1hHcXMwdVRIV0x4OW0zY1pITnNuelB2UVFGNGxwbDFwRThsYm1STFJQbUNYbTFIS3h1Y0FYVm5RZy1EaFZhaEVGTTdNdGFLTFlCTG5YcWR2dHVncnMyc1RfU1p1cE41Rlg3aGxIWlBqNjhabU8xUGZYaGoxNTJXRU1JMzQtSExhMlNoWEEtQ0MydlZ1RXMtdGdjZ2xQNGtUcmU3YWtKWEduTW52c3VNSmc?oc=5",
      "source": "Investing.com Canada",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "06:16",
+     "title": "SpaceX stock price target raised to $250 by Yorkville Ives on Flight 16 milestone - Investing.com UK",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjVFSjA2R1c4ejlOUUVRcHdBTjdsMUlveGo3X04xeGZ0Z19QdWVxb1BvRWhKd1gxMjhMUTV4ZjdhRnFlQ0puLTZKSFpZN1lKeGZHNmdFeGNIRHhDZm1vWEsxWFNtX1JuTGdFUUk1SDAwOEc0cGxUeEtEOWhjMHF2eHFSRE9MZmVSMHlwVnMyaWlQaEJSVm8tWTU2YmlUUTFwempZTFR5WEx1cmNERk00OHE3N0F2MTQ1NXpPRm1zRUxDMzZVR0dpNzR3SGlwTDZ0S21Ba1B5ZWs?oc=5",
+     "source": "Investing.com UK",
      "factor": "prices",
      "effect": "auto-tagged; review",
      "auto": true
@@ -109,6 +131,15 @@
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaFZGbkthTFJQc2ozUjdsZG1fdVV0YmZIWkdTdUl2NVJXVHh3YzFyMlgxNW9OYjFZOF9YbXM1M1ZzTUhoVkpxbVJpQXFPR0VYcTBjR1lSTDBpMXNqdzlUakZySTZPUXlqOUxOeVo0dm9NVEFuSk8xYU10U1Fra3A1QkU5YVowSFFtbG5sbjJYdzZXVndjSDNXYWRLRmtoVWh3LWxN?oc=5",
      "source": "NewsBreak: Local News & Alerts",
      "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "10:53",
+     "title": "Tesla\u2019s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRFJrS2VEMGM0LU51Y1M0QnV6WXkzSDZyU045X1lfQmR3WVo0QmFKRDNtYzJKRURWd0hvNkZLQlppVWVXamNzYy1EWlpGOC1TTGliLWZsZ04xVE1qWUZFREFDWGs5dl9pUVQxU3NQb1gyV2tiY1NRN2ctcUR6aGFWRjZhQ1N0dXJhSmtjeFdtZjFGNURUa1hIYlNvYjA0NmxkZU5UMElCWkgxRVBRMjRqY1NRQ0tkMFY1MEpfbUJ1YWxxcmh6OGJxRjd0UHFhSHJXdTJTeV91SkhUb1dTZzVXRUh5NU9QU3hJRHItVzRidU9Xc0JRbVJ5RVk3RHE?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
      "effect": "auto-tagged; review",
      "auto": true
     }
