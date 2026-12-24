@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-23 17:42 ET",
-  "last_ok": "2026-12-23 17:42 ET",
+  "as_of": "2026-12-24 12:35 ET",
+  "last_ok": "2026-12-24 12:35 ET",
   "error": null
  },
  "starship": {
@@ -21,16 +21,14 @@
    "next_net": "2026-11-13",
    "headline_date": null,
    "outcome_votes": {
-    "success": [
-     "Mid-Day"
-    ],
+    "success": [],
     "failure": [],
     "partial": []
    }
   },
   "ok": true,
-  "as_of": "2026-12-23 17:42 ET",
-  "last_ok": "2026-12-23 17:42 ET",
+  "as_of": "2026-12-24 12:35 ET",
+  "last_ok": "2026-12-24 12:35 ET",
   "error": null
  },
  "grain": {
@@ -165,32 +163,32 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-23 17:42 ET",
-  "last_ok": "2026-12-23 17:42 ET",
+  "as_of": "2026-12-24 12:35 ET",
+  "last_ok": "2026-12-24 12:35 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 394.02,
-    "prev_close": 392.16,
-    "as_of": "2026-12-23 16:00 ET"
+    "price": 394.44,
+    "prev_close": 394.02,
+    "as_of": "2026-12-24 12:35 ET"
    },
    "SPCX": {
-    "price": 154.91,
-    "prev_close": 150.35,
-    "as_of": "2026-12-23 16:00 ET"
+    "price": 155.45,
+    "prev_close": 154.91,
+    "as_of": "2026-12-24 12:35 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 394.02,
-      "time": "2026-12-23 16:00 ET"
+      "price": 394.44,
+      "time": "2026-12-24 12:35 ET"
      },
      "SPCX": {
-      "price": 154.91,
-      "time": "2026-12-23 16:00 ET"
+      "price": 155.45,
+      "time": "2026-12-24 12:35 ET"
      }
     },
     "closes": {
@@ -227,8 +225,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-23 17:42 ET",
-  "last_ok": "2026-12-23 17:42 ET",
+  "as_of": "2026-12-24 12:35 ET",
+  "last_ok": "2026-12-24 12:35 ET",
   "error": null
  },
  "log": [
@@ -240,5 +238,5 @@
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-23T17:42-05:00"
+ "prices_written": "2026-12-24T12:35-05:00"
 }
