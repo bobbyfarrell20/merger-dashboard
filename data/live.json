@@ -13,7 +13,7 @@
    "market_time": "2026-12-24 13:00 ET"
   }
  },
- "prices_as_of": "2026-12-24 13:40 ET",
+ "prices_as_of": "2026-12-24 17:12 ET",
  "options": [
   {
    "expiry": "2026-12-24",
@@ -150,7 +150,7 @@
    "call_oi": 37345
   }
  ],
- "options_as_of": "2026-12-24 13:40 ET",
+ "options_as_of": "2026-12-24 17:12 ET",
  "edgar": {
   "TSLA": [
    {
@@ -507,10 +507,8 @@
    }
   ]
  },
- "edgar_as_of": "2026-12-24 13:40 ET",
+ "edgar_as_of": "2026-12-24 17:12 ET",
  "errors": [
-  "2026-12-22 08:32 ET odds_history: 'none'",
-  "2026-12-22 12:53 ET odds_history: 'none'",
   "2026-12-22 17:51 ET odds_history: 'none'",
   "2026-12-23 08:30 ET odds_history: 'none'",
   "2026-12-23 12:47 ET odds_history: 'none'",
@@ -520,7 +518,8 @@
   "2026-12-24 08:28 ET odds_history: 'none'",
   "2026-12-24 12:36 ET odds_history: 'none'",
   "2026-12-24 13:40 ET pm_backfill: HTTP Error 410: Gone",
-  "2026-12-24 13:40 ET odds_history: 'none'"
+  "2026-12-24 13:40 ET odds_history: 'none'",
+  "2026-12-24 17:13 ET odds_history: 'none'"
  ],
  "shares": {
   "TSLA": {
@@ -532,7 +531,7 @@
   }
  },
  "fcc": {
-  "as_of": "2026-12-24 13:40 ET",
+  "as_of": "2026-12-24 17:12 ET",
   "filings": [
    {
     "date": "2026-12-09",
@@ -560,7 +559,7 @@
   "note": "The SpaceX-Grain transfer applications were filed Oct 9 (ULS 0012212612 lead) and ask for expedited consent. On Nov 10, 2026 the FCC Wireless Bureau accepted them for filing in WT Docket 26-313 (Public Notice DA 26-1218): petitions/comments due Dec 1, oppositions Dec 8, so a grant is unlikely before mid-December. The earlier T-Mobile to Grain proceeding was WT 25-178. The FCC's informal goal is 180 days for transaction review (general practice)."
  },
  "grain_check": {
-  "as_of": "2026-12-24 13:40 ET",
+  "as_of": "2026-12-24 17:13 ET",
   "approval_hits": [
    {
     "type": "news",
@@ -575,7 +574,7 @@
   ]
  },
  "polymarket": {
-  "as_of": "2026-12-24 13:40 ET",
+  "as_of": "2026-12-24 17:13 ET",
   "markets": [
    {
     "question": "Tesla and SpaceX merger officially announced by June 30?",
@@ -597,10 +596,10 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31?",
-    "yes": 0.0035,
+    "yes": 0.0025,
     "closed": false,
-    "volume": 1017825.765129,
-    "volume_24h": 7891.78975,
+    "volume": 1017851.405129,
+    "volume_24h": 3098.9,
     "end": "2027-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
@@ -618,13 +617,13 @@
     "yes": 0.0615,
     "closed": false,
     "volume": 209509.98085,
-    "volume_24h": 36.51,
+    "volume_24h": 16.51,
     "end": "2027-03-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    },
    {
     "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-    "yes": 0.265,
+    "yes": 0.27,
     "closed": false,
     "volume": 174164.369898,
     "volume_24h": 5.0,
@@ -633,10 +632,10 @@
    },
    {
     "question": "Tesla and SpaceX merger officially announced by December 31, 2027?",
-    "yes": 0.505,
+    "yes": 0.525,
     "closed": false,
     "volume": 269006.589985,
-    "volume_24h": 3476.791473,
+    "volume_24h": 3377.362248,
     "end": "2028-01-01",
     "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
    }
@@ -736,75 +735,75 @@
    },
    "2026-12-31": {
     "iv": 27.9,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-01-15": {
     "iv": 35.6,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-02-19": {
     "iv": 44.0,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-03-19": {
     "iv": 44.8,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-04-16": {
     "iv": 45.4,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-06-17": {
     "iv": 47.6,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-09-17": {
     "iv": 48.7,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-12-17": {
     "iv": 50.0,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2028-01-21": {
     "iv": 50.4,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2028-06-16": {
     "iv": 51.1,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2028-12-15": {
     "iv": 52.2,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2029-01-19": {
     "iv": 52.2,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-05-21": {
     "iv": 47.5,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-01-08": {
     "iv": 34.1,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-01-22": {
     "iv": 36.7,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2027-01-29": {
     "iv": 44.6,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2026-12-28": {
     "iv": 16.8,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    },
    "2026-12-30": {
     "iv": 25.5,
-    "as_of": "2026-12-24 13:40 ET"
+    "as_of": "2026-12-24 17:12 ET"
    }
   },
   "log": [
