@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-25",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.2 pts (filings/news +0.0, prediction markets -0.2, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": -0.23,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -0.21
+    }
+   }
+  },
+  {
    "date": "2026-12-24",
    "odds_note": "Merger letter by Jun 30, 2027: +0.5 pts (filings/news +0.0, prediction markets +0.6, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -110,6 +123,15 @@
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUjVFSjA2R1c4ejlOUUVRcHdBTjdsMUlveGo3X04xeGZ0Z19QdWVxb1BvRWhKd1gxMjhMUTV4ZjdhRnFlQ0puLTZKSFpZN1lKeGZHNmdFeGNIRHhDZm1vWEsxWFNtX1JuTGdFUUk1SDAwOEc0cGxUeEtEOWhjMHF2eHFSRE9MZmVSMHlwVnMyaWlQaEJSVm8tWTU2YmlUUTFwempZTFR5WEx1cmNERk00OHE3N0F2MTQ1NXpPRm1zRUxDMzZVR0dpNzR3SGlwTDZ0S21Ba1B5ZWs?oc=5",
      "source": "Investing.com UK",
      "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "18:13",
+     "title": "'First Time in History': Elon Musk's Nearly 25-Year Bet Pays Off as SpaceX Pulls Off Historic Starship Double Catch - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUlRxZFhtWEtva1Nqb0JNN191OG9HVFNVck9aMHdTWXF3Sm9FRzROMm1HQl90TDFNbi01MUlHTFNMQmZEZnN0Nmx6T0RRbkotTmlKNTE4NGpEQ1ZXemdDeG1FN2dlSEstbUdRLWk4NWFCTWZKZ2p3dmlpbkhjeWprVXUzQi1jY00tVDJvWUt2LXVBQ2t6Yl9DQnc2UldYaU1xbVNsc2pqbkVqOWpkUXpib0pYX1ZzSmhOeEgxNnZkSTBVRWQ3VWQxRnZSRzdFSDJuY0tsaHE3eVZieFVRX1NXakNMVzZZQ3haQUM0OEthZDlQNXBuc1RueEFXZUI?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "calendar",
      "effect": "auto-tagged; review",
      "auto": true
     }
