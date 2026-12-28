@@ -2,6 +2,53 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-28",
+   "odds_note": "Merger letter by Jun 30, 2027: -1.5 pts (filings/news +0.0, prediction markets -1.4, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [
+    {
+     "time_et": "06:12",
+     "title": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQQ01BalFBQVEtRndlU0JWQ2hxajVhSVdnek5vVlBaSUxHVlVCaVpOblhwZWNlMkNpbEY3WTlLSDFGSy1GR0hzSXBnSXhpcTk5Vkhna2M4aWhxaVoxeEFIWUpkWHR4M0Z0QXAxcXFCeEc2LVY5Tkt1ZFRHNkpWbDdaakVJNXUtQ2JyZ1FIel9ka3R4QlhKUXJsSGVaR3AxcHJuTzNuUm1YSnhoNHRNN3IzdDZRUlZiTE9ZUmZEMFh2U0dxLVdLaXRGb2pBUXRCQVdibDBNamNHMWlDemtTU1hsTS1aZmRwUEhLYTI5WlFhLWtOWnBxbWNMWlFJckVxX2dqMWVJRnQtSzUxNVc0NmxSalZxS2JYaFFTaHZXLW5mS0JrVnc?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "00:55",
+     "title": "\u2018This Decade\u2019s iPhone\u2019: Longtime Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Says It Could Do to Uber What iPhone Did to BlackBerry - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSGYteWdZbHdJQWtwVGtxaG5MenFucHI4d1IxeGZxUmNJMERveFA5MnhhRGtFcGRrMDlzSUFMSHlIWTFpalhkN1NWSUg3VjY4TEljS09yUGtCZU5zbldydDZraGxyUS00Q2swRjJ3YWlTNTJFdHdTV09FZlBGck1vSUNLcDhGQ19ZRzZvb1ZERUx6b2pwc3R6Q2FyTHgtQ3dOZnV6MzN3LUdPWU9XTWNMeWtIRW44c093Q0trbS0yUkZKZzVhNnlXMkdqNUR6b1hBb2dXRC1WV2lKdGtOQ19RcXFEU0RzS19LZ0V2ajR0Qk4wc0E4NUxqZEhFaXlIcllzdEkzMEVSbjM1QkN4R1RJVGZ3eTh1U2dRYnBsaF9PdVZtRFBkc2pr?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ],
+   "split": {
+    "pp": {
+     "total": -1.46,
+     "time": -0.03,
+     "news": 0.0,
+     "markets": -1.43
+    }
+   }
+  },
+  {
+   "date": "2026-12-27",
+   "odds_note": "",
+   "items": [
+    {
+     "time_et": "04:18",
+     "title": "Elon Musk Says SpaceX Will Give 2 Shares to More American Kids Through Trump Accounts: 'As Soon as Possible' - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWl96N3ZiMGxfUDQwUk1obmtIaVZ3WnMycDdLNlNfclFoa21nLVoxOHBPVU9rY0hFRjNJYkdiY3Z5X291VDUyRWZvNEptVUdRcTJtVjdXUUVXeDJDOU1LZFZISXdGR2QyRG4xbDdZTlo0dGlTYnQtUld1dlBOODB4dnhkMU4yRmdBVFVmSjFKZ1YtSWp3RnBFOTBHbHJCQ2E1UUdxVXVSSVdSbzgzX3VjSkZOVTBKR202cnhzakl6SXNSMkxhSC1FVklURXlrSzBTS3VFeEFuMWlQVElGRW5JV3ItVEpUTXhBSXBWVlRLSmFpVWc?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "odds_note": "Merger letter by Jun 30, 2027: -0.2 pts (filings/news +0.0, prediction markets -0.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
