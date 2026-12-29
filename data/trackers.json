@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-28 16:24 ET",
-  "last_ok": "2026-12-28 16:24 ET",
+  "as_of": "2026-12-29 13:38 ET",
+  "last_ok": "2026-12-29 13:38 ET",
   "error": null
  },
  "starship": {
@@ -27,8 +27,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-28 16:24 ET",
-  "last_ok": "2026-12-28 16:24 ET",
+  "as_of": "2026-12-29 13:38 ET",
+  "last_ok": "2026-12-29 13:38 ET",
   "error": null
  },
  "grain": {
@@ -164,32 +164,32 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-28 16:24 ET",
-  "last_ok": "2026-12-28 16:24 ET",
+  "as_of": "2026-12-29 13:38 ET",
+  "last_ok": "2026-12-29 13:38 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 385.83,
-    "prev_close": 393.52,
-    "as_of": "2026-12-28 16:00 ET"
+    "price": 383.94,
+    "prev_close": 385.83,
+    "as_of": "2026-12-29 13:38 ET"
    },
    "SPCX": {
-    "price": 154.47,
-    "prev_close": 155.15,
-    "as_of": "2026-12-28 16:00 ET"
+    "price": 156.125,
+    "prev_close": 154.47,
+    "as_of": "2026-12-29 13:38 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 385.83,
-      "time": "2026-12-28 16:00 ET"
+      "price": 383.94,
+      "time": "2026-12-29 13:38 ET"
      },
      "SPCX": {
-      "price": 154.47,
-      "time": "2026-12-28 16:00 ET"
+      "price": 156.125,
+      "time": "2026-12-29 13:38 ET"
      }
     },
     "closes": {
@@ -226,8 +226,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-28 16:24 ET",
-  "last_ok": "2026-12-28 16:24 ET",
+  "as_of": "2026-12-29 13:38 ET",
+  "last_ok": "2026-12-29 13:38 ET",
   "error": null
  },
  "log": [
@@ -239,5 +239,5 @@
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
  ],
- "prices_written": "2026-12-28T16:24-05:00"
+ "prices_written": "2026-12-29T13:38-05:00"
 }
