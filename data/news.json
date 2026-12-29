@@ -3,7 +3,7 @@
  "days": [
   {
    "date": "2026-12-29",
-   "odds_note": "",
+   "odds_note": "Merger letter by Jun 30, 2027: +0.1 pts (filings/news +0.0, prediction markets +0.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
     {
      "time_et": "01:42",
@@ -14,8 +14,25 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "03:35",
+     "title": "SpaceX hits 139 orbital launches in 2026 as Musk projects Starship daily mass to pass the rest of Earth - Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9ucnpIaXJES05WRzQ2aVJPZ1JoRUowSmxuUEdNUVc4X1I3MGR5STNKY19WWnhpdWdvRjlJ?oc=5",
+     "source": "Howl.Link",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
-   ]
+   ],
+   "split": {
+    "pp": {
+     "total": 0.15,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": 0.17
+    }
+   }
   },
   {
    "date": "2026-12-28",
@@ -48,6 +65,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "16:22",
+     "title": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026 (NASDAQ:TSLA) - Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaU5OenFVWE5pbDZiaFBpWmtJNDEza1Y5Tnc0WjhIaENMSlRIQW5UTU9WZ2lFdHJ6Mk5tR2FiZmpKRUdjN3owbWVFMjlyV1h2T1FCcVhTZVRyYWx1Tm5jYjVmTFdNS1F4WXZRYzFyZFZnRmJOMUVPZWo2ZHV3dWFoVmRfQ2NYbDllNzZRaFg5VW5RT2JDaHBfd29ha2hCZmptSDl3Qg?oc=5",
+     "source": "Seeking Alpha",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
