@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-30",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.8 pts (filings/news +0.0, prediction markets -0.8, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": -0.81,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -0.79
+    }
+   }
+  },
+  {
    "date": "2026-12-29",
    "odds_note": "Merger letter by Jun 30, 2027: +0.1 pts (filings/news +0.0, prediction markets +0.2, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -33,6 +46,15 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "09:51",
+     "title": "Jim Cramer's Trust Bought SpaceX This Week, Calling It 'Small but to Build.' The Stock Has Gained 15% in a Month After Starship's First Full Catch - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNS0s1N0E3N0VTVXdSWkpfdE5PWGUzRUZWQjgyTVJrOUItTGF0eXdsXzFUNUwwanJJSHM0UVR0TWc2V3pUdy1mNWlTc2dqQVdXVmhMYWYtUklvaGV4dUtpdHZ5b3MwZ3l5el9maEpqX25sSFBTM3FmRGlWY2Q0ekYzTGFnNFprU1lzT2dKTzY3OVVXSm5fRVV6SjBrLWd3OGRKcXRld3FFV0ZnZ1dwaGpMSDhWSXNjUnc1dGhYN2xtaUN0eE5YcnphLThGNnVZZ0k1LU40VndkS2g4a2N5aHE1YkZiVUVXWTktNnlpZUpDVTZJMGZYWjNjRnhUOUJUYWI2YUR6RkRVSlZvQU1RNGQtSQ?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "calendar",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
@@ -82,6 +104,15 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaU5OenFVWE5pbDZiaFBpWmtJNDEza1Y5Tnc0WjhIaENMSlRIQW5UTU9WZ2lFdHJ6Mk5tR2FiZmpKRUdjN3owbWVFMjlyV1h2T1FCcVhTZVRyYWx1Tm5jYjVmTFdNS1F4WXZRYzFyZFZnRmJOMUVPZWo2ZHV3dWFoVmRfQ2NYbDllNzZRaFg5VW5RT2JDaHBfd29ha2hCZmptSDl3Qg?oc=5",
      "source": "Seeking Alpha",
      "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "12:51",
+     "title": "'Starship Will Enable Radical Breakthroughs in Understanding the Universe,' Says Elon Musk. SpaceX Stock Has Surged 22% in a Month - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSW1zakN6MFFRTXljRTZrV2tpdmxWVkhWZVlDM2tvRGRsVXFzUEpiMWZfVkRHNGF6VXpTakJ1YjNnTktEaFJ0dmRmYzZCR0JkVmlWSVRKdWxxekpSdzk4SUVwSk43QXBReHFVS3hVWV85TzRMank3d0J1VjlMNjl6MlM3Uk1CUGl2eWNQd2poTTRsV0FUYjRmTDZYakpqVHZ6TFpnbjhWbVlNc253UXF6MGJIWXh0b0dIQTkwb2R4c3psa0ZJUUJ3b2Y0UUlEYVpvcGhZSmJFbmU3Q1RRVy0wSTZab29XUXhla09jbTh3Y0pzT2RzdU1aX2M5VzhTdw?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "calendar",
      "effect": "auto-tagged; review",
      "auto": true
     }
