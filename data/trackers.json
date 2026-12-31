@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-30 18:54 ET",
-  "last_ok": "2026-12-30 18:54 ET",
+  "as_of": "2026-12-31 06:49 ET",
+  "last_ok": "2026-12-31 06:49 ET",
   "error": null
  },
  "starship": {
@@ -26,10 +26,10 @@
     "partial": []
    }
   },
-  "ok": true,
-  "as_of": "2026-12-30 18:54 ET",
+  "ok": false,
+  "as_of": "2026-12-31 06:49 ET",
   "last_ok": "2026-12-30 18:54 ET",
-  "error": null
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
  },
  "grain": {
   "value": {
@@ -164,8 +164,8 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-30 18:54 ET",
-  "last_ok": "2026-12-30 18:54 ET",
+  "as_of": "2026-12-31 06:49 ET",
+  "last_ok": "2026-12-31 06:49 ET",
   "error": null
  },
  "prices": {
@@ -226,8 +226,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-30 18:54 ET",
-  "last_ok": "2026-12-30 18:54 ET",
+  "as_of": "2026-12-31 06:49 ET",
+  "last_ok": "2026-12-31 06:49 ET",
   "error": null
  },
  "log": [
@@ -237,7 +237,8 @@
   "2026-11-20 22:42 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-11-26 15:01 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
   "2026-12-13 19:31 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)",
-  "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)"
+  "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
+  "2026-12-31 06:49 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
  "prices_written": "2026-12-30T18:54-05:00"
 }
