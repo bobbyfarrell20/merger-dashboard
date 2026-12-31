@@ -11,8 +11,8 @@
    "unlock_date": "2026-10-22"
   },
   "ok": true,
-  "as_of": "2026-12-31 06:49 ET",
-  "last_ok": "2026-12-31 06:49 ET",
+  "as_of": "2026-12-31 13:30 ET",
+  "last_ok": "2026-12-31 13:30 ET",
   "error": null
  },
  "starship": {
@@ -26,10 +26,10 @@
     "partial": []
    }
   },
-  "ok": false,
-  "as_of": "2026-12-31 06:49 ET",
-  "last_ok": "2026-12-30 18:54 ET",
-  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  "ok": true,
+  "as_of": "2026-12-31 13:30 ET",
+  "last_ok": "2026-12-31 13:30 ET",
+  "error": null
  },
  "grain": {
   "value": {
@@ -164,32 +164,32 @@
    ]
   },
   "ok": true,
-  "as_of": "2026-12-31 06:49 ET",
-  "last_ok": "2026-12-31 06:49 ET",
+  "as_of": "2026-12-31 13:30 ET",
+  "last_ok": "2026-12-31 13:30 ET",
   "error": null
  },
  "prices": {
   "value": {
    "TSLA": {
-    "price": 387.54,
-    "prev_close": 384.24,
-    "as_of": "2026-12-30 16:00 ET"
+    "price": 384.56,
+    "prev_close": 387.54,
+    "as_of": "2026-12-31 13:30 ET"
    },
    "SPCX": {
-    "price": 151.0,
-    "prev_close": 154.5,
-    "as_of": "2026-12-30 16:00 ET"
+    "price": 150.49,
+    "prev_close": 151.0,
+    "as_of": "2026-12-31 13:30 ET"
    },
    "guard_warnings": [],
    "_guard": {
     "last_good": {
      "TSLA": {
-      "price": 387.54,
-      "time": "2026-12-30 16:00 ET"
+      "price": 384.56,
+      "time": "2026-12-31 13:30 ET"
      },
      "SPCX": {
-      "price": 151.0,
-      "time": "2026-12-30 16:00 ET"
+      "price": 150.49,
+      "time": "2026-12-31 13:30 ET"
      }
     },
     "closes": {
@@ -226,8 +226,8 @@
    }
   },
   "ok": true,
-  "as_of": "2026-12-31 06:49 ET",
-  "last_ok": "2026-12-31 06:49 ET",
+  "as_of": "2026-12-31 13:30 ET",
+  "last_ok": "2026-12-31 13:30 ET",
   "error": null
  },
  "log": [
@@ -240,5 +240,5 @@
   "2026-12-18 15:51 ET starship: FAILED, kept last value (HTTP Error 503: Service Unavailable)",
   "2026-12-31 06:49 ET starship: FAILED, kept last value (HTTP Error 429: Too Many Requests)"
  ],
- "prices_written": "2026-12-30T18:54-05:00"
+ "prices_written": "2026-12-31T13:30-05:00"
 }
