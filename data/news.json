@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2026-12-31",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.9 pts (filings/news +0.0, prediction markets -0.9, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": -0.9,
+     "time": -0.02,
+     "news": 0.0,
+     "markets": -0.87
+    }
+   }
+  },
+  {
    "date": "2026-12-30",
    "odds_note": "Merger letter by Jun 30, 2027: -0.8 pts (filings/news +0.0, prediction markets -0.8, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -24,6 +37,42 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "09:51",
+     "title": "Tesla Record Annual Sales Are Within Reach - Vista Partners LLC - Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1fdXp3a2FJUjlDMWl2eV9zanlpTThOVjZEWlU0WURCRTdWTEtWRXJHczRkM19TZHhacmtN?oc=5",
+     "source": "Howl.Link",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "14:52",
+     "title": "Elon Musk Says 'Tesla Owners Are the Happiest' After a Consumer Reports Win. Tesla Stock Has Dropped 15% This Year as Fed Minutes Rattle Markets - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQlViNjl4R3N2Sl9lZjhqMHowbkFZWFlmMGh6NkFWUWs2N0ZaVWtPMUQydGhvcTFpa2xjSlNMV09OYUdaZm1oQW9IQ2w4bEVFclRoQ2JZbFptdjhjX2ZWV1hIRTkwTjRDbkJVMXNDdWFKRWROMEZmcHJLOGpBY09RNzBTWWp3MWx1Wk1tMkZwdFh0QjZGTmYxbnMzemIzX3hlbVdWSzRBSm9nVXZpWURHRTVDLVdpeGk2SnpJd2VYMmRKeGV1dVN1cWNlbmlNVmxfODVmY0U3dXF4SXZSVHZ2NmRnN3M2cUI5RWFYVkh6a2xNa2tZZlNWZ3l4REF1bXZ0eEVCeTVmYW1VU2pOYVFkZTl3?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "11:57",
+     "title": "Elon Musk Called AI 'Labs' 'Extremely Pretentious' This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic's AI to Train Grok - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORkQ2VVFRY0NIUTI2eDllVlFacXFZLWZpM1YzSFlTQkVhNjR5VHVGRkMxZDdlYW9kZkEtVUU2dDN2UFhRR2NtQzgwaUpfb1R3X2xqT2FIb0puemt5Yk1sTlg0UnJXbUxWc0ZMaC1LeUh1bm9UV2dsMHRyM3B2ajFHa1FkV0U2b0owS0dCd2c0UzFkQjBLZWRkNkYtakdWdUcwR1J1YXZobVAyVDlBbHNUX2Z1bVQxbTRoaVB0MWdtQkJPNTR5WkZoa2Z1N1VqLUV5MmJWYkRmYWVpMVViaHVxQ0ZPaHdCakdVbDlFdEpNVy15NGROZFlNUGRiUnRMaGEyQUUybGhn?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "08:27",
+     "title": "Ackman\u2019s 16-Stock Fortress vs. ARK\u2019s SpaceX Pivot: One Portfolio Is Built to Compound, the Other to Detonate - 24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMUt3VEFuRFpQVnVhYWxzazQyaUwwWldGVkZuNVZRQmlWdGY2ZnNnY0hNM2hXWk9KYjdBNkszX2RrejRkSllaaDFWSFR4Uy1iRk9tSFY2SUlBbkNYTFlvSkxEZGNTTG5LZ3IwQlQ1RE1lSTY2U2dvNzYzUTFiRjJiUkp5VjFleGM1b2ZnaHdkMWQ4R0w4V0dMeHcyVnd1c3JsRWc1a1JvMzdXbWdkdWhXdWlrZENfaWs0al84VGFDelJWN1NPZE5Kak1OQUNpUlpsalV6cWhudVBJZloydS1wSA?oc=5",
+     "source": "24/7 Wall St.",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {
