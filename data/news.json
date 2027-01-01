@@ -2,6 +2,19 @@
  "_doc": "Headlines grouped by day (ET). time_et null = publication time not verified. factor ids: sec, calendar, news, prices, options, markets.",
  "days": [
   {
+   "date": "2027-01-01",
+   "odds_note": "Merger letter by Jun 30, 2027: -0.6 pts (filings/news +0.0, prediction markets -0.6, time -0.0). No new filing or news, so only the markets and time moved it.",
+   "items": [],
+   "split": {
+    "pp": {
+     "total": -0.63,
+     "time": -0.03,
+     "news": 0.0,
+     "markets": -0.6
+    }
+   }
+  },
+  {
    "date": "2026-12-31",
    "odds_note": "Merger letter by Jun 30, 2027: -0.9 pts (filings/news +0.0, prediction markets -0.9, time -0.0). No new filing or news, so only the markets and time moved it.",
    "items": [
@@ -14,6 +27,24 @@
      "effect": "intraday watcher hit; odds not yet re-assessed",
      "auto": true,
      "watch": true
+    },
+    {
+     "time_et": "12:35",
+     "title": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On? - NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3Y2NUw3V1Y3aFhOSHhlS2pGTjluSHVkRXJFWkFuUFQyTEFab19HeklDa2RjdWd3RnlSRWFFOGkxZEtWa0J0SXRMbHQzaWxCTHFOZk5mcUdTR1BEUk43cF9pOVhMa0FPQkVvWmw5UVczNGpSMTJsVDE5NmxFeWZaeHVUN0Zsbk5XUjV6N25wcHdxN0tDZUF2RlNKQWZmMER1NTBaSmNSV05adXhHdlpobjV1c2FzNUl1ckl0bTQwUE5KZw?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "factor": "prices",
+     "effect": "auto-tagged; review",
+     "auto": true
+    },
+    {
+     "time_et": "00:09",
+     "title": "SpaceX Shoots For The Moon In 2026\u2019s Final Weekly Space Race \u2014 SPCX Slips But Beats ECHO, RDW, RKLB, FLY, LUNR And ASTS - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWnE1MDhHYVhFd2JZOVlVWEctS21UOE1VTzFFajM5VVF0SnN1SHhoWHMweWZrYjhIelp4OV9oRnNRTHphZDc4VV9obDVfZXBDeWtINlRTZy1OTWZSREg3WV95Rk5UZzFKeEw4MDNZS2s0UDlMVk5qcjJWbzloaFJMbW9iMHI5SmR0aHF1UFJXc0tndGZNYUFvX3pCWUUwSEN2ZjBray1DVk1KT2Q4U0xPXzVGb3ZMMktvY09KclIzODB0MlZQWnhZTTFuUC0xMXVWVU9yUlExWERJc2xuR1NiU3d6QkkzcmZVSDlKVWFLMGhjczFJdzF5VHZ6UmxQNXdUSFp3RQ?oc=5",
+     "source": "TradingView",
+     "factor": "news",
+     "effect": "auto-tagged; review",
+     "auto": true
     }
    ],
    "split": {

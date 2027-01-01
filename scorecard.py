@@ -100,8 +100,8 @@ def log_today(sc):
         "date": str(today_et()),
         "as_of": h["as_of"],
         "backfilled": False,
-        "dec31": h["dec31"],
-        "jun30": h["jun30"],
+        "dec31": h["dec31"] if str(today_et()) <= DEC31 else None,
+        "jun30": h["jun30"] if str(today_et()) <= JUN30 else None,
         "source": "data/model.json",
     }
     action = upsert(sc["entries"], row, overwrite_live=True, overwrite_backfill=True)
@@ -210,8 +210,10 @@ def resolve_deadline(deadline, sc, today, state):
         return {"outcome": False, "as_of": str(today), "source": "deadline passed with no letter in state.json"}
     return None
 
-def brier(entries, key, outcome):
-    xs = [e[key] for e in entries if key in e and isinstance(e[key], dict) and "blend" in e[key]]
+def brier(entries, key, outcome, deadline=None):
+    # only readings taken on or before the deadline count (after it, model.json no longer has that deadline)
+    xs = [e[key] for e in entries if key in e and isinstance(e[key], dict) and "blend" in e[key]
+          and (deadline is None or e.get("date", "") <= deadline)]
     if not xs:
         return None
     y = 1.0 if outcome else 0.0
@@ -240,7 +242,7 @@ def score(sc):
             "outcome": res["outcome"],
             "resolved_as_of": res["as_of"],
             "source": res["source"],
-            "brier": brier(sc["entries"], KEY[d], res["outcome"]),
+            "brier": brier(sc["entries"], KEY[d], res["outcome"], d),
         }
     sc["scores"] = scores
     return scores

@@ -2,9 +2,9 @@
  "_doc": "Daily morning odds of a merger letter by Dec 31, 2026 and by Jun 30, 2027, from the rules model, the markets composite, and the blended headline. score writes Brier scores once a deadline resolves (after the date, or earlier if a merger letter/agreement is announced). A manual resolved.outcome of true or false overrides auto-detection.",
  "resolved": {
   "2026-12-31": {
-   "outcome": null,
-   "as_of": null,
-   "source": null
+   "outcome": false,
+   "as_of": "2027-01-01",
+   "source": "deadline passed with no letter in state.json"
   },
   "2027-06-30": {
    "outcome": null,
@@ -14,8 +14,15 @@
  },
  "scores": {
   "2026-12-31": {
-   "outcome": null,
-   "brier": null
+   "outcome": false,
+   "resolved_as_of": "2027-01-01",
+   "source": "deadline passed with no letter in state.json",
+   "brier": {
+    "n": 50,
+    "rules": 0.010865,
+    "markets": 0.047521,
+    "blend": 0.025992
+   }
   },
   "2027-06-30": {
    "outcome": null,
@@ -810,7 +817,7 @@
   {
    "date": "2026-12-31",
    "as_of": "2026-12-31 08:25 ET",
-   "backfilled": false,
+   "backfilled": true,
    "dec31": {
     "rules": 0.000469,
     "markets": 0.0,
@@ -820,6 +827,18 @@
     "rules": 0.061236,
     "markets": 0.27,
     "blend": 0.144742
+   },
+   "source": "git 278f0c0 Morning review 2026-12-31"
+  },
+  {
+   "date": "2027-01-01",
+   "as_of": "2027-01-01 08:23 ET",
+   "backfilled": false,
+   "dec31": null,
+   "jun30": {
+    "rules": 0.060796,
+    "markets": 0.255,
+    "blend": 0.138477
    },
    "source": "data/model.json"
   }
